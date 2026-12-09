@@ -1,0 +1,4365 @@
+{
+  "events": [
+    {
+      "id": "2026-valorant-champions-2026",
+      "name": "Valorant Champions 2026",
+      "year": 2026,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2026-valorant-masters-london-2026",
+      "name": "Valorant Masters London 2026",
+      "year": 2026,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2026-valorant-masters-santiago-2026",
+      "name": "Valorant Masters Santiago 2026",
+      "year": 2026,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2026-vct-2026-americas-kickoff",
+      "name": "VCT 2026: Americas Kickoff",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2026-vct-2026-americas-stage-1",
+      "name": "VCT 2026: Americas Stage 1",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2026-vct-2026-americas-stage-2",
+      "name": "VCT 2026: Americas Stage 2",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2026-vct-2026-china-kickoff",
+      "name": "VCT 2026: China Kickoff",
+      "year": 2026,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2026-vct-2026-china-stage-1",
+      "name": "VCT 2026: China Stage 1",
+      "year": 2026,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2026-vct-2026-china-stage-2",
+      "name": "VCT 2026: China Stage 2",
+      "year": 2026,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2026-vct-2026-emea-kickoff",
+      "name": "VCT 2026: EMEA Kickoff",
+      "year": 2026,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2026-vct-2026-emea-stage-1",
+      "name": "VCT 2026: EMEA Stage 1",
+      "year": 2026,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2026-vct-2026-emea-stage-2",
+      "name": "VCT 2026: EMEA Stage 2",
+      "year": 2026,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2026-vct-2026-pacific-kickoff",
+      "name": "VCT 2026: Pacific Kickoff",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2026-vct-2026-pacific-stage-1",
+      "name": "VCT 2026: Pacific Stage 1",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2026-vct-2026-pacific-stage-2",
+      "name": "VCT 2026: Pacific Stage 2",
+      "year": 2026,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2025-valorant-champions-2025",
+      "name": "Valorant Champions 2025",
+      "year": 2025,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2025-valorant-masters-bangkok-2025",
+      "name": "Valorant Masters Bangkok 2025",
+      "year": 2025,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2025-valorant-masters-toronto-2025",
+      "name": "Valorant Masters Toronto 2025",
+      "year": 2025,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2025-vct-2025-americas-kickoff",
+      "name": "VCT 2025: Americas Kickoff",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2025-vct-2025-americas-stage-1",
+      "name": "VCT 2025: Americas Stage 1",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2025-vct-2025-americas-stage-2",
+      "name": "VCT 2025: Americas Stage 2",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2025-vct-2025-china-kickoff",
+      "name": "VCT 2025: China Kickoff",
+      "year": 2025,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2025-vct-2025-china-stage-1",
+      "name": "VCT 2025: China Stage 1",
+      "year": 2025,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2025-vct-2025-china-stage-2",
+      "name": "VCT 2025: China Stage 2",
+      "year": 2025,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2025-vct-2025-emea-kickoff",
+      "name": "VCT 2025: EMEA Kickoff",
+      "year": 2025,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2025-vct-2025-emea-stage-1",
+      "name": "VCT 2025: EMEA Stage 1",
+      "year": 2025,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2025-vct-2025-emea-stage-2",
+      "name": "VCT 2025: EMEA Stage 2",
+      "year": 2025,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2025-vct-2025-pacific-kickoff",
+      "name": "VCT 2025: Pacific Kickoff",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2025-vct-2025-pacific-stage-1",
+      "name": "VCT 2025: Pacific Stage 1",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2025-vct-2025-pacific-stage-2",
+      "name": "VCT 2025: Pacific Stage 2",
+      "year": 2025,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2024-champions-tour-2024-americas-kickoff",
+      "name": "Champions Tour 2024: Americas Kickoff",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2024-champions-tour-2024-americas-stage-1",
+      "name": "Champions Tour 2024: Americas Stage 1",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2024-champions-tour-2024-americas-stage-2",
+      "name": "Champions Tour 2024: Americas Stage 2",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2024-champions-tour-2024-china-kickoff",
+      "name": "Champions Tour 2024: China Kickoff",
+      "year": 2024,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2024-champions-tour-2024-china-stage-1",
+      "name": "Champions Tour 2024: China Stage 1",
+      "year": 2024,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2024-champions-tour-2024-china-stage-2",
+      "name": "Champions Tour 2024: China Stage 2",
+      "year": 2024,
+      "category": "Regional",
+      "region": "CN"
+    },
+    {
+      "id": "2024-champions-tour-2024-emea-kickoff",
+      "name": "Champions Tour 2024: EMEA Kickoff",
+      "year": 2024,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2024-champions-tour-2024-emea-stage-1",
+      "name": "Champions Tour 2024: EMEA Stage 1",
+      "year": 2024,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2024-champions-tour-2024-emea-stage-2",
+      "name": "Champions Tour 2024: EMEA Stage 2",
+      "year": 2024,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2024-champions-tour-2024-masters-madrid",
+      "name": "Champions Tour 2024: Masters Madrid",
+      "year": 2024,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2024-champions-tour-2024-masters-shanghai",
+      "name": "Champions Tour 2024: Masters Shanghai",
+      "year": 2024,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2024-champions-tour-2024-pacific-kickoff",
+      "name": "Champions Tour 2024: Pacific Kickoff",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2024-champions-tour-2024-pacific-stage-1",
+      "name": "Champions Tour 2024: Pacific Stage 1",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2024-champions-tour-2024-pacific-stage-2",
+      "name": "Champions Tour 2024: Pacific Stage 2",
+      "year": 2024,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2024-valorant-champions-2024",
+      "name": "Valorant Champions 2024",
+      "year": 2024,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2023-champions-tour-2023-americas-league",
+      "name": "Champions Tour 2023: Americas League",
+      "year": 2023,
+      "category": "Regional",
+      "region": "Americas"
+    },
+    {
+      "id": "2023-champions-tour-2023-emea-league",
+      "name": "Champions Tour 2023: EMEA League",
+      "year": 2023,
+      "category": "Regional",
+      "region": "EMEA"
+    },
+    {
+      "id": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "name": "Champions Tour 2023: Lock-In Sao Paulo",
+      "year": 2023,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2023-champions-tour-2023-masters-tokyo",
+      "name": "Champions Tour 2023: Masters Tokyo",
+      "year": 2023,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2023-champions-tour-2023-pacific-league",
+      "name": "Champions Tour 2023: Pacific League",
+      "year": 2023,
+      "category": "Regional",
+      "region": "Pacific"
+    },
+    {
+      "id": "2023-valorant-champions-2023",
+      "name": "Valorant Champions 2023",
+      "year": 2023,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2022-valorant-champions-2022",
+      "name": "Valorant Champions 2022",
+      "year": 2022,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "name": "Valorant Champions Tour Stage 1: Masters Reykjavík",
+      "year": 2022,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "name": "Valorant Champions Tour Stage 2: Masters Copenhagen",
+      "year": 2022,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2021-valorant-champions-2021",
+      "name": "Valorant Champions 2021",
+      "year": 2021,
+      "category": "Champions",
+      "region": "International"
+    },
+    {
+      "id": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "name": "Valorant Champions Tour Stage 2: Masters Reykjavík",
+      "year": 2021,
+      "category": "Masters",
+      "region": "International"
+    },
+    {
+      "id": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "name": "Valorant Champions Tour Stage 3: Masters Berlin",
+      "year": 2021,
+      "category": "Masters",
+      "region": "International"
+    }
+  ],
+  "participations": [
+    {
+      "id": "k-2021-valorant-champions-2021-drx",
+      "teamId": "drx",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-fs",
+      "teamId": "fs",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-cr",
+      "teamId": "cr",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-fnc",
+      "teamId": "fnc",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-sen",
+      "teamId": "sen",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-kru",
+      "teamId": "kru",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-2021-tl",
+      "teamId": "tl",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-g2",
+      "teamId": "g2",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-100t",
+      "teamId": "100t",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-drx",
+      "teamId": "drx",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-prx",
+      "teamId": "prx",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-cr",
+      "teamId": "cr",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-kru",
+      "teamId": "kru",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-zeta",
+      "teamId": "zeta",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-sen",
+      "teamId": "sen",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-2-masters-reykjavik-fnc",
+      "teamId": "fnc",
+      "eventId": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-2-masters-reykjavik-kru",
+      "teamId": "kru",
+      "eventId": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-2-masters-reykjavik-cr",
+      "teamId": "cr",
+      "eventId": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-2-masters-reykjavik-tl",
+      "teamId": "tl",
+      "eventId": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-2-masters-reykjavik-sen",
+      "teamId": "sen",
+      "eventId": "2021-valorant-champions-tour-stage-2-masters-reykjavik",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-prx",
+      "teamId": "prx",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-edg",
+      "teamId": "edg",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-lev",
+      "teamId": "lev",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-tl",
+      "teamId": "tl",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-zeta",
+      "teamId": "zeta",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-loud",
+      "teamId": "loud",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-optic",
+      "teamId": "optic",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-drx",
+      "teamId": "drx",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-fnc",
+      "teamId": "fnc",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-100t",
+      "teamId": "100t",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-fpx",
+      "teamId": "fpx",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-2022-kru",
+      "teamId": "kru",
+      "eventId": "2022-valorant-champions-2022",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-drx",
+      "teamId": "drx",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-loud",
+      "teamId": "loud",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-kru",
+      "teamId": "kru",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-optic",
+      "teamId": "optic",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-fpx",
+      "teamId": "fpx",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-prx",
+      "teamId": "prx",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-fnc",
+      "teamId": "fnc",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-2-masters-copenhagen-lev",
+      "teamId": "lev",
+      "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-drx",
+      "teamId": "drx",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-zeta",
+      "teamId": "zeta",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-kru",
+      "teamId": "kru",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-tl",
+      "teamId": "tl",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-optic",
+      "teamId": "optic",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-fnc",
+      "teamId": "fnc",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-g2",
+      "teamId": "g2",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-loud",
+      "teamId": "loud",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2022-valorant-champions-tour-stage-1-masters-reykjavik-prx",
+      "teamId": "prx",
+      "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-tl",
+      "teamId": "tl",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-drx",
+      "teamId": "drx",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-loud",
+      "teamId": "loud",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-fut",
+      "teamId": "fut",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-t1",
+      "teamId": "t1",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-fpx",
+      "teamId": "fpx",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-blg",
+      "teamId": "blg",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-fnc",
+      "teamId": "fnc",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-zeta",
+      "teamId": "zeta",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-prx",
+      "teamId": "prx",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-kru",
+      "teamId": "kru",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-valorant-champions-2023-edg",
+      "teamId": "edg",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-fut",
+      "teamId": "fut",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-drx",
+      "teamId": "drx",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-edg",
+      "teamId": "edg",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-t1",
+      "teamId": "t1",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-loud",
+      "teamId": "loud",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-tl",
+      "teamId": "tl",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-fnc",
+      "teamId": "fnc",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-prx",
+      "teamId": "prx",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-sen",
+      "teamId": "sen",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-100t",
+      "teamId": "100t",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-kru",
+      "teamId": "kru",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-loud",
+      "teamId": "loud",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-mibr",
+      "teamId": "mibr",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-lev",
+      "teamId": "lev",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-fnc",
+      "teamId": "fnc",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-th",
+      "teamId": "th",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-fut",
+      "teamId": "fut",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-tl",
+      "teamId": "tl",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-vit",
+      "teamId": "vit",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-kc",
+      "teamId": "kc",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-emea-league-bbl",
+      "teamId": "bbl",
+      "eventId": "2023-champions-tour-2023-emea-league",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-zeta",
+      "teamId": "zeta",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-drx",
+      "teamId": "drx",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-t1",
+      "teamId": "t1",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-prx",
+      "teamId": "prx",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-rrq",
+      "teamId": "rrq",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 12,
+      "placementLabel": "League Play",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-pacific-league-geng",
+      "teamId": "geng",
+      "eventId": "2023-champions-tour-2023-pacific-league",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-fpx",
+      "teamId": "fpx",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-kc",
+      "teamId": "kc",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-bbl",
+      "teamId": "bbl",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-drx",
+      "teamId": "drx",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-prx",
+      "teamId": "prx",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-th",
+      "teamId": "th",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-mibr",
+      "teamId": "mibr",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-geng",
+      "teamId": "geng",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-loud",
+      "teamId": "loud",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-tl",
+      "teamId": "tl",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-kru",
+      "teamId": "kru",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-zeta",
+      "teamId": "zeta",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-lev",
+      "teamId": "lev",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-vit",
+      "teamId": "vit",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-fut",
+      "teamId": "fut",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-rrq",
+      "teamId": "rrq",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-100t",
+      "teamId": "100t",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-edg",
+      "teamId": "edg",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-sen",
+      "teamId": "sen",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-fnc",
+      "teamId": "fnc",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-t1",
+      "teamId": "t1",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-geng",
+      "teamId": "geng",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-sen",
+      "teamId": "sen",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-th",
+      "teamId": "th",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-drx",
+      "teamId": "drx",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-kru",
+      "teamId": "kru",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-fnc",
+      "teamId": "fnc",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-blg",
+      "teamId": "blg",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-lev",
+      "teamId": "lev",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-vit",
+      "teamId": "vit",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-te",
+      "teamId": "te",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-g2",
+      "teamId": "g2",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-prx",
+      "teamId": "prx",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-edg",
+      "teamId": "edg",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-valorant-champions-2024-fut",
+      "teamId": "fut",
+      "eventId": "2024-valorant-champions-2024",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-mibr",
+      "teamId": "mibr",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-lev",
+      "teamId": "lev",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-sen",
+      "teamId": "sen",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-100t",
+      "teamId": "100t",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-loud",
+      "teamId": "loud",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-g2",
+      "teamId": "g2",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-kru",
+      "teamId": "kru",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-jdg",
+      "teamId": "jdg",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-ag",
+      "teamId": "ag",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-tyl",
+      "teamId": "tyl",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-blg",
+      "teamId": "blg",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-drg",
+      "teamId": "drg",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-nova",
+      "teamId": "nova",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-te",
+      "teamId": "te",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-2-edg",
+      "teamId": "edg",
+      "eventId": "2024-champions-tour-2024-china-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-zeta",
+      "teamId": "zeta",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-drx",
+      "teamId": "drx",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-t1",
+      "teamId": "t1",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-geng",
+      "teamId": "geng",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-prx",
+      "teamId": "prx",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-2-rrq",
+      "teamId": "rrq",
+      "eventId": "2024-champions-tour-2024-pacific-stage-2",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-fut",
+      "teamId": "fut",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-bbl",
+      "teamId": "bbl",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-fnc",
+      "teamId": "fnc",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-th",
+      "teamId": "th",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-m8",
+      "teamId": "m8",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-vit",
+      "teamId": "vit",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-tl",
+      "teamId": "tl",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-2-kc",
+      "teamId": "kc",
+      "eventId": "2024-champions-tour-2024-emea-stage-2",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-g2",
+      "teamId": "g2",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-t1",
+      "teamId": "t1",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-fut",
+      "teamId": "fut",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-geng",
+      "teamId": "geng",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-lev",
+      "teamId": "lev",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-th",
+      "teamId": "th",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-drg",
+      "teamId": "drg",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-100t",
+      "teamId": "100t",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-fnc",
+      "teamId": "fnc",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-prx",
+      "teamId": "prx",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-shanghai-edg",
+      "teamId": "edg",
+      "eventId": "2024-champions-tour-2024-masters-shanghai",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-blg",
+      "teamId": "blg",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-tyl",
+      "teamId": "tyl",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-drg",
+      "teamId": "drg",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-ag",
+      "teamId": "ag",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-edg",
+      "teamId": "edg",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-jdg",
+      "teamId": "jdg",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-nova",
+      "teamId": "nova",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-te",
+      "teamId": "te",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-stage-1-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-champions-tour-2024-china-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-lev",
+      "teamId": "lev",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-loud",
+      "teamId": "loud",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-g2",
+      "teamId": "g2",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-sen",
+      "teamId": "sen",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-100t",
+      "teamId": "100t",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-kru",
+      "teamId": "kru",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-mibr",
+      "teamId": "mibr",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-kc",
+      "teamId": "kc",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-tl",
+      "teamId": "tl",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-vit",
+      "teamId": "vit",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-fnc",
+      "teamId": "fnc",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-th",
+      "teamId": "th",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-fut",
+      "teamId": "fut",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-bbl",
+      "teamId": "bbl",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-stage-1-m8",
+      "teamId": "m8",
+      "eventId": "2024-champions-tour-2024-emea-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-zeta",
+      "teamId": "zeta",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-drx",
+      "teamId": "drx",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-t1",
+      "teamId": "t1",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-prx",
+      "teamId": "prx",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-rrq",
+      "teamId": "rrq",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-stage-1-geng",
+      "teamId": "geng",
+      "eventId": "2024-champions-tour-2024-pacific-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-kc",
+      "teamId": "kc",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-geng",
+      "teamId": "geng",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-loud",
+      "teamId": "loud",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-edg",
+      "teamId": "edg",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-prx",
+      "teamId": "prx",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-sen",
+      "teamId": "sen",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-masters-madrid-th",
+      "teamId": "th",
+      "eventId": "2024-champions-tour-2024-masters-madrid",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-mibr",
+      "teamId": "mibr",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 10,
+      "placementLabel": "Play-In",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-loud",
+      "teamId": "loud",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-sen",
+      "teamId": "sen",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-lev",
+      "teamId": "lev",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-100t",
+      "teamId": "100t",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-kru",
+      "teamId": "kru",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-g2",
+      "teamId": "g2",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 10,
+      "placementLabel": "Play-In",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-te",
+      "teamId": "te",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-tyl",
+      "teamId": "tyl",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-fpx",
+      "teamId": "fpx",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-nova",
+      "teamId": "nova",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-jdg",
+      "teamId": "jdg",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-drg",
+      "teamId": "drg",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-ag",
+      "teamId": "ag",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-blg",
+      "teamId": "blg",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 10,
+      "placementLabel": "Play-In",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-china-kickoff-edg",
+      "teamId": "edg",
+      "eventId": "2024-champions-tour-2024-china-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-fut",
+      "teamId": "fut",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-th",
+      "teamId": "th",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-kc",
+      "teamId": "kc",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-bbl",
+      "teamId": "bbl",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-tl",
+      "teamId": "tl",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-vit",
+      "teamId": "vit",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 10,
+      "placementLabel": "Play-In",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-m8",
+      "teamId": "m8",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-emea-kickoff-fnc",
+      "teamId": "fnc",
+      "eventId": "2024-champions-tour-2024-emea-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-t1",
+      "teamId": "t1",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-geng",
+      "teamId": "geng",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-rrq",
+      "teamId": "rrq",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-zeta",
+      "teamId": "zeta",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 10,
+      "placementLabel": "Play-In",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-drx",
+      "teamId": "drx",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-pacific-kickoff-prx",
+      "teamId": "prx",
+      "eventId": "2024-champions-tour-2024-pacific-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-prx",
+      "teamId": "prx",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-xlg",
+      "teamId": "xlg",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-sen",
+      "teamId": "sen",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-edg",
+      "teamId": "edg",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-tl",
+      "teamId": "tl",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-drx",
+      "teamId": "drx",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-drg",
+      "teamId": "drg",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-t1",
+      "teamId": "t1",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-g2",
+      "teamId": "g2",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-th",
+      "teamId": "th",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-blg",
+      "teamId": "blg",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-mibr",
+      "teamId": "mibr",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-rrq",
+      "teamId": "rrq",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-champions-2025-fnc",
+      "teamId": "fnc",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-lev",
+      "teamId": "lev",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-loud",
+      "teamId": "loud",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-2g",
+      "teamId": "2g",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-mibr",
+      "teamId": "mibr",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-kru",
+      "teamId": "kru",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-100t",
+      "teamId": "100t",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-sen",
+      "teamId": "sen",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-g2",
+      "teamId": "g2",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-vit",
+      "teamId": "vit",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-fut",
+      "teamId": "fut",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-m8",
+      "teamId": "m8",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-tl",
+      "teamId": "tl",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-th",
+      "teamId": "th",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-bbl",
+      "teamId": "bbl",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-fnc",
+      "teamId": "fnc",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-2-kc",
+      "teamId": "kc",
+      "eventId": "2025-vct-2025-emea-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-t1",
+      "teamId": "t1",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-prx",
+      "teamId": "prx",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-drx",
+      "teamId": "drx",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-geng",
+      "teamId": "geng",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-rrq",
+      "teamId": "rrq",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-2-zeta",
+      "teamId": "zeta",
+      "eventId": "2025-vct-2025-pacific-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-edg",
+      "teamId": "edg",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-blg",
+      "teamId": "blg",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-tyl",
+      "teamId": "tyl",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-ag",
+      "teamId": "ag",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-xlg",
+      "teamId": "xlg",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-fpx",
+      "teamId": "fpx",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-drg",
+      "teamId": "drg",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-nova",
+      "teamId": "nova",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-jdg",
+      "teamId": "jdg",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-2-te",
+      "teamId": "te",
+      "eventId": "2025-vct-2025-china-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-th",
+      "teamId": "th",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-prx",
+      "teamId": "prx",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-blg",
+      "teamId": "blg",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-tl",
+      "teamId": "tl",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-sen",
+      "teamId": "sen",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-geng",
+      "teamId": "geng",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-mibr",
+      "teamId": "mibr",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-g2",
+      "teamId": "g2",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-xlg",
+      "teamId": "xlg",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-rrq",
+      "teamId": "rrq",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-toronto-2025-fnc",
+      "teamId": "fnc",
+      "eventId": "2025-valorant-masters-toronto-2025",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-vit",
+      "teamId": "vit",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-bbl",
+      "teamId": "bbl",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-kc",
+      "teamId": "kc",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-th",
+      "teamId": "th",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-fut",
+      "teamId": "fut",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-fnc",
+      "teamId": "fnc",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-tl",
+      "teamId": "tl",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-stage-1-m8",
+      "teamId": "m8",
+      "eventId": "2025-vct-2025-emea-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-t1",
+      "teamId": "t1",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-zeta",
+      "teamId": "zeta",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-drx",
+      "teamId": "drx",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-prx",
+      "teamId": "prx",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-geng",
+      "teamId": "geng",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-stage-1-rrq",
+      "teamId": "rrq",
+      "eventId": "2025-vct-2025-pacific-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-xlg",
+      "teamId": "xlg",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-blg",
+      "teamId": "blg",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-te",
+      "teamId": "te",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-ag",
+      "teamId": "ag",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-drg",
+      "teamId": "drg",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-nova",
+      "teamId": "nova",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-tyl",
+      "teamId": "tyl",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-edg",
+      "teamId": "edg",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-jdg",
+      "teamId": "jdg",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-stage-1-fpx",
+      "teamId": "fpx",
+      "eventId": "2025-vct-2025-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-kru",
+      "teamId": "kru",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-loud",
+      "teamId": "loud",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-g2",
+      "teamId": "g2",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-mibr",
+      "teamId": "mibr",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-lev",
+      "teamId": "lev",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-2g",
+      "teamId": "2g",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-sen",
+      "teamId": "sen",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-1-100t",
+      "teamId": "100t",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-edg",
+      "teamId": "edg",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-tl",
+      "teamId": "tl",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-drx",
+      "teamId": "drx",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-sen",
+      "teamId": "sen",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-vit",
+      "teamId": "vit",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-t1",
+      "teamId": "t1",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-g2",
+      "teamId": "g2",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-valorant-masters-bangkok-2025-te",
+      "teamId": "te",
+      "eventId": "2025-valorant-masters-bangkok-2025",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-bbl",
+      "teamId": "bbl",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-kc",
+      "teamId": "kc",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-tl",
+      "teamId": "tl",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-m8",
+      "teamId": "m8",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-fnc",
+      "teamId": "fnc",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-vit",
+      "teamId": "vit",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-fut",
+      "teamId": "fut",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-emea-kickoff-th",
+      "teamId": "th",
+      "eventId": "2025-vct-2025-emea-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-t1",
+      "teamId": "t1",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-zeta",
+      "teamId": "zeta",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-rrq",
+      "teamId": "rrq",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-drx",
+      "teamId": "drx",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-prx",
+      "teamId": "prx",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-pacific-kickoff-geng",
+      "teamId": "geng",
+      "eventId": "2025-vct-2025-pacific-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-loud",
+      "teamId": "loud",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-mibr",
+      "teamId": "mibr",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-100t",
+      "teamId": "100t",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-2g",
+      "teamId": "2g",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-kru",
+      "teamId": "kru",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-sen",
+      "teamId": "sen",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-lev",
+      "teamId": "lev",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-kickoff-g2",
+      "teamId": "g2",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-tyl",
+      "teamId": "tyl",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-xlg",
+      "teamId": "xlg",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-jdg",
+      "teamId": "jdg",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-drg",
+      "teamId": "drg",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-ag",
+      "teamId": "ag",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-nova",
+      "teamId": "nova",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-fpx",
+      "teamId": "fpx",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-blg",
+      "teamId": "blg",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-te",
+      "teamId": "te",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-china-kickoff-edg",
+      "teamId": "edg",
+      "eventId": "2025-vct-2025-china-kickoff",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-tl",
+      "teamId": "tl",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-prx",
+      "teamId": "prx",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-tyl",
+      "teamId": "tyl",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-g2",
+      "teamId": "g2",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-kc",
+      "teamId": "kc",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-vit",
+      "teamId": "vit",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-loud",
+      "teamId": "loud",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-edg",
+      "teamId": "edg",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-100t",
+      "teamId": "100t",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-t1",
+      "teamId": "t1",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-jdg",
+      "teamId": "jdg",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-champions-2026-fut",
+      "teamId": "fut",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-lev",
+      "teamId": "lev",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-sen",
+      "teamId": "sen",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-kru",
+      "teamId": "kru",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-loud",
+      "teamId": "loud",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-g2",
+      "teamId": "g2",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-100t",
+      "teamId": "100t",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-mibr",
+      "teamId": "mibr",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-2g",
+      "teamId": "2g",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-geng",
+      "teamId": "geng",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-zeta",
+      "teamId": "zeta",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-vl",
+      "teamId": "vl",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-fs",
+      "teamId": "fs",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-drx",
+      "teamId": "drx",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-rrq",
+      "teamId": "rrq",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-prx",
+      "teamId": "prx",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-2-t1",
+      "teamId": "t1",
+      "eventId": "2026-vct-2026-pacific-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-fut",
+      "teamId": "fut",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-tl",
+      "teamId": "tl",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-fnc",
+      "teamId": "fnc",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-m8",
+      "teamId": "m8",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-kc",
+      "teamId": "kc",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-vit",
+      "teamId": "vit",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-th",
+      "teamId": "th",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-2-bbl",
+      "teamId": "bbl",
+      "eventId": "2026-vct-2026-emea-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-drg",
+      "teamId": "drg",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-blg",
+      "teamId": "blg",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-fpx",
+      "teamId": "fpx",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-te",
+      "teamId": "te",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-jdg",
+      "teamId": "jdg",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-tyl",
+      "teamId": "tyl",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-nova",
+      "teamId": "nova",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-ag",
+      "teamId": "ag",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-2-edg",
+      "teamId": "edg",
+      "eventId": "2026-vct-2026-china-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-vit",
+      "teamId": "vit",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-drg",
+      "teamId": "drg",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-fs",
+      "teamId": "fs",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-fut",
+      "teamId": "fut",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-lev",
+      "teamId": "lev",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-prx",
+      "teamId": "prx",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-th",
+      "teamId": "th",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-edg",
+      "teamId": "edg",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-london-2026-g2",
+      "teamId": "g2",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-sen",
+      "teamId": "sen",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-kru",
+      "teamId": "kru",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-g2",
+      "teamId": "g2",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-mibr",
+      "teamId": "mibr",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-100t",
+      "teamId": "100t",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-loud",
+      "teamId": "loud",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-lev",
+      "teamId": "lev",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-fnc",
+      "teamId": "fnc",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-tl",
+      "teamId": "tl",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-kc",
+      "teamId": "kc",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-vit",
+      "teamId": "vit",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-m8",
+      "teamId": "m8",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-fut",
+      "teamId": "fut",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-th",
+      "teamId": "th",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-stage-1-bbl",
+      "teamId": "bbl",
+      "eventId": "2026-vct-2026-emea-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-geng",
+      "teamId": "geng",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-t1",
+      "teamId": "t1",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-vl",
+      "teamId": "vl",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-prx",
+      "teamId": "prx",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-fs",
+      "teamId": "fs",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-drx",
+      "teamId": "drx",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-rrq",
+      "teamId": "rrq",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-stage-1-zeta",
+      "teamId": "zeta",
+      "eventId": "2026-vct-2026-pacific-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-ag",
+      "teamId": "ag",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-nova",
+      "teamId": "nova",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-edg",
+      "teamId": "edg",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-jdg",
+      "teamId": "jdg",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-fpx",
+      "teamId": "fpx",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-drg",
+      "teamId": "drg",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-te",
+      "teamId": "te",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-blg",
+      "teamId": "blg",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-stage-1-tyl",
+      "teamId": "tyl",
+      "eventId": "2026-vct-2026-china-stage-1",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-m8",
+      "teamId": "m8",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-edg",
+      "teamId": "edg",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-g2",
+      "teamId": "g2",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-prx",
+      "teamId": "prx",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-t1",
+      "teamId": "t1",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-tl",
+      "teamId": "tl",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-bbl",
+      "teamId": "bbl",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-valorant-masters-santiago-2026-ag",
+      "teamId": "ag",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-loud",
+      "teamId": "loud",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-kru",
+      "teamId": "kru",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-100t",
+      "teamId": "100t",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-lev",
+      "teamId": "lev",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-mibr",
+      "teamId": "mibr",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-sen",
+      "teamId": "sen",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-g2",
+      "teamId": "g2",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-kc",
+      "teamId": "kc",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-fut",
+      "teamId": "fut",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-m8",
+      "teamId": "m8",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-bbl",
+      "teamId": "bbl",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-vit",
+      "teamId": "vit",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-th",
+      "teamId": "th",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-fnc",
+      "teamId": "fnc",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-emea-kickoff-tl",
+      "teamId": "tl",
+      "eventId": "2026-vct-2026-emea-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-zeta",
+      "teamId": "zeta",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-fs",
+      "teamId": "fs",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-vl",
+      "teamId": "vl",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-geng",
+      "teamId": "geng",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-t1",
+      "teamId": "t1",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-drx",
+      "teamId": "drx",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-prx",
+      "teamId": "prx",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-pacific-kickoff-rrq",
+      "teamId": "rrq",
+      "eventId": "2026-vct-2026-pacific-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-te",
+      "teamId": "te",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-fpx",
+      "teamId": "fpx",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-tyl",
+      "teamId": "tyl",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-ag",
+      "teamId": "ag",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-nova",
+      "teamId": "nova",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-jdg",
+      "teamId": "jdg",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-xlg",
+      "teamId": "xlg",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-edg",
+      "teamId": "edg",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-blg",
+      "teamId": "blg",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-china-kickoff-drg",
+      "teamId": "drg",
+      "eventId": "2026-vct-2026-china-kickoff",
+      "placementRank": 12,
+      "placementLabel": "Main Event",
+      "rosterPlayerIds": []
+    }
+  ]
+}

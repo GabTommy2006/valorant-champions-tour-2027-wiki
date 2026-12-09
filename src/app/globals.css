@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b1117;
+  --surface: #121b24;
+  --surface-elevated: #172330;
+  --border: #1f2d3a;
+  --foreground: #ece8e1;
+  --muted: #8b9bb4;
+  --vct-red: #ff4655;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-chakra-petch), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-hud {
+  font-variant-numeric: tabular-nums;
+}
+ 
+.wiki-intro {
+  background: linear-gradient(115deg, #121b25 50%, #291720 100%);
+}
+ 
+.wiki-intro-art {
+  position: absolute;
+  z-index: -1;
+  inset-inline-end: -0.03em;
+  inset-block-end: -0.26em;
+  color: #ff6572;
+  font: 700 clamp(11rem, 35vw, 30rem)/1 var(--font-display);
+  letter-spacing: -0.04em;
+  opacity: 0.13;
+  pointer-events: none;
+}
+ 
+:where(a, button, input):focus-visible {
+  outline: 2px solid #ff8993;
+  outline-offset: 3px;
+}
+ 
+@media (max-width: 639px) {
+  .wiki-intro-art {
+    inset-block-end: 0;
+    opacity: 0.07;
+  }
+}
