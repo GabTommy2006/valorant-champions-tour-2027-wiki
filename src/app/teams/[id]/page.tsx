@@ -17,6 +17,7 @@ import {
   getAllTeams,
   getBestPlacements,
   getTeamById,
+  getTeamCoaches,
   getTeamParticipations,
   getTeamRoster,
   REGION_STYLES,
@@ -37,6 +38,7 @@ export default async function TeamDetailPage({
   }
 
   const roster = getTeamRoster(team.id);
+  const coaches = getTeamCoaches(team.id);
   const participations = getTeamParticipations(team.id);
   const bestPlacements = getBestPlacements(participations);
   const titles = participations.filter((p) => p.placementRank === 1);
@@ -78,11 +80,11 @@ export default async function TeamDetailPage({
                   {wikiAssets.regionIcons[team.region] && (
                     <Image
                       src={wikiAssets.regionIcons[team.region]}
-                      width={14}
-                      height={14}
+                      width={20}
+                      height={20}
                       alt=""
                       unoptimized
-                      className="size-3.5 object-contain"
+                      className="size-5 object-contain"
                     />
                   )}
                   {regionStyle.label}
@@ -182,11 +184,11 @@ export default async function TeamDetailPage({
                     {categoryIcon && (
                       <Image
                         src={categoryIcon}
-                        width={18}
-                        height={18}
+                        width={24}
+                        height={24}
                         alt=""
                         unoptimized
-                        className="size-4.5 shrink-0 object-contain"
+                        className="size-6 shrink-0 object-contain"
                       />
                     )}
                     {bp.category === "Regional" ? "Khu vực (League)" : bp.category}
@@ -259,13 +261,39 @@ export default async function TeamDetailPage({
                   <div className="flex items-center gap-2 mt-1 text-[11px] font-mono-hud text-[#5c6f87]">
                     <span>{player.role}</span>
                     <span>·</span>
-                    <span>{player.country}</span>
-                    <span>·</span>
-                    <span>{calculateAge(player.birthDate)}t</span>
+                    <CountryFlag code={player.country} showName={false} />
+                    {calculateAge(player.birthDate) !== null && (
+                      <>
+                        <span>·</span>
+                        <span>{calculateAge(player.birthDate)}t</span>
+                      </>
+                    )}
                   </div>
                 </div>
               </Link>
             ))}
+          </div>
+        )}
+
+        {coaches.length > 0 && (
+          <div className="pt-2 space-y-2">
+            <h3 className="text-xs font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
+              Ban huấn luyện (2027)
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {coaches.map((coach) => (
+                <div
+                  key={coach.id}
+                  className="bg-[#121b24] border border-[#1f2d3a] rounded-lg px-3.5 py-2 flex items-center gap-2.5 text-sm"
+                >
+                  <CountryFlag code={coach.country} showName={false} />
+                  <span className="font-semibold text-white">{coach.ign}</span>
+                  <span className="text-[11px] font-mono-hud px-1.5 py-0.5 rounded bg-[#172330] text-[#8b9bb4]">
+                    {coach.role}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         )}
       </section>
@@ -309,11 +337,11 @@ export default async function TeamDetailPage({
                             return icon ? (
                               <Image
                                 src={icon}
-                                width={20}
-                                height={20}
+                                width={24}
+                                height={24}
                                 alt=""
                                 unoptimized
-                                className="size-5 shrink-0 object-contain"
+                                className="size-6 shrink-0 object-contain"
                               />
                             ) : null;
                           })()}

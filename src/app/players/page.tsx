@@ -1,9 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Search, Trophy } from "lucide-react";
 import { CountryFlag } from "@/components/CountryFlag";
+import { wikiAssets } from "@/data/wikiAssets";
 import {
   calculateAge,
   getAllPlayers,
@@ -57,12 +59,22 @@ export default function PlayersPage() {
                 key={region}
                 type="button"
                 onClick={() => setSelectedRegion(region)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-semibold tracking-wide uppercase transition-colors cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold tracking-wide uppercase transition-colors cursor-pointer ${
                   active
                     ? "bg-[#ff4655] text-white"
                     : "bg-[#172330] text-[#8b9bb4] hover:text-white hover:bg-[#1e2e3f]"
                 }`}
               >
+                {region !== "All" && wikiAssets.regionIcons[region] && (
+                  <Image
+                    src={wikiAssets.regionIcons[region]}
+                    width={20}
+                    height={20}
+                    alt=""
+                    unoptimized
+                    className="size-5 shrink-0 object-contain"
+                  />
+                )}
                 {region === "All" ? "Tất cả khu vực" : region}
               </button>
             );
@@ -86,17 +98,17 @@ export default function PlayersPage() {
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b border-[#1f2d3a] bg-[#0e161e] text-[11px] font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
-                <th className="py-3 px-4">Tuyển thủ</th>
-                <th className="py-3 px-4">Đội hiện tại</th>
-                <th className="py-3 px-4">Khu vực</th>
-                <th className="py-3 px-4">Vai trò</th>
-                <th className="py-3 px-4">Quốc tịch</th>
-                <th className="py-3 px-4 text-right">Tuổi</th>
-                <th className="py-3 px-4 text-right">Danh hiệu</th>
+              <tr className="border-b border-[#1f2d3a] bg-[#0e161e] text-xs font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
+                <th className="py-4 px-5">Tuyển thủ</th>
+                <th className="py-4 px-5">Đội hiện tại</th>
+                <th className="py-4 px-5">Khu vực</th>
+                <th className="py-4 px-5">Vai trò</th>
+                <th className="py-4 px-5">Quốc tịch</th>
+                <th className="py-4 px-5 text-right">Tuổi</th>
+                <th className="py-4 px-5 text-right">Danh hiệu</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#1f2d3a]/70 text-sm">
+            <tbody className="divide-y divide-[#1f2d3a]/70 text-base">
               {filtered.map((player) => {
                 const team = player.currentTeamId
                   ? getTeamById(player.currentTeamId)
@@ -111,66 +123,87 @@ export default function PlayersPage() {
                     key={player.id}
                     className="hover:bg-[#172330]/60 transition-colors"
                   >
-                    <td className="py-3 px-4">
+                    <td className="py-4 px-5">
                       <Link
                         href={`/players/${player.id}`}
                         className="group flex flex-col"
                       >
-                        <span className="font-semibold text-white group-hover:text-[#ff4655] transition-colors">
+                        <span className="text-base font-bold text-white group-hover:text-[#ff4655] transition-colors">
                           {player.ign}
                           {player.isIgl && (
-                            <span className="ml-1.5 text-[10px] font-mono-hud px-1.5 py-0.5 rounded bg-[#ff4655]/15 text-[#ff4655]">
+                            <span className="ml-2 text-xs font-mono-hud px-2 py-0.5 rounded bg-[#ff4655]/15 text-[#ff4655]">
                               IGL
                             </span>
                           )}
                         </span>
-                        <span className="text-xs text-[#8b9bb4]">
+                        <span className="text-sm text-[#8b9bb4]">
                           {player.realName}
                         </span>
                       </Link>
                     </td>
-                    <td className="py-3 px-4">
+                    <td className="py-4 px-5">
                       {team ? (
                         <Link
                           href={`/teams/${team.id}`}
-                          className="inline-flex items-center gap-2 text-xs font-medium text-[#ece8e1] hover:text-[#ff4655]"
+                          className="inline-flex items-center gap-2.5 text-sm font-medium text-[#ece8e1] hover:text-[#ff4655]"
                         >
-                          <span
-                            className="w-2 h-2 rounded-full"
-                            style={{ backgroundColor: team.logoColor }}
-                          />
+                          {wikiAssets.teamLogos[team.id] ? (
+                            <Image
+                              src={wikiAssets.teamLogos[team.id]!}
+                              width={32}
+                              height={32}
+                              alt=""
+                              unoptimized
+                              className="size-8 shrink-0 object-contain"
+                            />
+                          ) : (
+                            <span
+                              className="w-2.5 h-2.5 rounded-full"
+                              style={{ backgroundColor: team.logoColor }}
+                            />
+                          )}
                           {team.name}
                         </Link>
                       ) : (
-                        <span className="text-xs text-[#5c6f87] italic">
+                        <span className="text-sm text-[#5c6f87] italic">
                           Free Agent
                         </span>
                       )}
                     </td>
-                    <td className="py-3 px-4">
+                    <td className="py-4 px-5">
                       <span
-                        className={`text-[11px] font-medium px-2 py-0.5 rounded border ${regionStyle.badge}`}
+                        className={`inline-flex items-center gap-2 text-xs font-semibold px-2.5 py-1 rounded-md border ${regionStyle.badge}`}
                       >
+                        {wikiAssets.regionIcons[player.region] && (
+                          <Image
+                            src={wikiAssets.regionIcons[player.region]}
+                            width={20}
+                            height={20}
+                            alt=""
+                            unoptimized
+                            className="size-5 shrink-0 object-contain"
+                          />
+                        )}
                         {player.region}
                       </span>
                     </td>
-                    <td className="py-3 px-4 text-xs text-[#cbd5e1]">
+                    <td className="py-4 px-5 text-sm text-[#cbd5e1]">
                       {player.role}
                     </td>
-                    <td className="py-3 px-4 text-xs text-[#cbd5e1]">
+                    <td className="py-4 px-5 text-sm text-[#cbd5e1]">
                       <CountryFlag code={player.country} />
                     </td>
-                    <td className="py-3 px-4 text-right font-mono-hud text-xs text-[#cbd5e1]">
-                      {calculateAge(player.birthDate)}
+                    <td className="py-4 px-5 text-right font-mono-hud text-sm text-[#cbd5e1]">
+                      {calculateAge(player.birthDate) ?? "—"}
                     </td>
-                    <td className="py-3 px-4 text-right">
+                    <td className="py-4 px-5 text-right">
                       {titles > 0 ? (
-                        <span className="inline-flex items-center gap-1 font-mono-hud text-xs text-amber-400">
-                          <Trophy className="w-3.5 h-3.5" />
+                        <span className="inline-flex items-center gap-1.5 font-mono-hud text-sm font-semibold text-amber-400">
+                          <Trophy className="w-4 h-4" />
                           {titles}
                         </span>
                       ) : (
-                        <span className="font-mono-hud text-xs text-[#5c6f87]">
+                        <span className="font-mono-hud text-sm text-[#5c6f87]">
                           —
                         </span>
                       )}

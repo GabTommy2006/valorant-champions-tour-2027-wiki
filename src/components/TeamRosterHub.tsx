@@ -68,10 +68,20 @@ export function TeamRosterHub({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setSelectedRegion(region)}
-                className={`min-h-10 cursor-pointer rounded-md px-3 text-sm font-semibold transition-colors ${
+                className={`inline-flex min-h-10 cursor-pointer items-center gap-1.5 rounded-md px-3 text-sm font-semibold transition-colors ${
                   active ? "bg-[#ff6572] text-[#161016]" : "text-[#aab9cc] hover:bg-[#172330] hover:text-white"
                 }`}
               >
+                {region !== "All" && wikiAssets.regionIcons[region] && (
+                  <Image
+                    src={wikiAssets.regionIcons[region]}
+                    width={20}
+                    height={20}
+                    alt=""
+                    unoptimized
+                    className="size-5 shrink-0 object-contain"
+                  />
+                )}
                 {region === "All" ? "Tất cả" : region}
               </button>
             );
@@ -141,11 +151,11 @@ export function TeamRosterHub({
                         {wikiAssets.regionIcons[team.region] ? (
                           <Image
                             src={wikiAssets.regionIcons[team.region]}
-                            width={14}
-                            height={14}
+                            width={18}
+                            height={18}
                             alt={team.region}
                             unoptimized
-                            className="size-3.5 shrink-0 object-contain"
+                            className="size-4.5 shrink-0 object-contain"
                           />
                         ) : (
                           <span className={`size-2 rounded-full ${REGION_STYLES[team.region].dot}`} aria-hidden="true" />

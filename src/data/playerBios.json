@@ -1,0 +1,642 @@
+{
+  "tenz": {
+    "realName": "Tyson Van Ngo",
+    "birthDate": "2001-05-05"
+  },
+  "crashies": {
+    "realName": "Austin Roberts",
+    "birthDate": "1997-12-20"
+  },
+  "stax": {
+    "realName": "Kim Gu-taek",
+    "birthDate": "2000-02-16"
+  },
+  "eko": {
+    "realName": "Yeom Wang-ryong",
+    "birthDate": "2003-02-12"
+  },
+  "crazyguy": {
+    "realName": "Ngô Công Anh",
+    "birthDate": "1996-08-27"
+  },
+  "buzz": {
+    "realName": "Yu Byung-chul",
+    "birthDate": "2003-01-13"
+  },
+  "xffero": {
+    "realName": "David Sean Michael Monangin",
+    "birthDate": "2001-08-04"
+  },
+  "t3xture": {
+    "realName": "Kim Na-ra",
+    "birthDate": "1999-07-20"
+  },
+  "jinboong": {
+    "realName": "Kim Jin-won",
+    "birthDate": "2003-03-01"
+  },
+  "jamppi": {
+    "realName": "Elias Olkkonen",
+    "birthDate": "2001-07-22"
+  },
+  "mako": {
+    "realName": "Kim Myeong-kwan",
+    "birthDate": "2002-01-15"
+  },
+  "f0rsaken": {
+    "realName": "Jason Susanto",
+    "birthDate": "2004-03-25"
+  },
+  "meiy": {
+    "realName": "Ibuki Seki",
+    "birthDate": "2003-04-08"
+  },
+  "sugarz3ro": {
+    "realName": "Shota Watanabe",
+    "birthDate": "2003-03-18"
+  },
+  "clz": {
+    "realName": "Hikaru Mizutani",
+    "birthDate": "2002-01-27"
+  },
+  "something": {
+    "realName": "Ilia Petrov",
+    "birthDate": "2002-02-11"
+  },
+  "invy": {
+    "realName": "Adrian Jiggs Aisa Reyes",
+    "birthDate": "2004-07-08"
+  },
+  "monyet": {
+    "realName": "I Made Adhi Cahya Nugraha",
+    "birthDate": "2005-06-05"
+  },
+  "ash": {
+    "realName": "Ha Hyun-cheol",
+    "birthDate": "2004-10-15"
+  },
+  "killua": {
+    "realName": "Tanate Teerasawad",
+    "birthDate": "2003-07-05"
+  },
+  "foxy9": {
+    "realName": "Jung Jae-sung",
+    "birthDate": "2004-11-20"
+  },
+  "jemkin": {
+    "realName": "Maksim Batorov",
+    "birthDate": "2004-03-04"
+  },
+  "kr1stal": {
+    "realName": "Savva Fedorov",
+    "birthDate": "2003-04-03"
+  },
+  "syouta": {
+    "realName": "Shota Aoki",
+    "birthDate": "2003-01-09"
+  },
+  "patmen": {
+    "realName": "Jhon Patrick Ramos Mendoza",
+    "birthDate": "2001-12-05"
+  },
+  "akame": {
+    "realName": "Yu Gwang-hui",
+    "birthDate": "2003-12-20"
+  },
+  "dambi": {
+    "realName": "Lee Hyuk-kyu",
+    "birthDate": "2006-06-22"
+  },
+  "izu": {
+    "realName": "Ham Woo-ju",
+    "birthDate": "2004-09-23"
+  },
+  "seph1roth": {
+    "realName": "Chinnakrit Phoojaroen",
+    "birthDate": "2003-12-27"
+  },
+  "ray": {
+    "realName": "Rayvaldo Chandra",
+    "birthDate": "2004-04-30"
+  },
+  "karon": {
+    "realName": "Kim Won-tae",
+    "birthDate": "2002-10-21"
+  },
+  "aace": {
+    "realName": "",
+    "birthDate": "2006-05-08"
+  },
+  "yatsuka": {
+    "realName": "Kazuya Ikeda",
+    "birthDate": "2007-01-05"
+  },
+  "absol": {
+    "realName": "Kazuki Fujinoki",
+    "birthDate": "2006-08-27"
+  },
+  "primmie": {
+    "realName": "Papaphat Sriprapha",
+    "birthDate": "2004-10-08"
+  },
+  "ara": {
+    "realName": "Eduard-George Hanceriuc",
+    "birthDate": "2005-03-31"
+  },
+  "xuna": {
+    "realName": "Kim Tae-geon",
+    "birthDate": "2007-10-29"
+  },
+  "ken": {
+    "realName": "Kim Yun-seung",
+    "birthDate": "2006-03-02"
+  },
+  "raxcal": {
+    "realName": "Kim Min-seok",
+    "birthDate": "2008-06-16"
+  },
+  "profek": {
+    "realName": "Dawid Święć",
+    "birthDate": "2004-07-25"
+  },
+  "fit1nho": {
+    "realName": "Adolfo Gallego",
+    "birthDate": "2000-02-08"
+  },
+  "starxo": {
+    "realName": "Patryk Kopczyński",
+    "birthDate": "2001-08-28"
+  },
+  "chronicle": {
+    "realName": "Timofey Khromov",
+    "birthDate": "2002-08-16"
+  },
+  "nats": {
+    "realName": "Ayaz Akhmetshin",
+    "birthDate": "2002-07-01"
+  },
+  "magnum": {
+    "realName": "Martin Peňkov",
+    "birthDate": "2001-08-09"
+  },
+  "miniboo": {
+    "realName": "Dominykas Lukaševičius",
+    "birthDate": "2005-07-11"
+  },
+  "suygetsu": {
+    "realName": "Dmitrii Iliushin",
+    "birthDate": "2002-07-16"
+  },
+  "boaster": {
+    "realName": "Jake Howlett",
+    "birthDate": "1995-05-25"
+  },
+  "cloud": {
+    "realName": "Kirill Nekhozhin",
+    "birthDate": "2003-10-10"
+  },
+  "marteen": {
+    "realName": "Martin Pátek",
+    "birthDate": "2004-10-21"
+  },
+  "purp0": {
+    "realName": "Semyon Borchev",
+    "birthDate": "2003-02-03"
+  },
+  "aspas": {
+    "realName": "Erick Santos",
+    "birthDate": "2003-06-15"
+  },
+  "avez": {
+    "realName": "Hazem Khaled",
+    "birthDate": "2004-10-05"
+  },
+  "alfajer": {
+    "realName": "Emir Ali Beder",
+    "birthDate": "2005-06-10"
+  },
+  "jawgemo": {
+    "realName": "Alexander Mor",
+    "birthDate": "1999-06-24"
+  },
+  "riens": {
+    "realName": "Enes Ecirli",
+    "birthDate": "2005-05-20"
+  },
+  "rose": {
+    "realName": "Eren Erzan",
+    "birthDate": "2004-01-09"
+  },
+  "wo0t": {
+    "realName": "Mert Alkan",
+    "birthDate": "2006-03-16"
+  },
+  "yetujey": {
+    "realName": "Eray Budak",
+    "birthDate": "2005-11-08"
+  },
+  "kamo": {
+    "realName": "Kamil Frąckowiak",
+    "birthDate": "2005-04-11"
+  },
+  "runner": {
+    "realName": "Emil Trajkovski",
+    "birthDate": "2003-10-08"
+  },
+  "ruxic": {
+    "realName": "Uğur Güç",
+    "birthDate": "2004-07-19"
+  },
+  "kicks": {
+    "realName": "Kimmie Laasner",
+    "birthDate": "2005-09-18"
+  },
+  "kaajak": {
+    "realName": "Kajetan Haremski",
+    "birthDate": "2004-08-08"
+  },
+  "benjyfishy": {
+    "realName": "Benjy David Fish",
+    "birthDate": "2004-04-02"
+  },
+  "veqaj": {
+    "realName": "Sylvain Jean-Pierre Pattyn",
+    "birthDate": "2003-10-18"
+  },
+  "n4rrate": {
+    "realName": "Marshall Massey",
+    "birthDate": "2002-11-25"
+  },
+  "dos9": {
+    "realName": "Dastan Zhumagali",
+    "birthDate": "2004-06-03"
+  },
+  "loita": {
+    "realName": "Utku Kart",
+    "birthDate": "2007-09-24"
+  },
+  "sayonara": {
+    "realName": "Ștefan Mîtcu",
+    "birthDate": "2008-03-04"
+  },
+  "lar0k": {
+    "realName": "Yusuf Kaan Kanber",
+    "birthDate": "2007-11-06"
+  },
+  "comeback": {
+    "realName": "Berkcan Şentürk",
+    "birthDate": "2007-06-14"
+  },
+  "batujnax": {
+    "realName": "Mehmet Batu Özaslan",
+    "birthDate": "2005-06-26"
+  },
+  "gsr": {
+    "realName": "Ognjen Bondžić",
+    "birthDate": "2008-08-09"
+  },
+  "proxh": {
+    "realName": "Yusuf Emre Tunc",
+    "birthDate": "2003-04-25"
+  },
+  "kozzy": {
+    "realName": "Denis-Stefan Aionitoaei",
+    "birthDate": "2010-02-22"
+  },
+  "oroni": {
+    "realName": "Ömer Açar",
+    "birthDate": ""
+  },
+  "hezacoil": {
+    "realName": "Berkay Doğar",
+    "birthDate": "2007-05-22"
+  },
+  "nobody": {
+    "realName": "Wang Senxu",
+    "birthDate": "2002-12-05"
+  },
+  "zmjjkk": {
+    "realName": "Zheng Yongkang",
+    "birthDate": "2004-03-03"
+  },
+  "pa1ze": {
+    "realName": "Mohammad Khatib",
+    "birthDate": "2003-10-05"
+  },
+  "berlin": {
+    "realName": "Chang Po-lin",
+    "birthDate": "2004-04-19"
+  },
+  "d4v41": {
+    "realName": "Ahmad Khalish Rusyaidee bin Nordin",
+    "birthDate": "1998-10-14"
+  },
+  "whzy": {
+    "realName": "Wang Haozhe",
+    "birthDate": "2003-07-28"
+  },
+  "yuicaw": {
+    "realName": "Huang Yung-chieh",
+    "birthDate": "2004-02-20"
+  },
+  "jinggg": {
+    "realName": "Wang Jing Jie",
+    "birthDate": "2003-07-29"
+  },
+  "smoggy": {
+    "realName": "Zhang Zhao",
+    "birthDate": "2002-06-08"
+  },
+  "knight": {
+    "realName": "Liu Yuxiang",
+    "birthDate": "2003-10-14"
+  },
+  "ip0tt": {
+    "realName": "Yiğit Karadeniz",
+    "birthDate": "1999-04-10"
+  },
+  "siufatbb": {
+    "realName": "Pong Ka Hei",
+    "birthDate": "1999-07-19"
+  },
+  "nephh": {
+    "realName": "Marcus Tan Kai Wen",
+    "birthDate": "2003-03-21"
+  },
+  "chichoo": {
+    "realName": "Wan Shunzhi",
+    "birthDate": "2003-11-27"
+  },
+  "werlass": {
+    "realName": "Metin Ünal",
+    "birthDate": "2004-04-04"
+  },
+  "stew": {
+    "realName": "Park Young-chan",
+    "birthDate": "2005-03-18"
+  },
+  "yuta": {
+    "realName": "Damien Perosa",
+    "birthDate": "2001-01-23"
+  },
+  "spring": {
+    "realName": "Liu Chun-ting",
+    "birthDate": "2003-09-15"
+  },
+  "jkuro": {
+    "realName": "Yeung Ho Chung",
+    "birthDate": "2005-03-01"
+  },
+  "padisah": {
+    "realName": "Onur Dönmez",
+    "birthDate": "2004-05-29"
+  },
+  "slowly": {
+    "realName": "Sun Kelun",
+    "birthDate": "2001-09-23"
+  },
+  "nekky": {
+    "realName": "Anıl Dağdeviren",
+    "birthDate": "2004-09-04"
+  },
+  "happywei": {
+    "realName": "Teng Min-wei",
+    "birthDate": "2004-04-13"
+  },
+  "splash": {
+    "realName": "Moses Christophe Jonathan",
+    "birthDate": "2007-08-14"
+  },
+  "alvinboy": {
+    "realName": "Alvin Hong",
+    "birthDate": "2006-01-06"
+  },
+  "k1ra": {
+    "realName": "Huang Zhihao",
+    "birthDate": "2004-05-28"
+  },
+  "zhe": {
+    "realName": "Niu Zhe",
+    "birthDate": "2004-07-21"
+  },
+  "shr1mp": {
+    "realName": "Yang Yong",
+    "birthDate": "2003-03-21"
+  },
+  "nyshaa": {
+    "realName": "Erwann Gougam",
+    "birthDate": "2000-06-30"
+  },
+  "jieni7": {
+    "realName": "Zhang Juntai",
+    "birthDate": "2005-03-19"
+  },
+  "slaughter": {
+    "realName": "İrfancan Çakıl",
+    "birthDate": "2006-12-05"
+  },
+  "erv": {
+    "realName": "Shen Zhiwei",
+    "birthDate": "2004-02-16"
+  },
+  "iamgrq": {
+    "realName": "Gao Ruiqi",
+    "birthDate": "2004-09-20"
+  },
+  "zeask": {
+    "realName": "Muhammed Yusuf Şahin",
+    "birthDate": "2007-06-10"
+  },
+  "neptunee": {
+    "realName": "Antonin Salah Bernard Hicham",
+    "birthDate": ""
+  },
+  "tr0ma": {
+    "realName": "Adam Hamzaoui",
+    "birthDate": "2008-07-23"
+  },
+  "crownfisher": {
+    "realName": "Li Ao",
+    "birthDate": "2005-10-24"
+  },
+  "smoke": {
+    "realName": "",
+    "birthDate": ""
+  },
+  "asuna": {
+    "realName": "Peter Mazuryk",
+    "birthDate": "2003-07-26"
+  },
+  "prozin": {
+    "realName": "Wallacy Sales",
+    "birthDate": "2001-02-25"
+  },
+  "eeiu": {
+    "realName": "Daniel Vucenovic",
+    "birthDate": "2001-05-14"
+  },
+  "bang": {
+    "realName": "Sean Christian Bezerra",
+    "birthDate": "2004-03-13"
+  },
+  "cryocells": {
+    "realName": "Matthew Dylan Panganiban",
+    "birthDate": "2002-12-22"
+  },
+  "nismo": {
+    "realName": "Marc-Andre Tayar",
+    "birthDate": "1994-01-29"
+  },
+  "leaf": {
+    "realName": "Nathan Orf",
+    "birthDate": "2003-11-24"
+  },
+  "ethan": {
+    "realName": "Ethan Cole Arnold",
+    "birthDate": "2000-03-02"
+  },
+  "kingg": {
+    "realName": "Francisco Alberto Aravena",
+    "birthDate": "2001-10-23"
+  },
+  "mada": {
+    "realName": "Adam Pampuch",
+    "birthDate": "2003-12-16"
+  },
+  "skuba": {
+    "realName": "Logan Jenkins",
+    "birthDate": "2002-12-03"
+  },
+  "brawk": {
+    "realName": "Brock Somerhalder",
+    "birthDate": "2000-06-05"
+  },
+  "zander": {
+    "realName": "Alexander Dituri",
+    "birthDate": "2001-10-01"
+  },
+  "neon": {
+    "realName": "Bruno Rodríguez",
+    "birthDate": "2008-01-28"
+  },
+  "johnqt": {
+    "realName": "Mohamed Amine Ouarid",
+    "birthDate": "1998-09-21"
+  },
+  "trent": {
+    "realName": "Trent Cairns",
+    "birthDate": "2004-12-09"
+  },
+  "oxy": {
+    "realName": "Francis Hoang",
+    "birthDate": "2005-04-30"
+  },
+  "davih": {
+    "realName": "David Cruz Fonseca",
+    "birthDate": "2003-01-28"
+  },
+  "keiko": {
+    "realName": "Georgio Sanassy",
+    "birthDate": "2003-09-12"
+  },
+  "artzin": {
+    "realName": "Arthur Araujo",
+    "birthDate": "2003-11-29"
+  },
+  "erde": {
+    "realName": "Roberto Daniel Lobos Parada",
+    "birthDate": "2008-02-12"
+  },
+  "cortezia": {
+    "realName": "Gabriel Araujo Lobo Cortez",
+    "birthDate": "2004-12-16"
+  },
+  "lysoar": {
+    "realName": "Liang Youhao",
+    "birthDate": "2005-02-22"
+  },
+  "nicc": {
+    "realName": "Shao Yi-chun",
+    "birthDate": "2002-10-31"
+  },
+  "kai": {
+    "realName": "Lu Zhinan",
+    "birthDate": "2003-10-01"
+  },
+  "sato": {
+    "realName": "Eduardo Kenzo Nagahama Sato",
+    "birthDate": "2007-02-07"
+  },
+  "lukxo": {
+    "realName": "Lucca Travaioli",
+    "birthDate": "2007-03-07"
+  },
+  "kyu": {
+    "realName": "Mirel Braco Hrustemovic",
+    "birthDate": "2003-09-13"
+  },
+  "spike": {
+    "realName": "Rodrigo Lombardi",
+    "birthDate": "2007-06-02"
+  },
+  "blowz": {
+    "realName": "Guilherme Oliveira",
+    "birthDate": "2007-11-08"
+  },
+  "lucas": {
+    "realName": "Lu Yunkun",
+    "birthDate": "2006-09-15"
+  },
+  "timotino": {
+    "realName": "Timothée Lavigne Dupont",
+    "birthDate": "2007-07-18"
+  },
+  "satoshi": {
+    "realName": "Fei Zhixian",
+    "birthDate": "2005-11-23"
+  },
+  "boni": {
+    "realName": "Mark Bonifacio",
+    "birthDate": "2004-04-09"
+  },
+  "canezerra": {
+    "realName": "Alex Banyasz",
+    "birthDate": "2008-06-04"
+  },
+  "tkzin": {
+    "realName": "Enzo Guimarães Zimiani",
+    "birthDate": "2008-02-13"
+  },
+  "vora": {
+    "realName": "Jordan Pulwer",
+    "birthDate": "2004-09-01"
+  },
+  "basic": {
+    "realName": "Luiz Henrique Ferlin Tessaro",
+    "birthDate": "2006-07-19"
+  },
+  "frz": {
+    "realName": "Leandro Fukuda Gomes",
+    "birthDate": "2000-09-10"
+  },
+  "xenom": {
+    "realName": "Eduardo Ribeiro de Moura Soeiro",
+    "birthDate": "2002-10-17"
+  },
+  "zanatsu": {
+    "realName": "Carlos Eduardo Mena",
+    "birthDate": "2002-08-11"
+  },
+  "gobera": {
+    "realName": "Vitor Gobo Cesar",
+    "birthDate": "2001-05-09"
+  },
+  "monsterr": {
+    "realName": "Ondřej Petrů",
+    "birthDate": "2004-06-27"
+  },
+  "huynmin": {
+    "realName": "Song Hyun-min",
+    "birthDate": "2006-02-27"
+  }
+}

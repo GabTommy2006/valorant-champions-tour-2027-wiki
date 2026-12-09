@@ -1,17 +1,103 @@
-import { EVENTS as MOCK_EVENTS, PARTICIPATIONS as MOCK_PARTICIPATIONS, PLAYERS, TEAMS } from "@/data/mockVctData";
+import { PLAYERS as MOCK_PLAYERS, TEAMS } from "@/data/mockVctData";
 import vctHistory from "@/data/vctHistory2021_2026.json";
-import { EventCategory, Participation, Player, Region, Team, VctEvent } from "@/types/vct";
+import rosters2027 from "@/data/rosters2027.json";
+import playerCareers from "@/data/playerCareers2021_2026.json";
+import playerBios from "@/data/playerBios.json";
+import { Coach, EventCategory, Participation, Player, Region, Team, VctEvent } from "@/types/vct";
+
+interface PlayerCareerEntry {
+  topAgents: string[];
+  vctTeams: Array<{
+    teamId: string | null;
+    teamName: string;
+    minYear: number;
+    maxYear: number;
+  }>;
+  participations: Array<{
+    eventId: string;
+    teamId: string | null;
+    teamName: string;
+    placementRank: number;
+    placementLabel: string;
+  }>;
+}
 
 const HISTORY_EVENTS = vctHistory.events as VctEvent[];
 const HISTORY_PARTICIPATIONS = vctHistory.participations as Participation[];
+const ROSTER_COACHES = rosters2027.coaches as Coach[];
+const PLAYER_CAREERS = playerCareers as Record<string, PlayerCareerEntry>;
+const PLAYER_BIOS = playerBios as Record<
+  string,
+  { realName: string; birthDate: string }
+>;
+
+const MOCK_PLAYERS_BY_IGN = new Map(
+  MOCK_PLAYERS.map((p) => [p.ign.toLowerCase(), p])
+);
+
+const ALL_PLAYERS: Player[] = (rosters2027.players as Player[]).map((p) => {
+  const existing = MOCK_PLAYERS_BY_IGN.get(p.ign.toLowerCase());
+  const career = PLAYER_CAREERS[p.id];
+
+  let teamHistory = existing?.teamHistory.length
+    ? existing.teamHistory
+    : p.teamHistory;
+
+  if (!existing && career && career.vctTeams.length > 0) {
+    const pastEntries = career.vctTeams
+      .filter((t) => t.teamId !== p.currentTeamId)
+      .map((t) => ({
+        teamId: t.teamId,
+        teamName: t.teamName,
+        startDate: String(t.minYear),
+        endDate: String(t.maxYear),
+      }));
+    const currentEntry = p.teamHistory[0];
+    const currentFromCareer = career.vctTeams.find(
+      (t) => t.teamId === p.currentTeamId
+    );
+    teamHistory = [
+      ...pastEntries,
+      ...(currentEntry
+        ? [
+            {
+              ...currentEntry,
+              startDate: currentFromCareer
+                ? String(currentFromCareer.minYear)
+                : currentEntry.startDate,
+            },
+          ]
+        : []),
+    ];
+  }
+
+  const bio = PLAYER_BIOS[p.id];
+
+  return {
+    ...p,
+    realName: bio?.realName || existing?.realName || p.realName,
+    birthDate: bio?.birthDate || existing?.birthDate || p.birthDate,
+    role: p.isIgl ? "IGL" : existing?.role || p.role,
+    teamHistory,
+  };
+});
 
 export function getAllEvents(): VctEvent[] {
   return HISTORY_EVENTS;
 }
 
+export function getTeamCoaches(teamId: string): Coach[] {
+  return ROSTER_COACHES.filter((c) => c.teamId === teamId);
+}
+
+export function getPlayerTopAgents(playerId: string): string[] {
+  return PLAYER_CAREERS[playerId]?.topAgents ?? [];
+}
+
 export interface EnrichedParticipation extends Participation {
   event: VctEvent;
-  team: Team;
+  team: Team | null;
+  teamName: string;
 }
 
 export interface BestPlacementSummary {
@@ -51,36 +137,49 @@ export function getTeamById(id: string): Team | undefined {
 }
 
 export function getTeamRoster(teamId: string): Player[] {
-  return PLAYERS.filter((p) => p.currentTeamId === teamId);
+  return ALL_PLAYERS.filter((p) => p.currentTeamId === teamId);
 }
 
 export function getAllPlayers(): Player[] {
-  return PLAYERS;
+  return ALL_PLAYERS;
 }
 
 export function getPlayerById(id: string): Player | undefined {
-  return PLAYERS.find((p) => p.id === id);
+  return ALL_PLAYERS.find((p) => p.id === id);
 }
 
 export function getTeamParticipations(teamId: string): EnrichedParticipation[] {
   return HISTORY_PARTICIPATIONS.filter((p) => p.teamId === teamId)
-    .map((p) => {
+    .map((p): EnrichedParticipation | null => {
       const event = HISTORY_EVENTS.find((e) => e.id === p.eventId);
       const team = TEAMS.find((t) => t.id === p.teamId);
       if (!event || !team) return null;
-      return { ...p, event, team };
+      return { ...p, event, team, teamName: team.name };
     })
     .filter((item): item is EnrichedParticipation => item !== null)
     .sort((a, b) => b.event.year - a.event.year || a.placementRank - b.placementRank);
 }
 
 export function getPlayerParticipations(playerId: string): EnrichedParticipation[] {
-  return MOCK_PARTICIPATIONS.filter((p) => p.rosterPlayerIds.includes(playerId))
+  const career = PLAYER_CAREERS[playerId];
+  if (!career) return [];
+
+  return career.participations
     .map((p) => {
-      const event = MOCK_EVENTS.find((e) => e.id === p.eventId);
-      const team = TEAMS.find((t) => t.id === p.teamId);
-      if (!event || !team) return null;
-      return { ...p, event, team };
+      const event = HISTORY_EVENTS.find((e) => e.id === p.eventId);
+      if (!event) return null;
+      const team = p.teamId ? TEAMS.find((t) => t.id === p.teamId) ?? null : null;
+      return {
+        id: `pc-${playerId}-${p.eventId}`,
+        teamId: p.teamId ?? "",
+        eventId: p.eventId,
+        placementRank: p.placementRank,
+        placementLabel: p.placementLabel,
+        rosterPlayerIds: [playerId],
+        event,
+        team,
+        teamName: team?.name ?? p.teamName,
+      };
     })
     .filter((item): item is EnrichedParticipation => item !== null)
     .sort((a, b) => b.event.year - a.event.year || a.placementRank - b.placementRank);
@@ -121,9 +220,11 @@ export function getBestPlacements(
   });
 }
 
-export function calculateAge(birthDate: string): number {
+export function calculateAge(birthDate: string): number | null {
+  if (!birthDate) return null;
   const today = new Date("2026-12-09");
   const birth = new Date(birthDate);
+  if (Number.isNaN(birth.getTime())) return null;
   let age = today.getFullYear() - birth.getFullYear();
   const m = today.getMonth() - birth.getMonth();
   if (m < 0 || (m === 0 && today.getDate() < birth.getDate())) {
@@ -140,20 +241,44 @@ export const COUNTRY_INFO: Record<string, { flagUrl: string; name: string }> = {
   ID: { flagUrl: "/assets/flags/id.svg", name: "Indonesia" },
   TH: { flagUrl: "/assets/flags/th.svg", name: "Thái Lan" },
   MY: { flagUrl: "/assets/flags/my.svg", name: "Malaysia" },
+  PH: { flagUrl: "/assets/flags/ph.svg", name: "Philippines" },
   US: { flagUrl: "/assets/flags/us.svg", name: "Hoa Kỳ" },
+  CA: { flagUrl: "/assets/flags/ca.svg", name: "Canada" },
+  CU: { flagUrl: "/assets/flags/cu.svg", name: "Cuba" },
   BR: { flagUrl: "/assets/flags/br.svg", name: "Brazil" },
   AR: { flagUrl: "/assets/flags/ar.svg", name: "Argentina" },
   CL: { flagUrl: "/assets/flags/cl.svg", name: "Chile" },
   GB: { flagUrl: "/assets/flags/gb.svg", name: "Vương quốc Anh" },
+  IE: { flagUrl: "/assets/flags/ie.svg", name: "Ireland" },
   ES: { flagUrl: "/assets/flags/es.svg", name: "Tây Ban Nha" },
+  PT: { flagUrl: "/assets/flags/pt.svg", name: "Bồ Đào Nha" },
   NL: { flagUrl: "/assets/flags/nl.svg", name: "Hà Lan" },
   FR: { flagUrl: "/assets/flags/fr.svg", name: "Pháp" },
+  DE: { flagUrl: "/assets/flags/de.svg", name: "Đức" },
+  IT: { flagUrl: "/assets/flags/it.svg", name: "Ý" },
+  PL: { flagUrl: "/assets/flags/pl.svg", name: "Ba Lan" },
+  CZ: { flagUrl: "/assets/flags/cz.svg", name: "Séc" },
+  SK: { flagUrl: "/assets/flags/sk.svg", name: "Slovakia" },
+  SE: { flagUrl: "/assets/flags/se.svg", name: "Thụy Điển" },
+  FI: { flagUrl: "/assets/flags/fi.svg", name: "Phần Lan" },
+  DK: { flagUrl: "/assets/flags/dk.svg", name: "Đan Mạch" },
+  EE: { flagUrl: "/assets/flags/ee.svg", name: "Estonia" },
+  LT: { flagUrl: "/assets/flags/lt.svg", name: "Litva" },
+  RO: { flagUrl: "/assets/flags/ro.svg", name: "Romania" },
+  RS: { flagUrl: "/assets/flags/rs.svg", name: "Serbia" },
+  MD: { flagUrl: "/assets/flags/md.svg", name: "Moldova" },
+  MK: { flagUrl: "/assets/flags/mk.svg", name: "Bắc Macedonia" },
+  UA: { flagUrl: "/assets/flags/ua.svg", name: "Ukraine" },
   TR: { flagUrl: "/assets/flags/tr.svg", name: "Thổ Nhĩ Kỳ" },
   EU: { flagUrl: "/assets/flags/eu.svg", name: "Châu Âu" },
   CN: { flagUrl: "/assets/flags/cn.svg", name: "Trung Quốc" },
+  TW: { flagUrl: "/assets/flags/tw.svg", name: "Đài Loan" },
   RU: { flagUrl: "/assets/flags/ru.svg", name: "Nga" },
+  KZ: { flagUrl: "/assets/flags/kz.svg", name: "Kazakhstan" },
+  EG: { flagUrl: "/assets/flags/eg.svg", name: "Ai Cập" },
   MA: { flagUrl: "/assets/flags/ma.svg", name: "Ma-rốc" },
-  LT: { flagUrl: "/assets/flags/lt.svg", name: "Litva" },
+  LB: { flagUrl: "/assets/flags/lb.svg", name: "Liban" },
+  ZA: { flagUrl: "/assets/flags/za.svg", name: "Nam Phi" },
 };
 
 export function getCountryDisplay(code: string): {

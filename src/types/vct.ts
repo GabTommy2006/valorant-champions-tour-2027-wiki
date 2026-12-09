@@ -55,6 +55,14 @@ export interface Player {
   teamHistory: PlayerTeamHistory[];
 }
 
+export interface Coach {
+  id: string;
+  ign: string;
+  country: string;
+  role: "Head Coach" | "Assistant Coach";
+  teamId: string;
+}
+
 export interface VctEvent {
   id: string;
   name: string;

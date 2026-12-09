@@ -18,6 +18,7 @@ import {
   getBestPlacements,
   getPlayerById,
   getPlayerParticipations,
+  getPlayerTopAgents,
   getTeamById,
   REGION_STYLES,
 } from "@/lib/vctQueries";
@@ -40,6 +41,7 @@ export default async function PlayerDetailPage({
     ? getTeamById(player.currentTeamId)
     : null;
   const participations = getPlayerParticipations(player.id);
+  const topAgents = getPlayerTopAgents(player.id);
   const bestPlacements = getBestPlacements(participations);
   const titles = participations.filter((p) => p.placementRank === 1);
   const regionStyle = REGION_STYLES[player.region];
@@ -75,8 +77,18 @@ export default async function PlayerDetailPage({
                   </span>
                 )}
                 <span
-                  className={`text-xs font-medium px-2.5 py-0.5 rounded border ${regionStyle.badge}`}
+                  className={`inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-0.5 rounded border ${regionStyle.badge}`}
                 >
+                  {wikiAssets.regionIcons[player.region] && (
+                    <Image
+                      src={wikiAssets.regionIcons[player.region]}
+                      width={20}
+                      height={20}
+                      alt=""
+                      unoptimized
+                      className="size-5 shrink-0 object-contain"
+                    />
+                  )}
                   {regionStyle.label}
                 </span>
               </div>
@@ -88,7 +100,9 @@ export default async function PlayerDetailPage({
                   <Calendar className="w-3.5 h-3.5" />
                   Ngày sinh:{" "}
                   <strong className="text-[#ece8e1] font-mono-hud">
-                    {player.birthDate} ({age} tuổi)
+                    {player.birthDate && age !== null
+                      ? `${player.birthDate} (${age} tuổi)`
+                      : "Đang cập nhật"}
                   </strong>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
@@ -104,8 +118,18 @@ export default async function PlayerDetailPage({
                   {currentTeam ? (
                     <Link
                       href={`/teams/${currentTeam.id}`}
-                      className="text-[#ff4655] font-semibold hover:underline"
+                      className="inline-flex items-center gap-1.5 text-[#ff4655] font-semibold hover:underline"
                     >
+                      {wikiAssets.teamLogos[currentTeam.id] && (
+                        <Image
+                          src={wikiAssets.teamLogos[currentTeam.id]!}
+                          width={24}
+                          height={24}
+                          alt=""
+                          unoptimized
+                          className="size-6 shrink-0 object-contain"
+                        />
+                      )}
                       {currentTeam.name}
                     </Link>
                   ) : (
@@ -113,6 +137,21 @@ export default async function PlayerDetailPage({
                   )}
                 </span>
               </div>
+              {topAgents.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                  <span className="text-[11px] font-mono-hud uppercase tracking-wider text-[#8b9bb4] mr-1">
+                    Agent tủ:
+                  </span>
+                  {topAgents.map((agent) => (
+                    <span
+                      key={agent}
+                      className="text-xs px-2 py-0.5 rounded bg-[#172330] border border-[#293545] text-[#ece8e1] font-medium"
+                    >
+                      {agent}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
 
@@ -190,11 +229,22 @@ export default async function PlayerDetailPage({
               className="p-4 flex items-center justify-between gap-4"
             >
               <div className="flex items-center gap-3">
-                <span
-                  className={`w-2.5 h-2.5 rounded-full ${
-                    item.endDate === null ? "bg-[#ff4655]" : "bg-[#5c6f87]"
-                  }`}
-                />
+                {item.teamId && wikiAssets.teamLogos[item.teamId] ? (
+                  <Image
+                    src={wikiAssets.teamLogos[item.teamId]!}
+                    width={28}
+                    height={28}
+                    alt=""
+                    unoptimized
+                    className="size-7 shrink-0 object-contain"
+                  />
+                ) : (
+                  <span
+                    className={`w-2.5 h-2.5 rounded-full ${
+                      item.endDate === null ? "bg-[#ff4655]" : "bg-[#5c6f87]"
+                    }`}
+                  />
+                )}
                 {item.teamId ? (
                   <Link
                     href={`/teams/${item.teamId}`}
@@ -230,7 +280,7 @@ export default async function PlayerDetailPage({
         <div className="bg-[#121b24] border border-[#1f2d3a] rounded-xl overflow-hidden">
           {participations.length === 0 ? (
             <div className="p-6 text-sm text-[#8b9bb4]">
-              Chưa có dữ liệu thành tích VCT.
+              Tân binh VCT 2027 — Chưa có lịch sử thi đấu VCT Tier-1 (2021–2026).
             </div>
           ) : (
             <div className="overflow-x-auto">
@@ -261,11 +311,11 @@ export default async function PlayerDetailPage({
                             return icon ? (
                               <Image
                                 src={icon}
-                                width={20}
-                                height={20}
+                                width={24}
+                                height={24}
                                 alt=""
                                 unoptimized
-                                className="size-5 shrink-0 object-contain"
+                                className="size-6 shrink-0 object-contain"
                               />
                             ) : null;
                           })()}
@@ -273,16 +323,33 @@ export default async function PlayerDetailPage({
                         </span>
                       </td>
                       <td className="py-3 px-4">
-                        <Link
-                          href={`/teams/${p.team.id}`}
-                          className="inline-flex items-center gap-2 text-xs text-[#cbd5e1] hover:text-[#ff4655]"
-                        >
-                          <span
-                            className="w-2 h-2 rounded-full"
-                            style={{ backgroundColor: p.team.logoColor }}
-                          />
-                          {p.team.name}
-                        </Link>
+                        {p.team ? (
+                          <Link
+                            href={`/teams/${p.team.id}`}
+                            className="inline-flex items-center gap-2 text-xs text-[#cbd5e1] hover:text-[#ff4655]"
+                          >
+                            {wikiAssets.teamLogos[p.team.id] ? (
+                              <Image
+                                src={wikiAssets.teamLogos[p.team.id]!}
+                                width={28}
+                                height={28}
+                                alt=""
+                                unoptimized
+                                className="size-7 shrink-0 object-contain"
+                              />
+                            ) : (
+                              <span
+                                className="w-2 h-2 rounded-full"
+                                style={{ backgroundColor: p.team.logoColor }}
+                              />
+                            )}
+                            {p.team.name}
+                          </Link>
+                        ) : (
+                          <span className="text-xs text-[#8b9bb4]">
+                            {p.teamName}
+                          </span>
+                        )}
                       </td>
                       <td className="py-3 px-4">
                         <span

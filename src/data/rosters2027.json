@@ -1,0 +1,3685 @@
+{
+  "players": [
+    {
+      "id": "stax",
+      "ign": "stax",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "t1",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "t1",
+          "teamName": "T1",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "izu",
+      "ign": "iZu",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "t1",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "t1",
+          "teamName": "T1",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "buzz",
+      "ign": "BuZz",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "t1",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "t1",
+          "teamName": "T1",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "crashies",
+      "ign": "crashies",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Pacific",
+      "currentTeamId": "t1",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "t1",
+          "teamName": "T1",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "tenz",
+      "ign": "TenZ",
+      "realName": "",
+      "birthDate": "",
+      "country": "CA",
+      "countryName": "CA",
+      "region": "Pacific",
+      "currentTeamId": "t1",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "t1",
+          "teamName": "T1",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "patmen",
+      "ign": "PatMen",
+      "realName": "",
+      "birthDate": "",
+      "country": "PH",
+      "countryName": "PH",
+      "region": "Pacific",
+      "currentTeamId": "prx",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "prx",
+          "teamName": "Paper Rex",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "f0rsaken",
+      "ign": "f0rsakeN",
+      "realName": "",
+      "birthDate": "",
+      "country": "ID",
+      "countryName": "ID",
+      "region": "Pacific",
+      "currentTeamId": "prx",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "prx",
+          "teamName": "Paper Rex",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "something",
+      "ign": "something",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "Pacific",
+      "currentTeamId": "prx",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "prx",
+          "teamName": "Paper Rex",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "invy",
+      "ign": "invy",
+      "realName": "",
+      "birthDate": "",
+      "country": "PH",
+      "countryName": "PH",
+      "region": "Pacific",
+      "currentTeamId": "prx",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "prx",
+          "teamName": "Paper Rex",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "primmie",
+      "ign": "primmie",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "prx",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "prx",
+          "teamName": "Paper Rex",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ray",
+      "ign": "Ray",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "geng",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "geng",
+          "teamName": "Gen.G Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "karon",
+      "ign": "Karon",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "geng",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "geng",
+          "teamName": "Gen.G Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "mako",
+      "ign": "MaKo",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "geng",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "geng",
+          "teamName": "Gen.G Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "dambi",
+      "ign": "Dambi",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "geng",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "geng",
+          "teamName": "Gen.G Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "t3xture",
+      "ign": "t3xture",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "geng",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "geng",
+          "teamName": "Gen.G Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kr1stal",
+      "ign": "Kr1stal",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "Pacific",
+      "currentTeamId": "fs",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "fs",
+          "teamName": "FULL SENSE",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jitboys",
+      "ign": "JitBoyS",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "fs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fs",
+          "teamName": "FULL SENSE",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "killua",
+      "ign": "Killua",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "fs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fs",
+          "teamName": "FULL SENSE",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "seph1roth",
+      "ign": "seph1roth",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "fs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fs",
+          "teamName": "FULL SENSE",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ara",
+      "ign": "ara",
+      "realName": "",
+      "birthDate": "",
+      "country": "RO",
+      "countryName": "RO",
+      "region": "Pacific",
+      "currentTeamId": "fs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fs",
+          "teamName": "FULL SENSE",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "syouta",
+      "ign": "SyouTa",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "zeta",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "zeta",
+          "teamName": "ZETA DIVISION",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ken",
+      "ign": "KEN",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "zeta",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "zeta",
+          "teamName": "ZETA DIVISION",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "eko",
+      "ign": "eKo",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "zeta",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "zeta",
+          "teamName": "ZETA DIVISION",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "yatsuka",
+      "ign": "yatsuka",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "zeta",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "zeta",
+          "teamName": "ZETA DIVISION",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "absol",
+      "ign": "Absol",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "zeta",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "zeta",
+          "teamName": "ZETA DIVISION",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "xffero",
+      "ign": "xffero",
+      "realName": "",
+      "birthDate": "",
+      "country": "ID",
+      "countryName": "ID",
+      "region": "Pacific",
+      "currentTeamId": "rrq",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "rrq",
+          "teamName": "Rex Regum Qeon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jemkin",
+      "ign": "Jemkin",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "Pacific",
+      "currentTeamId": "rrq",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "rrq",
+          "teamName": "Rex Regum Qeon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "monyet",
+      "ign": "Monyet",
+      "realName": "",
+      "birthDate": "",
+      "country": "ID",
+      "countryName": "ID",
+      "region": "Pacific",
+      "currentTeamId": "rrq",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "rrq",
+          "teamName": "Rex Regum Qeon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "clz",
+      "ign": "CLZ",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "cr",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "cr",
+          "teamName": "Crazy Raccoon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "aace",
+      "ign": "Aace",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "cr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "cr",
+          "teamName": "Crazy Raccoon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "sugarz3ro",
+      "ign": "SugarZ3ro",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "cr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "cr",
+          "teamName": "Crazy Raccoon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "akame",
+      "ign": "akame",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "cr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "cr",
+          "teamName": "Crazy Raccoon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "meiy",
+      "ign": "Meiy",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "cr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "cr",
+          "teamName": "Crazy Raccoon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "crazyguy",
+      "ign": "crazyguy",
+      "realName": "",
+      "birthDate": "",
+      "country": "VN",
+      "countryName": "VN",
+      "region": "Pacific",
+      "currentTeamId": "gam",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "gam",
+          "teamName": "GAM Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jinboong",
+      "ign": "Jinboong",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "vl",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "vl",
+          "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ash",
+      "ign": "Ash",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "vl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vl",
+          "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "foxy9",
+      "ign": "Foxy9",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "vl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vl",
+          "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "raxcal",
+      "ign": "Raxcal",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "vl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vl",
+          "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "xuna",
+      "ign": "XuNa",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "vl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vl",
+          "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jamppi",
+      "ign": "Jamppi",
+      "realName": "",
+      "birthDate": "",
+      "country": "FI",
+      "countryName": "FI",
+      "region": "EMEA",
+      "currentTeamId": "vit",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "vit",
+          "teamName": "Team Vitality",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "chronicle",
+      "ign": "Chronicle",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "EMEA",
+      "currentTeamId": "vit",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vit",
+          "teamName": "Team Vitality",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "sayonara",
+      "ign": "Sayonara",
+      "realName": "",
+      "birthDate": "",
+      "country": "MD",
+      "countryName": "MD",
+      "region": "EMEA",
+      "currentTeamId": "vit",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vit",
+          "teamName": "Team Vitality",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "profek",
+      "ign": "PROFEK",
+      "realName": "",
+      "birthDate": "",
+      "country": "PL",
+      "countryName": "PL",
+      "region": "EMEA",
+      "currentTeamId": "vit",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vit",
+          "teamName": "Team Vitality",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jawgemo",
+      "ign": "jawgemo",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "EMEA",
+      "currentTeamId": "vit",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "vit",
+          "teamName": "Team Vitality",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "avez",
+      "ign": "avez",
+      "realName": "",
+      "birthDate": "",
+      "country": "EG",
+      "countryName": "EG",
+      "region": "EMEA",
+      "currentTeamId": "kc",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "kc",
+          "teamName": "Karmine Corp",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "suygetsu",
+      "ign": "SUYGETSU",
+      "realName": "",
+      "birthDate": "",
+      "country": "UN",
+      "countryName": "UN",
+      "region": "EMEA",
+      "currentTeamId": "kc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "kc",
+          "teamName": "Karmine Corp",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "dos9",
+      "ign": "dos9",
+      "realName": "",
+      "birthDate": "",
+      "country": "KZ",
+      "countryName": "KZ",
+      "region": "EMEA",
+      "currentTeamId": "kc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "kc",
+          "teamName": "Karmine Corp",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "lewn",
+      "ign": "Lêwn",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "kc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "kc",
+          "teamName": "Karmine Corp",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "n4rrate",
+      "ign": "N4RRATE",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "EMEA",
+      "currentTeamId": "kc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "kc",
+          "teamName": "Karmine Corp",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "batujnax",
+      "ign": "batujnax",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "fut",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "fut",
+          "teamName": "FUT Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "yetujey",
+      "ign": "yetujey",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "fut",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fut",
+          "teamName": "FUT Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "wo0t",
+      "ign": "Wo0t",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "fut",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fut",
+          "teamName": "FUT Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "aspas",
+      "ign": "aspas",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "EMEA",
+      "currentTeamId": "fut",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fut",
+          "teamName": "FUT Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "hezacoil",
+      "ign": "hezacoil",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "fut",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fut",
+          "teamName": "FUT Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nats",
+      "ign": "nAts",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "EMEA",
+      "currentTeamId": "tl",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "tl",
+          "teamName": "Team Liquid",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kamo",
+      "ign": "kamo",
+      "realName": "",
+      "birthDate": "",
+      "country": "PL",
+      "countryName": "PL",
+      "region": "EMEA",
+      "currentTeamId": "tl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tl",
+          "teamName": "Team Liquid",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "gsr",
+      "ign": "GSR",
+      "realName": "",
+      "birthDate": "",
+      "country": "RS",
+      "countryName": "RS",
+      "region": "EMEA",
+      "currentTeamId": "tl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tl",
+          "teamName": "Team Liquid",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "ign": "Rosé",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "bbl",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "bbl",
+          "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "oroni",
+      "ign": "oroni",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "bbl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "bbl",
+          "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "comeback",
+      "ign": "ComeBack",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "bbl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "bbl",
+          "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "lar0k",
+      "ign": "Lar0k",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "bbl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "bbl",
+          "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "loita",
+      "ign": "Loita",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "bbl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "bbl",
+          "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "marteen",
+      "ign": "marteen",
+      "realName": "",
+      "birthDate": "",
+      "country": "CZ",
+      "countryName": "CZ",
+      "region": "EMEA",
+      "currentTeamId": "fnc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fnc",
+          "teamName": "FNATIC",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kaajak",
+      "ign": "Kaajak",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "fnc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fnc",
+          "teamName": "FNATIC",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "ign": "Cloud",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "EMEA",
+      "currentTeamId": "fnc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fnc",
+          "teamName": "FNATIC",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "benjyfishy",
+      "ign": "benjyfishy",
+      "realName": "",
+      "birthDate": "",
+      "country": "GB",
+      "countryName": "GB",
+      "region": "EMEA",
+      "currentTeamId": "th",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "th",
+          "teamName": "Team Heretics",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "riens",
+      "ign": "RieNs",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "th",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "th",
+          "teamName": "Team Heretics",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "boaster",
+      "ign": "Boaster",
+      "realName": "",
+      "birthDate": "",
+      "country": "GB",
+      "countryName": "GB",
+      "region": "EMEA",
+      "currentTeamId": "m8",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "m8",
+          "teamName": "Gentle Mates",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "magnum",
+      "ign": "MAGNUM",
+      "realName": "",
+      "birthDate": "",
+      "country": "CZ",
+      "countryName": "CZ",
+      "region": "EMEA",
+      "currentTeamId": "m8",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "m8",
+          "teamName": "Gentle Mates",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kozzy",
+      "ign": "kozzy",
+      "realName": "",
+      "birthDate": "",
+      "country": "RO",
+      "countryName": "RO",
+      "region": "EMEA",
+      "currentTeamId": "m8",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "m8",
+          "teamName": "Gentle Mates",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "alfajer",
+      "ign": "Alfajer",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "m8",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "m8",
+          "teamName": "Gentle Mates",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ruxic",
+      "ign": "Ruxic",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "m8",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "m8",
+          "teamName": "Gentle Mates",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "runner",
+      "ign": "runneR",
+      "realName": "",
+      "birthDate": "",
+      "country": "MK",
+      "countryName": "MK",
+      "region": "EMEA",
+      "currentTeamId": "mdr",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "mdr",
+          "teamName": "Mandatory",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "veqaj",
+      "ign": "Veqaj",
+      "realName": "",
+      "birthDate": "",
+      "country": "FR",
+      "countryName": "FR",
+      "region": "EMEA",
+      "currentTeamId": "mdr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mdr",
+          "teamName": "Mandatory",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "starxo",
+      "ign": "starxo",
+      "realName": "",
+      "birthDate": "",
+      "country": "PL",
+      "countryName": "PL",
+      "region": "EMEA",
+      "currentTeamId": "mdr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mdr",
+          "teamName": "Mandatory",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kicks",
+      "ign": "Kicks",
+      "realName": "",
+      "birthDate": "",
+      "country": "EE",
+      "countryName": "EE",
+      "region": "EMEA",
+      "currentTeamId": "mdr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mdr",
+          "teamName": "Mandatory",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "miniboo",
+      "ign": "MiniBoo",
+      "realName": "",
+      "birthDate": "",
+      "country": "LT",
+      "countryName": "LT",
+      "region": "EMEA",
+      "currentTeamId": "mdr",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mdr",
+          "teamName": "Mandatory",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "proxh",
+      "ign": "Proxh",
+      "realName": "",
+      "birthDate": "",
+      "country": "DE",
+      "countryName": "DE",
+      "region": "EMEA",
+      "currentTeamId": "fcb",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "fcb",
+          "teamName": "Barca Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "fit1nho",
+      "ign": "Fit1nho",
+      "realName": "",
+      "birthDate": "",
+      "country": "ES",
+      "countryName": "ES",
+      "region": "EMEA",
+      "currentTeamId": "fcb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fcb",
+          "teamName": "Barca Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "purp0",
+      "ign": "purp0",
+      "realName": "",
+      "birthDate": "",
+      "country": "RU",
+      "countryName": "RU",
+      "region": "EMEA",
+      "currentTeamId": "fcb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fcb",
+          "teamName": "Barca Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "monsterr",
+      "ign": "MONSTERR",
+      "realName": "",
+      "birthDate": "",
+      "country": "CZ",
+      "countryName": "CZ",
+      "region": "EMEA",
+      "currentTeamId": "fcb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fcb",
+          "teamName": "Barca Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "pa1ze",
+      "ign": "Pa1ze",
+      "realName": "",
+      "birthDate": "",
+      "country": "DK",
+      "countryName": "DK",
+      "region": "EMEA",
+      "currentTeamId": "fcb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fcb",
+          "teamName": "Barca Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "tr0ma",
+      "ign": "Tr0mA",
+      "realName": "",
+      "birthDate": "",
+      "country": "MA",
+      "countryName": "MA",
+      "region": "EMEA",
+      "currentTeamId": "mmm",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "mmm",
+          "teamName": "Mix My Miks",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ip0tt",
+      "ign": "ip0TT",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "mmm",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mmm",
+          "teamName": "Mix My Miks",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "yuta",
+      "ign": "Yuta",
+      "realName": "",
+      "birthDate": "",
+      "country": "FR",
+      "countryName": "FR",
+      "region": "EMEA",
+      "currentTeamId": "mmm",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mmm",
+          "teamName": "Mix My Miks",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nyshaa",
+      "ign": "nysHAA",
+      "realName": "",
+      "birthDate": "",
+      "country": "FR",
+      "countryName": "FR",
+      "region": "EMEA",
+      "currentTeamId": "mmm",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mmm",
+          "teamName": "Mix My Miks",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "neptunee",
+      "ign": "Neptunee",
+      "realName": "",
+      "birthDate": "",
+      "country": "FR",
+      "countryName": "FR",
+      "region": "EMEA",
+      "currentTeamId": "mmm",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "mmm",
+          "teamName": "Mix My Miks",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "slaughter",
+      "ign": "Slaughter",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "gs",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "gs",
+          "teamName": "Galatasaray Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nekky",
+      "ign": "nekky",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "gs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "gs",
+          "teamName": "Galatasaray Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "padisah",
+      "ign": "Padisah",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "gs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "gs",
+          "teamName": "Galatasaray Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "werlass",
+      "ign": "WerlasS",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "gs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "gs",
+          "teamName": "Galatasaray Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "zeask",
+      "ign": "Zeask",
+      "realName": "",
+      "birthDate": "",
+      "country": "TR",
+      "countryName": "TR",
+      "region": "EMEA",
+      "currentTeamId": "gs",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "gs",
+          "teamName": "Galatasaray Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "siufatbb",
+      "ign": "SiuFatBB",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "tyl",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "tyl",
+          "teamName": "TYLOO",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "splash",
+      "ign": "splash",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "tyl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tyl",
+          "teamName": "TYLOO",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "slowly",
+      "ign": "slowly",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "tyl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tyl",
+          "teamName": "TYLOO",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "xihe",
+      "ign": "xihe",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "tyl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tyl",
+          "teamName": "TYLOO",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "erv",
+      "ign": "Erv",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "tyl",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "tyl",
+          "teamName": "TYLOO",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "ign": "BerLIN",
+      "realName": "",
+      "birthDate": "",
+      "country": "TW",
+      "countryName": "TW",
+      "region": "CN",
+      "currentTeamId": "jdg",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "jdg",
+          "teamName": "JD Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jkuro",
+      "ign": "jkuro",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "jdg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "jdg",
+          "teamName": "JD Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "zhe",
+      "ign": "zhe",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "jdg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "jdg",
+          "teamName": "JD Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "yuicaw",
+      "ign": "Yuicaw",
+      "realName": "",
+      "birthDate": "",
+      "country": "TW",
+      "countryName": "TW",
+      "region": "CN",
+      "currentTeamId": "jdg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "jdg",
+          "teamName": "JD Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "crownfisher",
+      "ign": "crownfisher",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "jdg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "jdg",
+          "teamName": "JD Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "d4v41",
+      "ign": "d4v41",
+      "realName": "",
+      "birthDate": "",
+      "country": "MY",
+      "countryName": "MY",
+      "region": "CN",
+      "currentTeamId": "xlg",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "xlg",
+          "teamName": "XLG Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "zmjjkk",
+      "ign": "ZmjjKK",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "xlg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xlg",
+          "teamName": "XLG Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "happywei",
+      "ign": "happywei",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "xlg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xlg",
+          "teamName": "XLG Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "sharks",
+      "ign": "Sharks",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "xlg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xlg",
+          "teamName": "XLG Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "stew",
+      "ign": "stew",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "CN",
+      "currentTeamId": "edg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "edg",
+          "teamName": "EDward Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jieni7",
+      "ign": "Jieni7",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "edg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "edg",
+          "teamName": "EDward Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nephh",
+      "ign": "nephh",
+      "realName": "",
+      "birthDate": "",
+      "country": "SG",
+      "countryName": "SG",
+      "region": "CN",
+      "currentTeamId": "blg",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "blg",
+          "teamName": "Bilibili Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "whzy",
+      "ign": "whzy",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "blg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "blg",
+          "teamName": "Bilibili Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "knight",
+      "ign": "Knight",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "blg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "blg",
+          "teamName": "Bilibili Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "alvinboy",
+      "ign": "alvinboy",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "blg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "blg",
+          "teamName": "Bilibili Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "smoggy",
+      "ign": "smoggy",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "blg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "blg",
+          "teamName": "Bilibili Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "k1ra",
+      "ign": "K1ra",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "ag",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "ag",
+          "teamName": "All Gamers",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "shr1mp",
+      "ign": "Shr1mp",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "ag",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "ag",
+          "teamName": "All Gamers",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "iamgrq",
+      "ign": "iamgrq",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "ag",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "ag",
+          "teamName": "All Gamers",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "jinggg",
+      "ign": "Jinggg",
+      "realName": "",
+      "birthDate": "",
+      "country": "SG",
+      "countryName": "SG",
+      "region": "CN",
+      "currentTeamId": "ag",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "ag",
+          "teamName": "All Gamers",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "ign": "Spring",
+      "realName": "",
+      "birthDate": "",
+      "country": "TW",
+      "countryName": "TW",
+      "region": "CN",
+      "currentTeamId": "ag",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "ag",
+          "teamName": "All Gamers",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "ign": "nobody",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "te",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "te",
+          "teamName": "Trace Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "chichoo",
+      "ign": "CHICHOO",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "te",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "te",
+          "teamName": "Trace Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kai",
+      "ign": "Kai",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "te",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "te",
+          "teamName": "Trace Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nicc",
+      "ign": "Nicc",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "te",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "te",
+          "teamName": "Trace Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "satoshi",
+      "ign": "Satoshi",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "wbg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "wbg",
+          "teamName": "Weibo Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "lysoar",
+      "ign": "Lysoar",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "wbg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "wbg",
+          "teamName": "Weibo Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "lucas",
+      "ign": "Lucas",
+      "realName": "",
+      "birthDate": "",
+      "country": "CN",
+      "countryName": "CN",
+      "region": "CN",
+      "currentTeamId": "drg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "drg",
+          "teamName": "Dragon Ranger Gaming",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "artzin",
+      "ign": "artzin",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "loud",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "loud",
+          "teamName": "LOUD",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "tkzin",
+      "ign": "tkzin",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "loud",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "loud",
+          "teamName": "LOUD",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "davih",
+      "ign": "DaviH",
+      "realName": "",
+      "birthDate": "",
+      "country": "PT",
+      "countryName": "PT",
+      "region": "Americas",
+      "currentTeamId": "loud",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "loud",
+          "teamName": "LOUD",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "basic",
+      "ign": "basic",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "loud",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "loud",
+          "teamName": "LOUD",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "cortezia",
+      "ign": "cortezia",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "loud",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "loud",
+          "teamName": "LOUD",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "vora",
+      "ign": "vora",
+      "realName": "",
+      "birthDate": "",
+      "country": "CA",
+      "countryName": "CA",
+      "region": "Americas",
+      "currentTeamId": "100t",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "100t",
+          "teamName": "100 Thieves",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "asuna",
+      "ign": "Asuna",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "100t",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "100t",
+          "teamName": "100 Thieves",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "cryocells",
+      "ign": "Cryocells",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "100t",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "100t",
+          "teamName": "100 Thieves",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "bang",
+      "ign": "bang",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "100t",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "100t",
+          "teamName": "100 Thieves",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "timotino",
+      "ign": "Timotino",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "100t",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "100t",
+          "teamName": "100 Thieves",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kingg",
+      "ign": "kiNgg",
+      "realName": "",
+      "birthDate": "",
+      "country": "CL",
+      "countryName": "CL",
+      "region": "Americas",
+      "currentTeamId": "g2",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "g2",
+          "teamName": "G2 Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "sato",
+      "ign": "Sato",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "g2",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "g2",
+          "teamName": "G2 Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "huynmin",
+      "ign": "HUYNMIN",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Americas",
+      "currentTeamId": "g2",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "g2",
+          "teamName": "G2 Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "leaf",
+      "ign": "leaf",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "g2",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "g2",
+          "teamName": "G2 Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "trent",
+      "ign": "trent",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "g2",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "g2",
+          "teamName": "G2 Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "ethan",
+      "ign": "Ethan",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "nrg",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "nrg",
+          "teamName": "NRG",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "skuba",
+      "ign": "skuba",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "nrg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "nrg",
+          "teamName": "NRG",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "mada",
+      "ign": "mada",
+      "realName": "",
+      "birthDate": "",
+      "country": "CA",
+      "countryName": "CA",
+      "region": "Americas",
+      "currentTeamId": "nrg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "nrg",
+          "teamName": "NRG",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "eeiu",
+      "ign": "eeiu",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "nrg",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "nrg",
+          "teamName": "NRG",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "erde",
+      "ign": "erde",
+      "realName": "",
+      "birthDate": "",
+      "country": "CL",
+      "countryName": "CL",
+      "region": "Americas",
+      "currentTeamId": "lev",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "lev",
+          "teamName": "LEVIATÁN",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "lukxo",
+      "ign": "lukxo",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "lev",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "lev",
+          "teamName": "LEVIATÁN",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "neon",
+      "ign": "Neon",
+      "realName": "",
+      "birthDate": "",
+      "country": "AR",
+      "countryName": "AR",
+      "region": "Americas",
+      "currentTeamId": "lev",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "lev",
+          "teamName": "LEVIATÁN",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "spike",
+      "ign": "spike",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "lev",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "lev",
+          "teamName": "LEVIATÁN",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "blowz",
+      "ign": "blowz",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "lev",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "lev",
+          "teamName": "LEVIATÁN",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "johnqt",
+      "ign": "johnqt",
+      "realName": "",
+      "birthDate": "",
+      "country": "MA",
+      "countryName": "MA",
+      "region": "Americas",
+      "currentTeamId": "sen",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "sen",
+          "teamName": "Sentinels",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "brawk",
+      "ign": "brawk",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "sen",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "sen",
+          "teamName": "Sentinels",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "canezerra",
+      "ign": "canezerra",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "sen",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "sen",
+          "teamName": "Sentinels",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "keiko",
+      "ign": "keiko",
+      "realName": "",
+      "birthDate": "",
+      "country": "GB",
+      "countryName": "GB",
+      "region": "Americas",
+      "currentTeamId": "sen",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "sen",
+          "teamName": "Sentinels",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "oxy",
+      "ign": "OXY",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "sen",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "sen",
+          "teamName": "Sentinels",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kyu",
+      "ign": "Kyu",
+      "realName": "",
+      "birthDate": "",
+      "country": "CA",
+      "countryName": "CA",
+      "region": "Americas",
+      "currentTeamId": "srb",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "srb",
+          "teamName": "SR Black",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "zander",
+      "ign": "zander",
+      "realName": "",
+      "birthDate": "",
+      "country": "CA",
+      "countryName": "CA",
+      "region": "Americas",
+      "currentTeamId": "srb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "srb",
+          "teamName": "SR Black",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "nismo",
+      "ign": "NiSMO",
+      "realName": "",
+      "birthDate": "",
+      "country": "LB",
+      "countryName": "LB",
+      "region": "Americas",
+      "currentTeamId": "srb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "srb",
+          "teamName": "SR Black",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "boni",
+      "ign": "Boni",
+      "realName": "",
+      "birthDate": "",
+      "country": "PH",
+      "countryName": "PH",
+      "region": "Americas",
+      "currentTeamId": "srb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "srb",
+          "teamName": "SR Black",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "ign": "Smoke",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "srb",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "srb",
+          "teamName": "SR Black",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "prozin",
+      "ign": "prozin",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "2g",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "2g",
+          "teamName": "2Game Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "frz",
+      "ign": "frz",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "2g",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "2g",
+          "teamName": "2Game Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "gobera",
+      "ign": "gobera",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "2g",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "2g",
+          "teamName": "2Game Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "xenom",
+      "ign": "xenom",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "2g",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "2g",
+          "teamName": "2Game Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "zanatsu",
+      "ign": "Zanatsu",
+      "realName": "",
+      "birthDate": "",
+      "country": "BR",
+      "countryName": "BR",
+      "region": "Americas",
+      "currentTeamId": "2g",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "2g",
+          "teamName": "2Game Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    }
+  ],
+  "coaches": [
+    {
+      "id": "sacy-coach-t1",
+      "ign": "Sacy",
+      "country": "BR",
+      "role": "Head Coach",
+      "teamId": "t1"
+    },
+    {
+      "id": "sungmin-coach-t1",
+      "ign": "sungmin",
+      "country": "KR",
+      "role": "Assistant Coach",
+      "teamId": "t1"
+    },
+    {
+      "id": "alecks-coach-prx",
+      "ign": "alecks",
+      "country": "FR",
+      "role": "Head Coach",
+      "teamId": "prx"
+    },
+    {
+      "id": "solo-coach-geng",
+      "ign": "solo",
+      "country": "KR",
+      "role": "Head Coach",
+      "teamId": "geng"
+    },
+    {
+      "id": "hsk-coach-geng",
+      "ign": "HSK",
+      "country": "KR",
+      "role": "Assistant Coach",
+      "teamId": "geng"
+    },
+    {
+      "id": "crws-coach-fs",
+      "ign": "Crws",
+      "country": "TH",
+      "role": "Head Coach",
+      "teamId": "fs"
+    },
+    {
+      "id": "theeluvfamily-coach-fs",
+      "ign": "Theeluvfamily",
+      "country": "TH",
+      "role": "Assistant Coach",
+      "teamId": "fs"
+    },
+    {
+      "id": "astell-coach-zeta",
+      "ign": "Astell",
+      "country": "JP",
+      "role": "Head Coach",
+      "teamId": "zeta"
+    },
+    {
+      "id": "xqq-coach-zeta",
+      "ign": "XQQ",
+      "country": "JP",
+      "role": "Assistant Coach",
+      "teamId": "zeta"
+    },
+    {
+      "id": "vorz-coach-cr",
+      "ign": "Vorz",
+      "country": "JP",
+      "role": "Head Coach",
+      "teamId": "cr"
+    },
+    {
+      "id": "northernlights-coach-cr",
+      "ign": "NorthernLights",
+      "country": "JP",
+      "role": "Assistant Coach",
+      "teamId": "cr"
+    },
+    {
+      "id": "tk9-coach-vl",
+      "ign": "TK9",
+      "country": "KR",
+      "role": "Head Coach",
+      "teamId": "vl"
+    },
+    {
+      "id": "jovi-coach-vl",
+      "ign": "jovi",
+      "country": "CU",
+      "role": "Assistant Coach",
+      "teamId": "vl"
+    },
+    {
+      "id": "scutt-coach-vit",
+      "ign": "Scutt",
+      "country": "IE",
+      "role": "Head Coach",
+      "teamId": "vit"
+    },
+    {
+      "id": "slk-coach-vit",
+      "ign": "slk",
+      "country": "RU",
+      "role": "Assistant Coach",
+      "teamId": "vit"
+    },
+    {
+      "id": "ze1sh-coach-kc",
+      "ign": "ZE1SH",
+      "country": "EG",
+      "role": "Head Coach",
+      "teamId": "kc"
+    },
+    {
+      "id": "simoz-coach-kc",
+      "ign": "simoz",
+      "country": "IT",
+      "role": "Assistant Coach",
+      "teamId": "kc"
+    },
+    {
+      "id": "mavera-coach-fut",
+      "ign": "Mavera",
+      "country": "TR",
+      "role": "Head Coach",
+      "teamId": "fut"
+    },
+    {
+      "id": "bambino-coach-fut",
+      "ign": "Bambino",
+      "country": "GB",
+      "role": "Assistant Coach",
+      "teamId": "fut"
+    },
+    {
+      "id": "lohan-coach-tl",
+      "ign": "LohaN",
+      "country": "PT",
+      "role": "Head Coach",
+      "teamId": "tl"
+    },
+    {
+      "id": "yaotzin-coach-tl",
+      "ign": "yaotziN",
+      "country": "PL",
+      "role": "Assistant Coach",
+      "teamId": "tl"
+    },
+    {
+      "id": "key-coach-bbl",
+      "ign": "KEY",
+      "country": "TR",
+      "role": "Head Coach",
+      "teamId": "bbl"
+    },
+    {
+      "id": "ange1-coach-fnc",
+      "ign": "ANGE1",
+      "country": "UA",
+      "role": "Head Coach",
+      "teamId": "fnc"
+    },
+    {
+      "id": "shadow-coach-fnc",
+      "ign": "ShadoW",
+      "country": "SE",
+      "role": "Assistant Coach",
+      "teamId": "fnc"
+    },
+    {
+      "id": "neilzinho-coach-th",
+      "ign": "neilzinho",
+      "country": "GB",
+      "role": "Head Coach",
+      "teamId": "th"
+    },
+    {
+      "id": "weber-coach-th",
+      "ign": "weber",
+      "country": "GB",
+      "role": "Assistant Coach",
+      "teamId": "th"
+    },
+    {
+      "id": "kaplan-coach-m8",
+      "ign": "kaplan",
+      "country": "US",
+      "role": "Head Coach",
+      "teamId": "m8"
+    },
+    {
+      "id": "desmo-coach-m8",
+      "ign": "Desmo",
+      "country": "DK",
+      "role": "Assistant Coach",
+      "teamId": "m8"
+    },
+    {
+      "id": "larsson-coach-mdr",
+      "ign": "Larsson",
+      "country": "FR",
+      "role": "Head Coach",
+      "teamId": "mdr"
+    },
+    {
+      "id": "skazz-coach-mdr",
+      "ign": "SKAZZ",
+      "country": "FR",
+      "role": "Assistant Coach",
+      "teamId": "mdr"
+    },
+    {
+      "id": "meison-coach-fcb",
+      "ign": "meisoN",
+      "country": "ES",
+      "role": "Head Coach",
+      "teamId": "fcb"
+    },
+    {
+      "id": "xikii-coach-fcb",
+      "ign": "xikii",
+      "country": "ES",
+      "role": "Assistant Coach",
+      "teamId": "fcb"
+    },
+    {
+      "id": "fistie-coach-mmm",
+      "ign": "Fistie",
+      "country": "RU",
+      "role": "Head Coach",
+      "teamId": "mmm"
+    },
+    {
+      "id": "n-joy-coach-mmm",
+      "ign": "N-Joy",
+      "country": "DK",
+      "role": "Assistant Coach",
+      "teamId": "mmm"
+    },
+    {
+      "id": "viento-coach-gs",
+      "ign": "Viento",
+      "country": "TR",
+      "role": "Head Coach",
+      "teamId": "gs"
+    },
+    {
+      "id": "fleecs-coach-gs",
+      "ign": "fleecs",
+      "country": "TR",
+      "role": "Assistant Coach",
+      "teamId": "gs"
+    },
+    {
+      "id": "hypnotizing-coach-tyl",
+      "ign": "hypnotizing",
+      "country": "CN",
+      "role": "Assistant Coach",
+      "teamId": "tyl"
+    },
+    {
+      "id": "bail-coach-jdg",
+      "ign": "bail",
+      "country": "KR",
+      "role": "Head Coach",
+      "teamId": "jdg"
+    },
+    {
+      "id": "jexen-coach-jdg",
+      "ign": "JeXeN",
+      "country": "CN",
+      "role": "Assistant Coach",
+      "teamId": "jdg"
+    },
+    {
+      "id": "steady-coach-xlg",
+      "ign": "steady",
+      "country": "RU",
+      "role": "Assistant Coach",
+      "teamId": "xlg"
+    },
+    {
+      "id": "septem7-coach-ag",
+      "ign": "Septem7",
+      "country": "CN",
+      "role": "Assistant Coach",
+      "teamId": "ag"
+    },
+    {
+      "id": "romanilly-coach-loud",
+      "ign": "Romanilly",
+      "country": "AR",
+      "role": "Head Coach",
+      "teamId": "loud"
+    },
+    {
+      "id": "bati-coach-loud",
+      "ign": "Bati",
+      "country": "PT",
+      "role": "Assistant Coach",
+      "teamId": "loud"
+    },
+    {
+      "id": "nbs-coach-100t",
+      "ign": "Nbs",
+      "country": "LT",
+      "role": "Head Coach",
+      "teamId": "100t"
+    },
+    {
+      "id": "d00mbr0s-coach-100t",
+      "ign": "d00mbr0s",
+      "country": "SE",
+      "role": "Assistant Coach",
+      "teamId": "100t"
+    },
+    {
+      "id": "joshrt-coach-g2",
+      "ign": "JoshRT",
+      "country": "US",
+      "role": "Head Coach",
+      "teamId": "g2"
+    },
+    {
+      "id": "shhhack-coach-g2",
+      "ign": "shhhack",
+      "country": "SK",
+      "role": "Assistant Coach",
+      "teamId": "g2"
+    },
+    {
+      "id": "bonkar-coach-nrg",
+      "ign": "bonkar",
+      "country": "SE",
+      "role": "Head Coach",
+      "teamId": "nrg"
+    },
+    {
+      "id": "onur-coach-lev",
+      "ign": "Onur",
+      "country": "AR",
+      "role": "Head Coach",
+      "teamId": "lev"
+    },
+    {
+      "id": "jhein-coach-lev",
+      "ign": "Jhein",
+      "country": "AR",
+      "role": "Assistant Coach",
+      "teamId": "lev"
+    },
+    {
+      "id": "frod-coach-mibr",
+      "ign": "fRoD",
+      "country": "US",
+      "role": "Head Coach",
+      "teamId": "mibr"
+    },
+    {
+      "id": "happy-coach-mibr",
+      "ign": "Happy",
+      "country": "FR",
+      "role": "Assistant Coach",
+      "teamId": "mibr"
+    },
+    {
+      "id": "ewok-coach-sen",
+      "ign": "Ewok",
+      "country": "ZA",
+      "role": "Head Coach",
+      "teamId": "sen"
+    },
+    {
+      "id": "gunter-coach-sen",
+      "ign": "GUNTER",
+      "country": "GB",
+      "role": "Assistant Coach",
+      "teamId": "sen"
+    },
+    {
+      "id": "effys-coach-srb",
+      "ign": "effys",
+      "country": "CA",
+      "role": "Head Coach",
+      "teamId": "srb"
+    },
+    {
+      "id": "oderus-coach-srb",
+      "ign": "Oderus",
+      "country": "US",
+      "role": "Assistant Coach",
+      "teamId": "srb"
+    },
+    {
+      "id": "gaabxx-coach-2g",
+      "ign": "gaabxx",
+      "country": "BR",
+      "role": "Head Coach",
+      "teamId": "2g"
+    }
+  ]
+}
