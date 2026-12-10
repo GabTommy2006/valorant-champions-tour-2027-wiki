@@ -1,0 +1,224 @@
+{
+  "t1": {
+    "x": "https://x.com/T1",
+    "twitch": "https://www.twitch.tv/team/sktt1",
+    "youtube": "https://www.youtube.com/@T1Valorant"
+  },
+  "zeta": {
+    "x": "https://x.com/zetadivision",
+    "twitch": "https://www.twitch.tv/zetadivision",
+    "youtube": "https://www.youtube.com/@ZETADIVISION",
+    "instagram": "https://www.instagram.com/zetadivision"
+  },
+  "sen": {
+    "x": "https://x.com/Sentinels",
+    "twitch": "https://www.twitch.tv/Sentinels",
+    "youtube": "https://www.youtube.com/channel/UCNcWiCgpHVctNxLr3FD04PA",
+    "instagram": "https://www.instagram.com/sentinels"
+  },
+  "geng": {
+    "x": "https://x.com/geng_gold",
+    "twitch": "https://www.twitch.tv/team/geng",
+    "youtube": "https://www.youtube.com/@geng_gold",
+    "instagram": "https://www.instagram.com/geng_gold"
+  },
+  "100t": {
+    "x": "https://x.com/100Thieves",
+    "twitch": "https://www.twitch.tv/100thieves",
+    "youtube": "https://www.youtube.com/@100thieves",
+    "instagram": "https://www.instagram.com/100thieves"
+  },
+  "g2": {
+    "x": "https://x.com/G2esports",
+    "twitch": "https://www.twitch.tv/team/g2esports",
+    "youtube": "https://www.youtube.com/@FollowGamers2",
+    "instagram": "https://www.instagram.com/g2esports"
+  },
+  "cr": {
+    "x": "https://x.com/crazyraccoon406",
+    "youtube": "https://www.youtube.com/channel/UCV3h-YCXiKiMmVupdknm73Q",
+    "instagram": "https://www.instagram.com/crazy_raccoon_official"
+  },
+  "bbl": {
+    "x": "https://x.com/BBL_esports",
+    "twitch": "https://www.twitch.tv/bigbosslayf",
+    "youtube": "https://www.youtube.com/@bblespor",
+    "instagram": "https://www.instagram.com/bblespor"
+  },
+  "tl": {
+    "x": "https://x.com/LiquidValorant",
+    "twitch": "https://www.twitch.tv/team/teamliquid",
+    "youtube": "https://www.youtube.com/@teamliquid",
+    "instagram": "https://www.instagram.com/teamliquid"
+  },
+  "th": {
+    "x": "https://x.com/TeamHeretics",
+    "youtube": "https://www.youtube.com/@teamheretics",
+    "instagram": "https://www.instagram.com/teamheretics/"
+  },
+  "prx": {
+    "x": "https://x.com/pprxteam",
+    "twitch": "https://www.twitch.tv/pprxteam",
+    "youtube": "https://www.youtube.com/channel/UCwlKnVP2b9m2riIqBFrAUfw",
+    "instagram": "https://www.instagram.com/pprxteam"
+  },
+  "kru": {
+    "x": "https://x.com/KRUEsports",
+    "twitch": "https://www.twitch.tv/kruesports",
+    "youtube": "https://www.youtube.com/@kruesports",
+    "instagram": "https://www.instagram.com/kruesports"
+  },
+  "nrg": {
+    "x": "https://x.com/NRGgg",
+    "twitch": "https://www.twitch.tv/team/nrg",
+    "youtube": "https://www.youtube.com/@nrgesports",
+    "instagram": "https://www.instagram.com/nrggram"
+  },
+  "fut": {
+    "x": "https://x.com/futesportsgg",
+    "twitch": "https://www.twitch.tv/futbolistco",
+    "youtube": "https://www.youtube.com/@FutbolistCo",
+    "instagram": "https://www.instagram.com/futesportsgg"
+  },
+  "edg": {
+    "x": "https://x.com/edg_edward",
+    "youtube": "https://www.youtube.com/channel/UCk3CnidZdYE_b67RL2Uq1cA",
+    "instagram": "https://www.instagram.com/edg_official"
+  },
+  "wbg": {
+    "x": "https://x.com/Weibogamingwin"
+  },
+  "vit": {
+    "x": "https://x.com/TeamVitality",
+    "twitch": "https://www.twitch.tv/vitality",
+    "youtube": "https://www.youtube.com/@Team_Vitality",
+    "instagram": "https://www.instagram.com/teamvitality"
+  },
+  "fnc": {
+    "x": "https://x.com/FNATIC",
+    "twitch": "https://www.twitch.tv/fnatic",
+    "youtube": "https://www.youtube.com/@fnaticTV",
+    "instagram": "https://www.instagram.com/fnatic"
+  },
+  "fs": {
+    "x": "https://x.com/fullsense_gg",
+    "twitch": "https://www.twitch.tv/team/fullsense",
+    "youtube": "https://www.youtube.com/channel/UC7lxN7aiZz-Ri7XR3B0h6nQ",
+    "instagram": "https://www.instagram.com/fullsenseteam"
+  },
+  "srb": {
+    "x": "https://x.com/ShopifyRebels",
+    "twitch": "https://www.twitch.tv/ShopifyRebellion",
+    "youtube": "https://www.youtube.com/channel/UCq5XMp8oz8DXJJEeclcWLcA",
+    "instagram": "https://www.instagram.com/shopifyrebellion"
+  },
+  "mibr": {
+    "x": "https://x.com/mibr",
+    "twitch": "https://www.twitch.tv/mibrteam",
+    "youtube": "https://www.youtube.com/@mibr",
+    "instagram": "https://www.instagram.com/mibrteam"
+  },
+  "loud": {
+    "x": "https://x.com/loudgg",
+    "twitch": "https://www.twitch.tv/loud",
+    "instagram": "https://www.instagram.com/loudgg"
+  },
+  "lev": {
+    "x": "https://x.com/LeviatanGG",
+    "twitch": "https://www.twitch.tv/Leviatangg",
+    "youtube": "https://www.youtube.com/channel/UCBxiTChY1AtBDfoNOQAQnEw",
+    "instagram": "https://www.instagram.com/leviatangg"
+  },
+  "rrq": {
+    "x": "https://x.com/teamrrqofficial",
+    "youtube": "https://www.youtube.com/@teamrrq",
+    "instagram": "https://www.instagram.com/teamrrq"
+  },
+  "gs": {
+    "x": "https://x.com/GSEsports",
+    "instagram": "https://www.instagram.com/gsespor"
+  },
+  "kc": {
+    "x": "https://x.com/KarmineCorp",
+    "twitch": "https://www.twitch.tv/kamet0",
+    "youtube": "https://www.youtube.com/channel/UCW5Ma_xnAweFIXCGOAZECAA",
+    "instagram": "https://www.instagram.com/karminecorp"
+  },
+  "mdr": {
+    "x": "https://x.com/MandatoryGG",
+    "twitch": "https://www.twitch.tv/ZeratoR",
+    "youtube": "https://www.youtube.com/c/MandatoryGG",
+    "instagram": "https://www.instagram.com/mandatory.gg"
+  },
+  "tyl": {
+    "x": "https://x.com/tyloogaming"
+  },
+  "blg": {
+    "x": "https://x.com/BilibiliGaming"
+  },
+  "m8": {
+    "x": "https://x.com/gentlemates",
+    "twitch": "https://www.twitch.tv/team/gentlemates",
+    "youtube": "https://www.youtube.com/@teamgentlemates",
+    "instagram": "https://www.instagram.com/gentlemates"
+  },
+  "te": {
+    "x": "https://x.com/TraceEsports_"
+  },
+  "jdg": {
+    "x": "https://x.com/JDGaming"
+  },
+  "vl": {
+    "x": "https://x.com/_VARREL",
+    "youtube": "https://www.youtube.com/@_VARREL",
+    "instagram": "https://www.instagram.com/varrel_esports"
+  },
+  "ag": {
+    "x": "https://x.com/AG_VALORANT"
+  },
+  "drg": {
+    "x": "https://x.com/DRG_off"
+  },
+  "fcb": {
+    "x": "https://x.com/FCBeSports",
+    "twitch": "https://www.twitch.tv/fcbarcelona",
+    "youtube": "https://www.youtube.com/@fcbarcelona",
+    "instagram": "https://www.instagram.com/fcbarcelona"
+  },
+  "2g": {
+    "x": "https://x.com/2GAMEgg",
+    "twitch": "https://www.twitch.tv/2gamebr",
+    "youtube": "https://www.youtube.com/@2GAMEVLR",
+    "instagram": "https://www.instagram.com/2gamegg"
+  },
+  "xlg": {
+    "x": "https://x.com/XLG_Valorant"
+  },
+  "gam": {
+    "x": "https://x.com/GAMesportsVN",
+    "youtube": "https://www.youtube.com/@gamesports",
+    "instagram": "https://www.instagram.com/gamesportsvn"
+  },
+  "fpx": {
+    "x": "https://x.com/FPX_Esports",
+    "youtube": "https://www.youtube.com/@FunPlusPhoeniXOfficial",
+    "instagram": "https://www.instagram.com/fpx.esports"
+  },
+  "drx": {
+    "x": "https://x.com/DRX_GLOBAL",
+    "youtube": "https://www.youtube.com/channel/UCJN5mgLqkPCTVC5v-12gKjQ",
+    "instagram": "https://www.instagram.com/drxglobal"
+  },
+  "optic": {
+    "x": "https://x.com/OpTic",
+    "twitch": "https://www.twitch.tv/OpTicGaming",
+    "youtube": "https://www.youtube.com/@opticnation",
+    "instagram": "https://www.instagram.com/opticgaming"
+  },
+  "nova": {
+    "x": "https://x.com/NovaEsportsTeam",
+    "twitch": "https://www.twitch.tv/novaesports",
+    "youtube": "https://www.youtube.com/@NovaEsports",
+    "instagram": "https://www.instagram.com/novaesportsgg"
+  }
+}

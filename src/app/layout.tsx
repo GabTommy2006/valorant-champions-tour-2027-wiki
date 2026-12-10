@@ -29,7 +29,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="vi"
       className={`${inter.variable} ${chakraPetch.variable} dark h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-[#ece8e1] selection:bg-[#ff4655]/30 selection:text-white">
+      {/* Browser extensions such as Grammarly can add attributes to body before hydration. */}
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-background text-[#ece8e1] selection:bg-[#ff4655]/30 selection:text-white"
+      >
         <Navbar />
         <main className="w-full min-w-0 flex-1 px-4 py-8 sm:px-6 lg:px-8">
           {children}

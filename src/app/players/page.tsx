@@ -3,7 +3,9 @@
 import { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Search, SearchX, Trophy, X } from "lucide-react";
+import { Trophy } from "lucide-react";
+import { CatalogEmptyState, CatalogSearch } from "@/components/CatalogSearch";
+import { normalizeSearch } from "@/lib/normalizeSearch";
 import { CountryFlag } from "@/components/CountryFlag";
 import { PlayerAge } from "@/components/PlayerAge";
 import { RegionFilter } from "@/components/RegionFilter";
@@ -17,10 +19,6 @@ import {
   REGION_STYLES,
 } from "@/lib/vctQueries";
 import type { Region } from "@/types/vct";
-
-function normalizeSearch(value: string) {
-  return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
-}
 
 export default function PlayersPage() {
   const [selectedRegion, setSelectedRegion] = useState<Region | "All">("All");
@@ -66,53 +64,25 @@ export default function PlayersPage() {
       <div className="flex flex-wrap items-center justify-between gap-3 border-y border-[#293545] py-3">
         <RegionFilter value={selectedRegion} onChange={setSelectedRegion} />
 
-        <div className="relative w-full lg:w-80">
-          <Search size={16} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#aab9cc]" />
-          <label htmlFor="player-search" className="sr-only">Tìm tuyển thủ, quốc tịch hoặc đội tuyển</label>
-          <input
-            id="player-search"
-            ref={searchInput}
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="Tìm tuyển thủ, quốc tịch hoặc đội"
-            className="min-h-11 w-full rounded-md border border-[#334052] bg-[#121b24] pr-11 pl-9 text-sm text-white placeholder:text-[#aab9cc] [&::-webkit-search-cancel-button]:hidden"
-          />
-          {query && (
-            <button
-              type="button"
-              aria-label="Xóa tìm kiếm"
-              onClick={clearSearch}
-              className="absolute inset-y-0 right-0 grid w-11 cursor-pointer place-items-center rounded-md text-[#aab9cc] hover:text-white"
-            >
-              <X size={16} aria-hidden="true" />
-            </button>
-          )}
-        </div>
+        <CatalogSearch
+          label="Tìm tuyển thủ, quốc tịch hoặc đội tuyển"
+          placeholder="Tìm tuyển thủ, quốc tịch hoặc đội"
+          value={query}
+          onChange={setQuery}
+          inputRef={searchInput}
+        />
       </div>
 
       <RegionResultCount count={filtered.length} region={selectedRegion} label="tuyển thủ" />
 
       {filtered.length === 0 ? (
-        <div key={selectedRegion} className="region-results grid min-h-64 place-items-center rounded-xl border border-[#293545] bg-[#101720] px-5 py-9 text-center">
-          <div className="mx-auto max-w-sm">
-            <SearchX size={27} strokeWidth={1.6} aria-hidden="true" className="mx-auto mb-3 text-[#ff8993]" />
-            <h2 className="font-display text-xl font-bold text-white">Không tìm thấy tuyển thủ</h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#aab9cc]">
-              Thử tên trong game, tên đội hoặc chọn khu vực khác.
-            </p>
-            <button
-              type="button"
-              onClick={() => {
-                setSelectedRegion("All");
-                clearSearch();
-              }}
-              className="mt-5 inline-flex min-h-11 cursor-pointer items-center rounded-md border border-[#a74d5c] bg-[#ff6572]/12 px-4 text-sm font-semibold text-[#ffb2ba] hover:bg-[#ff6572]/22 hover:text-white"
-            >
-              Xóa bộ lọc
-            </button>
-          </div>
-        </div>
+        <CatalogEmptyState
+          key={selectedRegion}
+          subject="tuyển thủ"
+          query={query}
+          onClear={clearSearch}
+          onReset={selectedRegion !== "All" ? () => setSelectedRegion("All") : undefined}
+        />
       ) : (
         <div key={selectedRegion} className="region-results overflow-hidden rounded-xl border border-[#293545] bg-[#121b24]">
           <table className="w-full table-fixed border-collapse text-left lg:table-auto">

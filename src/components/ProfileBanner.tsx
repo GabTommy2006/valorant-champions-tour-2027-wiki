@@ -13,6 +13,7 @@ interface ProfileBannerProps {
   monogram: string;
   portrait?: boolean;
   titles: number;
+  events?: number;
   status?: string;
   children: ReactNode;
 }
@@ -26,7 +27,7 @@ export function getTeamProfilePalette(team?: Team | null): CSSProperties | undef
 }
 
 export function ProfileBanner({
-  name, region, team, image, monogram, portrait, titles, status, children,
+  name, region, team, image, monogram, portrait, titles, events, status, children,
 }: ProfileBannerProps) {
   const palette = getTeamProfilePalette(team);
 
@@ -52,17 +53,26 @@ export function ProfileBanner({
         </h1>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="profile-banner-label inline-flex items-center gap-1.5 rounded-md border px-2 py-1 text-xs font-semibold">
-            <Image src={wikiAssets.regionIcons[region]} width={17} height={17} alt="" unoptimized className="size-4 shrink-0 object-contain" />
+            <Image src={wikiAssets.regionIcons[region]} width={22} height={22} alt="" unoptimized className="profile-banner-region-icon size-4 shrink-0 object-contain" />
             VCT {region}
           </span>
           {status && <span className="profile-banner-label rounded-md border px-2 py-1 text-xs font-semibold">{status}</span>}
         </div>
         {children}
       </div>
-      <div className="profile-banner-titles">
-        <Trophy size={18} aria-hidden="true" className="profile-banner-highlight" />
-        <span className="font-display text-3xl leading-none font-bold text-white tabular-nums">{titles}</span>
-        <span className="text-xs font-semibold text-[#d8e0ec]">Danh hiệu VCT</span>
+      <div className="profile-banner-summary">
+        <dl className="profile-banner-stats">
+          <div>
+            <dt><Trophy size={21} aria-hidden="true" className="profile-banner-highlight shrink-0" /> Danh hiệu VCT</dt>
+            <dd>{titles}</dd>
+          </div>
+          {events !== undefined && (!portrait || events > 0) && (
+            <div>
+              <dt>Giải VCT đã dự</dt>
+              <dd>{events}</dd>
+            </div>
+          )}
+        </dl>
       </div>
     </section>
   );

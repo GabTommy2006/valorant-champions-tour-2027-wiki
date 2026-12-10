@@ -30,6 +30,7 @@ export interface Team {
   isVct2027Partner?: boolean;
   kickoffStatus?: "Kickoff 2027" | "Cup 1 Qualifier" | "Legacy";
   aliases: TeamAlias[];
+  socials?: PlayerSocials;
   description?: string;
 }
 
@@ -38,6 +39,13 @@ export interface PlayerTeamHistory {
   teamName: string;
   startDate: string;
   endDate: string | null;
+}
+
+export interface PlayerSocials {
+  x?: string;
+  twitch?: string;
+  youtube?: string;
+  instagram?: string;
 }
 
 export interface Player {
@@ -52,12 +60,15 @@ export interface Player {
   role: PlayerRole;
   isIgl?: boolean;
   photoUrl?: string;
+  socials?: PlayerSocials;
   teamHistory: PlayerTeamHistory[];
 }
 
 export interface Coach {
   id: string;
   ign: string;
+  realName?: string;
+  birthDate?: string; // YYYY-MM-DD
   country: string;
   role: "Head Coach" | "Assistant Coach";
   teamId: string;

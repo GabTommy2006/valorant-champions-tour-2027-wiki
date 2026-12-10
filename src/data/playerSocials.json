@@ -1,0 +1,722 @@
+{
+  "stax": {
+    "x": "https://x.com/staxVLRT",
+    "twitch": "https://www.twitch.tv/staxvlrt",
+    "youtube": "https://www.youtube.com/@drxstax9682",
+    "instagram": "https://www.instagram.com/stax__"
+  },
+  "izu": {
+    "x": "https://x.com/iZuvlrt",
+    "twitch": "https://www.twitch.tv/izuvlrt",
+    "youtube": "https://www.youtube.com/@izuvlrt",
+    "instagram": "https://www.instagram.com/t1_izu"
+  },
+  "buzz": {
+    "x": "https://x.com/Buzz_kr",
+    "twitch": "https://www.twitch.tv/buzzkr",
+    "instagram": "https://www.instagram.com/buzz_bbing72"
+  },
+  "crashies": {
+    "x": "https://x.com/Crashies",
+    "twitch": "https://www.twitch.tv/crashies",
+    "youtube": "https://www.youtube.com/@MrCrashies",
+    "instagram": "https://www.instagram.com/Crashies"
+  },
+  "tenz": {
+    "x": "https://x.com/TenZOfficial",
+    "twitch": "https://www.twitch.tv/tenz",
+    "youtube": "https://www.youtube.com/@TenZ",
+    "instagram": "https://www.instagram.com/tenzofficial"
+  },
+  "patmen": {
+    "x": "https://x.com/patmenVLR",
+    "twitch": "https://www.twitch.tv/patmenvlr",
+    "instagram": "https://www.instagram.com/patmennn"
+  },
+  "f0rsaken": {
+    "x": "https://x.com/jasonsusantoo",
+    "twitch": "https://www.twitch.tv/PRXf0rsakeN",
+    "youtube": "https://www.youtube.com/@Jason_Susanto",
+    "instagram": "https://www.instagram.com/jasonsusantoo"
+  },
+  "something": {
+    "x": "https://x.com/smthlikeyou11",
+    "twitch": "https://www.twitch.tv/smthlikeyou11",
+    "youtube": "https://www.youtube.com/channel/UCyTiK5pX90KhAFUzHwzBYzw",
+    "instagram": "https://www.instagram.com/smthlikeyou11"
+  },
+  "invy": {
+    "x": "https://x.com/invyzz",
+    "twitch": "https://www.twitch.tv/invylul"
+  },
+  "primmie": {
+    "x": "https://x.com/SnowFake769437",
+    "twitch": "https://www.twitch.tv/primmieq",
+    "youtube": "https://www.youtube.com/@PrimmieVAL",
+    "instagram": "https://www.instagram.com/keweiiz_"
+  },
+  "ray": {
+    "youtube": "https://www.youtube.com/@ray4c",
+    "instagram": "https://www.instagram.com/rrq_ray4c"
+  },
+  "karon": {
+    "x": "https://x.com/Karonvlrt",
+    "instagram": "https://www.instagram.com/karon_owo"
+  },
+  "mako": {
+    "x": "https://x.com/MakoVlrt",
+    "twitch": "https://www.twitch.tv/makovlrt",
+    "instagram": "https://www.instagram.com/makovlrt"
+  },
+  "dambi": {
+    "x": "https://x.com/Dambi_vlrt",
+    "youtube": "https://www.youtube.com/@dambi0622",
+    "instagram": "https://www.instagram.com/dambi_o6"
+  },
+  "t3xture": {
+    "x": "https://x.com/t3xture_kr",
+    "twitch": "https://www.twitch.tv/t3xturekr",
+    "youtube": "https://www.youtube.com/@t3xture",
+    "instagram": "https://www.instagram.com/t3xture_e"
+  },
+  "kr1stal": {
+    "x": "https://x.com/Kr1stalru",
+    "twitch": "https://www.twitch.tv/kr1stalru",
+    "instagram": "https://www.instagram.com/Kr1stalru"
+  },
+  "killua": {
+    "x": "https://x.com/killuaX456",
+    "twitch": "https://www.twitch.tv/krongx_",
+    "instagram": "https://www.instagram.com/krongx"
+  },
+  "seph1roth": {
+    "x": "https://x.com/seph1roth_x",
+    "twitch": "https://www.twitch.tv/seph1roth_x",
+    "instagram": "https://www.instagram.com/fast.ilmg"
+  },
+  "ara": {
+    "x": "https://x.com/ara999_",
+    "twitch": "https://www.twitch.tv/999ara_"
+  },
+  "syouta": {
+    "x": "https://x.com/SyouTa_fps",
+    "twitch": "https://www.twitch.tv/syouta_fps",
+    "youtube": "https://www.youtube.com/@SyouTaa",
+    "instagram": "https://www.instagram.com/syouta_0109_"
+  },
+  "ken": {
+    "x": "https://x.com/Kenvlrt06",
+    "youtube": "https://www.youtube.com/@kenvlrt"
+  },
+  "eko": {
+    "x": "https://x.com/eKoVLRT",
+    "twitch": "https://www.twitch.tv/ekokr"
+  },
+  "yatsuka": {
+    "x": "https://x.com/yatsuka_07",
+    "twitch": "https://www.twitch.tv/y_tk_07",
+    "youtube": "https://www.youtube.com/@yatsuka_07"
+  },
+  "absol": {
+    "x": "https://x.com/Absol_s",
+    "twitch": "https://www.twitch.tv/absol_dayo"
+  },
+  "xffero": {
+    "x": "https://x.com/davidmichs",
+    "youtube": "https://www.youtube.com/channel/UCodJFu1M15ex_kNfcv9shNw",
+    "instagram": "https://www.instagram.com/davidmichs8"
+  },
+  "jemkin": {
+    "x": "https://x.com/Jemkin1",
+    "twitch": "https://www.twitch.tv/jemkin_"
+  },
+  "monyet": {
+    "x": "https://x.com/cahyanug_",
+    "twitch": "https://www.twitch.tv/monyetvlr",
+    "youtube": "https://www.youtube.com/@monyetvlr",
+    "instagram": "https://www.instagram.com/cahyanug_"
+  },
+  "clz": {
+    "x": "https://x.com/Cluzqhi_3",
+    "twitch": "https://www.twitch.tv/cluzqhi3",
+    "youtube": "https://www.youtube.com/@cluzqhi_3",
+    "instagram": "https://www.instagram.com/cluzqhi3"
+  },
+  "aace": {
+    "x": "https://x.com/Aaceful",
+    "twitch": "https://www.twitch.tv/aaceful",
+    "youtube": "https://www.youtube.com/@Aaceful"
+  },
+  "sugarz3ro": {
+    "x": "https://x.com/SugarZ3roVL",
+    "twitch": "https://www.twitch.tv/sugarz3ro",
+    "youtube": "https://www.youtube.com/@sugarz3ro",
+    "instagram": "https://www.instagram.com/sugarz3ro"
+  },
+  "akame": {
+    "x": "https://x.com/Akame_o3",
+    "twitch": "https://www.twitch.tv/akame_o3",
+    "instagram": "https://www.instagram.com/akame_o3"
+  },
+  "meiy": {
+    "x": "https://x.com/meiyfps",
+    "twitch": "https://www.twitch.tv/meiy_vl",
+    "youtube": "https://www.youtube.com/@Meiyzz",
+    "instagram": "https://www.instagram.com/meiyvlrt"
+  },
+  "crazyguy": {
+    "x": "https://x.com/crazyguyfps",
+    "twitch": "https://www.twitch.tv/crazyguyfps",
+    "youtube": "https://www.youtube.com/@crazyguyFPS",
+    "instagram": "https://www.instagram.com/conganhhhh"
+  },
+  "jinboong": {
+    "x": "https://x.com/JinboongE",
+    "twitch": "https://www.twitch.tv/jinboong"
+  },
+  "ash": {
+    "x": "https://x.com/Ashvlrt"
+  },
+  "foxy9": {
+    "x": "https://x.com/Foxy9fps",
+    "twitch": "https://www.twitch.tv/foxy9fps",
+    "instagram": "https://www.instagram.com/foxy9fps"
+  },
+  "raxcal": {
+    "x": "https://x.com/Raxcal_vlrt",
+    "youtube": "https://www.youtube.com/@RaxcaL_vlrt"
+  },
+  "xuna": {
+    "x": "https://x.com/XuNavlrt",
+    "twitch": "https://www.twitch.tv/xuna_vlrt",
+    "youtube": "https://www.youtube.com/@XuNavlrt",
+    "instagram": "https://www.instagram.com/xorjs_1029"
+  },
+  "jamppi": {
+    "x": "https://x.com/Jamppi_",
+    "twitch": "https://www.twitch.tv/superjamppi",
+    "youtube": "https://www.youtube.com/@Jamppi",
+    "instagram": "https://www.instagram.com/eliasolkkonen"
+  },
+  "chronicle": {
+    "x": "https://x.com/chronicleEZ",
+    "twitch": "https://www.twitch.tv/chronicle",
+    "instagram": "https://www.instagram.com/chroniclevl"
+  },
+  "sayonara": {
+    "x": "https://x.com/VITsayonara",
+    "twitch": "https://www.twitch.tv/sayonaravl",
+    "youtube": "https://www.youtube.com/@sayonarafps"
+  },
+  "profek": {
+    "x": "https://x.com/profekval",
+    "instagram": "https://www.instagram.com/profekval"
+  },
+  "jawgemo": {
+    "x": "https://x.com/jawgemo",
+    "twitch": "https://www.twitch.tv/jawgemo",
+    "youtube": "https://www.youtube.com/@jawgemo",
+    "instagram": "https://www.instagram.com/jawgemo"
+  },
+  "avez": {
+    "x": "https://x.com/AvezValo",
+    "twitch": "https://www.twitch.tv/avezvlr",
+    "instagram": "https://www.instagram.com/hazeemmkhaled"
+  },
+  "suygetsu": {
+    "x": "https://x.com/suygetsu",
+    "twitch": "https://www.twitch.tv/suygetsu",
+    "youtube": "https://www.youtube.com/@suygetsuval",
+    "instagram": "https://www.instagram.com/suygetsu666"
+  },
+  "dos9": {
+    "x": "https://x.com/dos9gg",
+    "twitch": "https://www.twitch.tv/dos9vlr",
+    "youtube": "https://www.youtube.com/@dos9vlr"
+  },
+  "n4rrate": {
+    "x": "https://x.com/N4RRATE",
+    "twitch": "https://www.twitch.tv/N4RRATE"
+  },
+  "batujnax": {
+    "x": "https://x.com/batujnaxvlr",
+    "twitch": "https://www.twitch.tv/batujnax",
+    "youtube": "https://www.youtube.com/@batujnax",
+    "instagram": "https://www.instagram.com/batujnax"
+  },
+  "yetujey": {
+    "x": "https://x.com/yetujey",
+    "twitch": "https://www.twitch.tv/yetujey",
+    "instagram": "https://www.instagram.com/erayetujey"
+  },
+  "wo0t": {
+    "x": "https://x.com/WootVL",
+    "twitch": "https://www.twitch.tv/wootvl",
+    "instagram": "https://www.instagram.com/mert_alkan010"
+  },
+  "aspas": {
+    "x": "https://x.com/aspaszin",
+    "twitch": "https://www.twitch.tv/aspaszin",
+    "youtube": "https://www.youtube.com/@aspaszin",
+    "instagram": "https://www.instagram.com/aspaszin"
+  },
+  "hezacoil": {
+    "x": "https://x.com/hezacoil"
+  },
+  "nats": {
+    "x": "https://x.com/nAts__ss",
+    "twitch": "https://www.twitch.tv/nats",
+    "youtube": "https://www.youtube.com/@nAts__ss",
+    "instagram": "https://www.instagram.com/nats__ss"
+  },
+  "kamo": {
+    "x": "https://x.com/kamoyeess",
+    "instagram": "https://www.instagram.com/kamoyeess"
+  },
+  "gsr": {
+    "x": "https://x.com/GSR233",
+    "twitch": "https://www.twitch.tv/gsr2323"
+  },
+  "rose": {
+    "x": "https://x.com/Roseval0",
+    "twitch": "https://www.twitch.tv/erenrose",
+    "instagram": "https://www.instagram.com/erenrose2"
+  },
+  "oroni": {
+    "x": "https://x.com/oroni1337"
+  },
+  "comeback": {
+    "x": "https://x.com/ComeBackFPS",
+    "youtube": "https://www.youtube.com/@ComeBackFPS"
+  },
+  "lar0k": {
+    "x": "https://x.com/Lar0kvlr",
+    "twitch": "https://www.twitch.tv/lar0kfps",
+    "youtube": "https://www.youtube.com/@lar0kvl"
+  },
+  "loita": {
+    "x": "https://x.com/loitatolo",
+    "twitch": "https://www.twitch.tv/loitatolo",
+    "youtube": "https://www.youtube.com/@loitatolo"
+  },
+  "marteen": {
+    "x": "https://x.com/imthemarteen",
+    "twitch": "https://www.twitch.tv/imthemarteen",
+    "youtube": "https://www.youtube.com/@imthemarteen",
+    "instagram": "https://www.instagram.com/marteeneu"
+  },
+  "kaajak": {
+    "x": "https://x.com/kaajakval",
+    "twitch": "https://www.twitch.tv/kaajak1",
+    "youtube": "https://www.youtube.com/@kaajak5623",
+    "instagram": "https://www.instagram.com/kaajak0"
+  },
+  "cloud": {
+    "x": "https://x.com/cloudezeee",
+    "twitch": "https://www.twitch.tv/cloudvlr",
+    "instagram": "https://www.instagram.com/cloudezeeeee"
+  },
+  "benjyfishy": {
+    "x": "https://x.com/benjyfishy",
+    "twitch": "https://www.twitch.tv/benjyfishy",
+    "youtube": "https://www.youtube.com/@benjyfishy",
+    "instagram": "https://www.instagram.com/benjyfishy"
+  },
+  "riens": {
+    "x": "https://x.com/RieNsfps",
+    "twitch": "https://www.twitch.tv/riensfps",
+    "instagram": "https://www.instagram.com/riensfps"
+  },
+  "boaster": {
+    "x": "https://x.com/OfficialBoaster",
+    "twitch": "https://www.twitch.tv/OfficialBoaster",
+    "youtube": "https://www.youtube.com/@OfficialBoaster",
+    "instagram": "https://www.instagram.com/OfficialBoaster"
+  },
+  "magnum": {
+    "x": "https://x.com/just_magnum",
+    "twitch": "https://www.twitch.tv/justmagnum_",
+    "instagram": "https://www.instagram.com/justmagnum_"
+  },
+  "kozzy": {
+    "x": "https://x.com/kozzyvl",
+    "twitch": "https://www.twitch.tv/kozzyvlr"
+  },
+  "alfajer": {
+    "x": "https://x.com/Alfajervl",
+    "twitch": "https://www.twitch.tv/Alfajer",
+    "youtube": "https://www.youtube.com/@AlfajerVL",
+    "instagram": "https://www.instagram.com/alfajervl"
+  },
+  "ruxic": {
+    "x": "https://x.com/ruxicvlr",
+    "twitch": "https://www.twitch.tv/ruxicfps"
+  },
+  "runner": {
+    "x": "https://x.com/runneR_vlr",
+    "twitch": "https://www.twitch.tv/runner_val",
+    "instagram": "https://www.instagram.com/emil_trajkovski"
+  },
+  "veqaj": {
+    "x": "https://x.com/VeqajVLR"
+  },
+  "starxo": {
+    "x": "https://x.com/starxo5",
+    "twitch": "https://www.twitch.tv/starxo_",
+    "youtube": "https://www.youtube.com/@starXo5",
+    "instagram": "https://www.instagram.com/starxito"
+  },
+  "kicks": {
+    "x": "https://x.com/KicksVAL",
+    "twitch": "https://www.twitch.tv/kicksval"
+  },
+  "miniboo": {
+    "x": "https://x.com/M1niBoo",
+    "twitch": "https://www.twitch.tv/minibo0",
+    "instagram": "https://www.instagram.com/dominykas_miniboo"
+  },
+  "proxh": {
+    "x": "https://x.com/proxhh",
+    "twitch": "https://www.twitch.tv/proxhh"
+  },
+  "fit1nho": {
+    "x": "https://x.com/fit1nho",
+    "twitch": "https://www.twitch.tv/fit1nho"
+  },
+  "purp0": {
+    "x": "https://x.com/purp03",
+    "twitch": "https://www.twitch.tv/purp0"
+  },
+  "monsterr": {
+    "x": "https://x.com/aMONSTEERR",
+    "twitch": "https://www.twitch.tv/amonsteerr",
+    "instagram": "https://www.instagram.com/monsteerr_op"
+  },
+  "pa1ze": {
+    "x": "https://x.com/Pa1zee",
+    "twitch": "https://www.twitch.tv/Pa1ze"
+  },
+  "tr0ma": {
+    "x": "https://x.com/Tr0mA_",
+    "twitch": "https://www.twitch.tv/Tr0ma_"
+  },
+  "ip0tt": {
+    "x": "https://x.com/Ipottfps",
+    "twitch": "https://www.twitch.tv/ip0ttfps",
+    "instagram": "https://www.instagram.com/yigitkaradenizz"
+  },
+  "yuta": {
+    "x": "https://x.com/SsjYuta",
+    "twitch": "https://www.twitch.tv/ssjyuta"
+  },
+  "nyshaa": {
+    "x": "https://x.com/nyshaVLR",
+    "twitch": "https://www.twitch.tv/nysha999"
+  },
+  "neptunee": {
+    "x": "https://x.com/neptuneevlrrr",
+    "twitch": "https://www.twitch.tv/neptuneevlr"
+  },
+  "slaughter": {
+    "x": "https://x.com/Slaughtervlr",
+    "twitch": "https://www.twitch.tv/slaughtervl"
+  },
+  "nekky": {
+    "x": "https://x.com/nekkyvl",
+    "twitch": "https://www.twitch.tv/nekkyvl",
+    "youtube": "https://www.youtube.com/@nekkyvl",
+    "instagram": "https://www.instagram.com/anildagdeviren1"
+  },
+  "padisah": {
+    "x": "https://x.com/padisahvalorant"
+  },
+  "werlass": {
+    "x": "https://x.com/werlass_",
+    "instagram": "https://www.instagram.com/metin_ln"
+  },
+  "zeask": {
+    "x": "https://x.com/Zeaskvl"
+  },
+  "siufatbb": {
+    "x": "https://x.com/SiuFat",
+    "twitch": "https://www.twitch.tv/siufatbbpkh",
+    "youtube": "https://www.youtube.com/channel/UCtBZBJgaE2Fv0lWLTDJMZPg",
+    "instagram": "https://www.instagram.com/siufat_pkh"
+  },
+  "splash": {
+    "x": "https://x.com/mosescj14",
+    "twitch": "https://www.twitch.tv/splashvlrt",
+    "instagram": "https://www.instagram.com/moses.christophe"
+  },
+  "berlin": {
+    "x": "https://x.com/berlin0419",
+    "twitch": "https://www.twitch.tv/berlin_0419",
+    "instagram": "https://www.instagram.com/berrrrlinnnn"
+  },
+  "yuicaw": {
+    "x": "https://x.com/yuicawfps",
+    "youtube": "https://www.youtube.com/channel/UCC27aNTJSoCBI27YbO4l4NQ",
+    "instagram": "https://www.instagram.com/yuicaw_0220"
+  },
+  "d4v41": {
+    "x": "https://x.com/d4v41vlr",
+    "twitch": "https://www.twitch.tv/prxd4v41",
+    "youtube": "https://www.youtube.com/@d4v41",
+    "instagram": "https://www.instagram.com/khalish.rusyaidee"
+  },
+  "zmjjkk": {
+    "x": "https://x.com/zmjjkk"
+  },
+  "happywei": {
+    "x": "https://x.com/happywei_413",
+    "twitch": "https://www.twitch.tv/happywe1",
+    "instagram": "https://www.instagram.com/happywei_413"
+  },
+  "stew": {
+    "x": "https://x.com/X_stewyc",
+    "twitch": "https://www.twitch.tv/stew_fps"
+  },
+  "nephh": {
+    "x": "https://x.com/nephhyJESUS",
+    "twitch": "https://www.twitch.tv/nephhhy",
+    "youtube": "https://www.youtube.com/@nephh-7435",
+    "instagram": "https://www.instagram.com/m4rcusss_"
+  },
+  "whzy": {
+    "x": "https://x.com/BLGwhzy"
+  },
+  "knight": {
+    "x": "https://x.com/BLG_KnightQaQ"
+  },
+  "alvinboy": {
+    "x": "https://x.com/alvinboyfps",
+    "twitch": "https://www.twitch.tv/nico1wni",
+    "youtube": "https://www.youtube.com/@nico1wnl"
+  },
+  "smoggy": {
+    "x": "https://x.com/SmoggyO_o"
+  },
+  "jinggg": {
+    "x": "https://x.com/Jingggxd",
+    "twitch": "https://www.twitch.tv/jingggxd",
+    "youtube": "https://www.youtube.com/@prxjinggg",
+    "instagram": "https://www.instagram.com/jingggxd"
+  },
+  "spring": {
+    "x": "https://x.com/SpringVLRT"
+  },
+  "nobody": {
+    "x": "https://x.com/nobodyVal"
+  },
+  "chichoo": {
+    "x": "https://x.com/EDGCHICHOO"
+  },
+  "nicc": {
+    "instagram": "https://www.instagram.com/niccc1031"
+  },
+  "satoshi": {
+    "x": "https://x.com/SatoshiFelix"
+  },
+  "lysoar": {
+    "x": "https://x.com/lysoar21586"
+  },
+  "lucas": {
+    "x": "https://x.com/iuc43",
+    "youtube": "https://www.youtube.com/@lucasdeeznuts"
+  },
+  "artzin": {
+    "x": "https://x.com/1artzin",
+    "twitch": "https://www.twitch.tv/artzinxn",
+    "instagram": "https://www.instagram.com/1artzin"
+  },
+  "tkzin": {
+    "x": "https://x.com/tkzinvlr",
+    "twitch": "https://www.twitch.tv/fpstkzinn",
+    "youtube": "https://www.youtube.com/@tkzinn6064",
+    "instagram": "https://www.instagram.com/enzozimiani"
+  },
+  "davih": {
+    "x": "https://x.com/DaviHIX",
+    "youtube": "https://www.youtube.com/c/DaviHIX",
+    "instagram": "https://www.instagram.com/davidcruz.221"
+  },
+  "basic": {
+    "x": "https://x.com/basicvlr",
+    "twitch": "https://www.twitch.tv/basicvlr",
+    "instagram": "https://www.instagram.com/basicvlr"
+  },
+  "cortezia": {
+    "x": "https://x.com/corteziafps",
+    "twitch": "https://www.twitch.tv/corteziafps",
+    "youtube": "https://www.youtube.com/@corteziafps",
+    "instagram": "https://www.instagram.com/corteziafps"
+  },
+  "vora": {
+    "x": "https://x.com/vorazune",
+    "twitch": "https://www.twitch.tv/v0ra"
+  },
+  "asuna": {
+    "x": "https://x.com/Asunaa",
+    "twitch": "https://www.twitch.tv/AsunaWEEB",
+    "youtube": "https://www.youtube.com/@asuna495"
+  },
+  "cryocells": {
+    "x": "https://x.com/Cryocells_",
+    "twitch": "https://www.twitch.tv/Cryocells",
+    "youtube": "https://www.youtube.com/@Cryocells",
+    "instagram": "https://www.instagram.com/cryohcells"
+  },
+  "bang": {
+    "x": "https://x.com/bangzerra",
+    "twitch": "https://www.twitch.tv/bangzerra"
+  },
+  "timotino": {
+    "x": "https://x.com/Timotino7",
+    "twitch": "https://www.twitch.tv/Timotino07",
+    "youtube": "https://www.youtube.com/@Timotino_07"
+  },
+  "kingg": {
+    "x": "https://x.com/kiNggfps",
+    "twitch": "https://www.twitch.tv/kinggfps",
+    "instagram": "https://www.instagram.com/kinggfps_"
+  },
+  "sato": {
+    "x": "https://x.com/sato_pequeno",
+    "twitch": "https://www.twitch.tv/anao_sato",
+    "youtube": "https://www.youtube.com/@anaosato",
+    "instagram": "https://www.instagram.com/anao_sato"
+  },
+  "huynmin": {
+    "x": "https://x.com/HyunminVAL",
+    "twitch": "https://www.twitch.tv/hyunminyt",
+    "instagram": "https://www.instagram.com/hyunmin1337"
+  },
+  "leaf": {
+    "x": "https://x.com/leaf_cs",
+    "twitch": "https://www.twitch.tv/1leaff"
+  },
+  "trent": {
+    "x": "https://x.com/trentFPS",
+    "twitch": "https://www.twitch.tv/trent_fps",
+    "instagram": "https://www.instagram.com/trent.cairns12"
+  },
+  "ethan": {
+    "x": "https://x.com/ethanarnold",
+    "twitch": "https://www.twitch.tv/ethancs",
+    "youtube": "https://www.youtube.com/@EthanArnold",
+    "instagram": "https://www.instagram.com/ethanarnold"
+  },
+  "skuba": {
+    "x": "https://x.com/skubacs",
+    "instagram": "https://www.instagram.com/loganjenkinz"
+  },
+  "mada": {
+    "x": "https://x.com/madafps",
+    "twitch": "https://www.twitch.tv/madaa",
+    "youtube": "https://www.youtube.com/@madafps1"
+  },
+  "eeiu": {
+    "x": "https://x.com/777eeiu",
+    "twitch": "https://www.twitch.tv/eeiu",
+    "youtube": "https://www.youtube.com/@eeiu777",
+    "instagram": "https://www.instagram.com/777eeiu"
+  },
+  "zekken": {
+    "x": "https://x.com/zekkenVAL",
+    "twitch": "https://www.twitch.tv/zekken",
+    "youtube": "https://www.youtube.com/@zekkenVAL",
+    "instagram": "https://www.instagram.com/zekkenval"
+  },
+  "erde": {
+    "x": "https://x.com/erdeatovich",
+    "twitch": "https://www.twitch.tv/erdea1_",
+    "instagram": "https://www.instagram.com/erdevlr"
+  },
+  "lukxo": {
+    "x": "https://x.com/lukxo019",
+    "twitch": "https://www.twitch.tv/luk_xoxo",
+    "instagram": "https://www.instagram.com/lukxo019"
+  },
+  "neon": {
+    "x": "https://x.com/neonnnval",
+    "twitch": "https://www.twitch.tv/neonnvlr",
+    "instagram": "https://www.instagram.com/neonnssj"
+  },
+  "spike": {
+    "x": "https://x.com/spikezinho_",
+    "twitch": "https://www.twitch.tv/spikezinho_",
+    "instagram": "https://www.instagram.com/spikezinhovlr"
+  },
+  "blowz": {
+    "x": "https://x.com/blowzval",
+    "twitch": "https://www.twitch.tv/blowzval",
+    "youtube": "https://www.youtube.com/@blowzz6001",
+    "instagram": "https://www.instagram.com/blowzvlr"
+  },
+  "johnqt": {
+    "x": "https://x.com/1johnqt",
+    "twitch": "https://www.twitch.tv/johnqtcs",
+    "youtube": "https://www.youtube.com/c/johnqt",
+    "instagram": "https://www.instagram.com/1johnqt"
+  },
+  "brawk": {
+    "x": "https://x.com/brawk",
+    "twitch": "https://www.twitch.tv/brawk"
+  },
+  "canezerra": {
+    "x": "https://x.com/canezerra",
+    "twitch": "https://www.twitch.tv/canezerra"
+  },
+  "keiko": {
+    "x": "https://x.com/keikofps",
+    "twitch": "https://www.twitch.tv/keikofps"
+  },
+  "oxy": {
+    "x": "https://x.com/Lft_Oxy",
+    "twitch": "https://www.twitch.tv/LFToxy_val"
+  },
+  "kyu": {
+    "x": "https://x.com/kyu_aim",
+    "twitch": "https://www.twitch.tv/kyu_frag"
+  },
+  "zander": {
+    "x": "https://x.com/zander_fps",
+    "twitch": "https://www.twitch.tv/zanderfps",
+    "youtube": "https://www.youtube.com/c/SoaRZander"
+  },
+  "nismo": {
+    "x": "https://x.com/NiSMO_VAL"
+  },
+  "boni": {
+    "x": "https://x.com/BoniFaci0_",
+    "twitch": "https://www.twitch.tv/bonifaci0_",
+    "youtube": "https://www.youtube.com/@BoniFaci0_val"
+  },
+  "smoke": {
+    "x": "https://x.com/teamsmokez"
+  },
+  "prozin": {
+    "x": "https://x.com/prozin_sales",
+    "instagram": "https://www.instagram.com/prozin.sales"
+  },
+  "frz": {
+    "x": "https://x.com/frzgod",
+    "twitch": "https://www.twitch.tv/frzgod",
+    "instagram": "https://www.instagram.com/frzgod1"
+  },
+  "gobera": {
+    "x": "https://x.com/goberafps",
+    "twitch": "https://www.twitch.tv/goberaa",
+    "instagram": "https://www.instagram.com/goberaaa"
+  },
+  "xenom": {
+    "x": "https://x.com/xenomzin",
+    "twitch": "https://www.twitch.tv/xenomzin",
+    "instagram": "https://www.instagram.com/xenomzin"
+  },
+  "zanatsu": {
+    "x": "https://x.com/Zanatsufps",
+    "twitch": "https://www.twitch.tv/Zanatsu1fps",
+    "instagram": "https://www.instagram.com/zanatsuk1"
+  }
+}

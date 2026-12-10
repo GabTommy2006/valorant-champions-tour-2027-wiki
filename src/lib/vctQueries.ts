@@ -3,7 +3,10 @@ import vctHistory from "@/data/vctHistory2021_2026.json";
 import rosters2027 from "@/data/rosters2027.json";
 import playerCareers from "@/data/playerCareers2021_2026.json";
 import playerBios from "@/data/playerBios.json";
-import { Coach, EventCategory, Participation, Player, Region, Team, VctEvent } from "@/types/vct";
+import coachBios from "@/data/coachBios.json";
+import playerSocials from "@/data/playerSocials.json";
+import teamSocials from "@/data/teamSocials.json";
+import { Coach, EventCategory, Participation, Player, PlayerSocials, Region, Team, VctEvent } from "@/types/vct";
 
 interface PlayerCareerEntry {
   topAgents: string[];
@@ -24,12 +27,29 @@ interface PlayerCareerEntry {
 
 const HISTORY_EVENTS = vctHistory.events as VctEvent[];
 const HISTORY_PARTICIPATIONS = vctHistory.participations as Participation[];
-const ROSTER_COACHES = rosters2027.coaches as Coach[];
 const PLAYER_CAREERS = playerCareers as Record<string, PlayerCareerEntry>;
 const PLAYER_BIOS = playerBios as Record<
   string,
   { realName: string; birthDate: string }
 >;
+const COACH_BIOS = coachBios as Record<
+  string,
+  { realName: string; birthDate: string }
+>;
+const PLAYER_SOCIALS = playerSocials as Record<string, PlayerSocials>;
+const TEAM_SOCIALS = teamSocials as Record<string, PlayerSocials>;
+const ALL_TEAMS: Team[] = TEAMS.map((t) => ({
+  ...t,
+  socials: TEAM_SOCIALS[t.id],
+}));
+const ROSTER_COACHES: Coach[] = (rosters2027.coaches as Coach[]).map((c) => {
+  const bio = COACH_BIOS[c.id];
+  return {
+    ...c,
+    realName: bio?.realName || c.realName || "",
+    birthDate: bio?.birthDate || c.birthDate || "",
+  };
+});
 
 const MOCK_PLAYERS_BY_IGN = new Map(
   MOCK_PLAYERS.map((p) => [p.ign.toLowerCase(), p])
@@ -77,6 +97,7 @@ const ALL_PLAYERS: Player[] = (rosters2027.players as Player[]).map((p) => {
     realName: bio?.realName || existing?.realName || p.realName,
     birthDate: bio?.birthDate || existing?.birthDate || p.birthDate,
     role: p.isIgl ? "IGL" : existing?.role || p.role,
+    socials: PLAYER_SOCIALS[p.id],
     teamHistory,
   };
 });
@@ -125,15 +146,15 @@ function formatShortEventLabel(event: VctEvent): string {
 }
 
 export function getVct2027Teams(): Team[] {
-  return TEAMS.filter((t) => t.isVct2027);
+  return ALL_TEAMS.filter((t) => t.isVct2027);
 }
 
 export function getAllTeams(): Team[] {
-  return TEAMS;
+  return ALL_TEAMS;
 }
 
 export function getTeamById(id: string): Team | undefined {
-  return TEAMS.find((t) => t.id === id);
+  return ALL_TEAMS.find((t) => t.id === id);
 }
 
 export function getTeamRoster(teamId: string): Player[] {

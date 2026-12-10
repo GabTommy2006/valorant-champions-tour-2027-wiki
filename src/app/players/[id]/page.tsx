@@ -4,6 +4,7 @@ import { CountryFlag } from "@/components/CountryFlag";
 import { PlayerAge } from "@/components/PlayerAge";
 import { AchievementCategory } from "@/components/AchievementCategory";
 import { ProfileBanner } from "@/components/ProfileBanner";
+import { ProfileSocialLinks } from "@/components/ProfileSocialLinks";
 import { getAgentIcon, getTeamLogoByName, wikiAssets } from "@/data/wikiAssets";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
@@ -48,6 +49,7 @@ async function PlayerDetails({ params }: Pick<PageProps<"/players/[id]">, "param
     ? getTeamById(player.currentTeamId)
     : null;
   const participations = getPlayerParticipations(player.id);
+  const debutYear = participations.at(-1)?.event.year;
   const topAgents = getPlayerTopAgents(player.id);
   const bestPlacements = getBestPlacements(participations);
   const titles = participations.filter((p) => p.placementRank === 1);
@@ -76,16 +78,17 @@ async function PlayerDetails({ params }: Pick<PageProps<"/players/[id]">, "param
         monogram={player.ign.slice(0, 2).toUpperCase()}
         portrait
         titles={titles.length}
+        events={new Set(participations.map(({ eventId }) => eventId)).size}
         status={player.isIgl ? "IGL" : player.role}
       >
-        {player.realName && <p className="mt-3 text-sm font-medium text-[#d8e0ec] sm:text-base">{player.realName}</p>}
+        {player.realName && <p className="mt-4 text-lg leading-snug font-medium text-[#d8e0ec] sm:text-2xl">{player.realName}</p>}
         <dl className="profile-banner-facts">
           <div>
             <dt>Đội hiện tại</dt>
             <dd>
               {currentTeam ? (
                 <Link href={`/teams/${currentTeam.id}`} className="profile-banner-highlight inline-flex items-center gap-2 hover:underline">
-                  {currentLogo && <Image src={currentLogo} width={22} height={22} alt="" unoptimized className="size-5.5 shrink-0 object-contain" />}
+                  {currentLogo && <Image src={currentLogo} width={30} height={30} alt="" unoptimized className="size-7.5 shrink-0 object-contain" />}
                   {currentTeam.name}
                 </Link>
               ) : "Chưa có đội"}
@@ -93,34 +96,43 @@ async function PlayerDetails({ params }: Pick<PageProps<"/players/[id]">, "param
           </div>
           <div>
             <dt>{player.country === "UN" ? "Cờ hiển thị" : "Quốc tịch"}</dt>
-            <dd><CountryFlag code={player.country} /></dd>
+            <dd><CountryFlag code={player.country} className="[&_img]:h-4 [&_img]:w-6" /></dd>
           </div>
           <div>
             <dt>Ngày sinh</dt>
             <dd><PlayerAge birthDate={player.birthDate} mode="full" /></dd>
           </div>
+          {debutYear !== undefined && (
+            <div>
+              <dt>Năm ra mắt VCT</dt>
+              <dd className="tabular-nums">{debutYear}</dd>
+            </div>
+          )}
         </dl>
         {topAgents.length > 0 && (
-          <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
-            <span className="mr-1 text-[#d8e0ec]">Agent thường chơi</span>
+          <div className="mt-5 border-t border-white/15 pt-4">
+            <p className="mb-2.5 text-base font-semibold text-[#d8e0ec]">Agent thường chơi</p>
+            <ul className="flex flex-wrap gap-2">
             {topAgents.map((agent) => (
-              <span
+              <li
                 key={agent}
-                title={agent}
-                className="profile-banner-label inline-flex size-9 items-center justify-center overflow-hidden rounded-lg border p-0.5"
+                className="profile-banner-label inline-flex items-center gap-2 rounded-lg border py-1 pr-2.5 pl-1 text-sm font-medium"
               >
                 <Image
                   src={getAgentIcon(agent)}
-                  width={36}
-                  height={36}
-                  alt={agent}
+                  width={44}
+                  height={44}
+                  alt=""
                   unoptimized
-                  className="size-full rounded-[5px] object-cover"
+                  className="size-10 shrink-0 rounded-md object-cover sm:size-11"
                 />
-              </span>
+                {agent}
+              </li>
             ))}
+            </ul>
           </div>
         )}
+        <ProfileSocialLinks socials={player.socials} />
       </ProfileBanner>
 
       {/* Best Placements */}

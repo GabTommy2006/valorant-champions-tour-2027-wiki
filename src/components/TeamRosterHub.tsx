@@ -1,11 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { wikiAssets } from "@/data/wikiAssets";
-import { Search, Trophy, ArrowUpRight } from "lucide-react";
+import { Trophy, ArrowUpRight } from "lucide-react";
 import { Player, Region, Team } from "@/types/vct";
+import { CatalogEmptyState, CatalogSearch } from "@/components/CatalogSearch";
+import { normalizeSearch } from "@/lib/normalizeSearch";
 import { CountryFlag } from "@/components/CountryFlag";
 import { RegionFilter } from "@/components/RegionFilter";
 import { RegionResultCount } from "@/components/RegionResultCount";
@@ -31,10 +33,11 @@ export function TeamRosterHub({
 }: TeamRosterHubProps) {
   const [selectedRegion, setSelectedRegion] = useState<Region | "All">("All");
   const [query, setQuery] = useState("");
+  const searchInput = useRef<HTMLInputElement>(null);
   const [includeLegacy, setIncludeLegacy] = useState(false);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = normalizeSearch(query.trim());
     return items.filter(({ team, roster }) => {
       if (!showLegacyToggle && !team.isVct2027) return false;
       if (showLegacyToggle && !includeLegacy && !team.isVct2027) return false;
@@ -42,16 +45,16 @@ export function TeamRosterHub({
       if (!q) return true;
 
       const matchName =
-        team.name.toLowerCase().includes(q) ||
-        team.tag.toLowerCase().includes(q);
+        normalizeSearch(team.name).includes(q) ||
+        normalizeSearch(team.tag).includes(q);
       const matchAlias = team.aliases.some(
         (a) =>
-          a.name.toLowerCase().includes(q) || a.tag.toLowerCase().includes(q)
+          normalizeSearch(a.name).includes(q) || normalizeSearch(a.tag).includes(q)
       );
       const matchPlayer = roster.some(
         (p) =>
-          p.ign.toLowerCase().includes(q) ||
-          p.realName.toLowerCase().includes(q)
+          normalizeSearch(p.ign).includes(q) ||
+          normalizeSearch(p.realName).includes(q)
       );
 
       return matchName || matchAlias || matchPlayer;
@@ -65,17 +68,13 @@ export function TeamRosterHub({
       <div className="flex flex-wrap items-center justify-between gap-3 border-y border-[#293545] py-3">
         <RegionFilter value={selectedRegion} onChange={setSelectedRegion} />
 
-        <label className="relative w-full sm:w-72">
-          <Search size={16} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#aab9cc]" />
-          <span className="sr-only">Tìm đội, tên cũ hoặc tuyển thủ</span>
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm đội, tên cũ hoặc tuyển thủ"
-            className="min-h-11 w-full rounded-md border border-[#334052] bg-[#121b24] pr-3 pl-9 text-sm text-white placeholder:text-[#aab9cc]"
-          />
-        </label>
+        <CatalogSearch
+          label="Tìm đội, tên cũ hoặc tuyển thủ"
+          placeholder="Tìm đội, tên cũ hoặc tuyển thủ"
+          value={query}
+          onChange={setQuery}
+          inputRef={searchInput}
+        />
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-[#aab9cc]">
@@ -110,20 +109,19 @@ export function TeamRosterHub({
       </div>
 
       {filtered.length === 0 ? (
-        <div key={selectedRegion} className="region-results rounded-xl border border-[#293545] bg-[#121b24] px-6 py-10 text-center">
-          <p className="text-sm text-[#d2dae5]">Không tìm thấy đội tuyển phù hợp.</p>
-          <button
-            type="button"
-            onClick={() => {
-              setQuery("");
-              setSelectedRegion("All");
-              setIncludeLegacy(false);
-            }}
-            className="mt-2 min-h-11 cursor-pointer text-sm font-semibold text-[#ff8993] hover:underline"
-          >
-            Xóa bộ lọc
-          </button>
-        </div>
+        <CatalogEmptyState
+          key={selectedRegion}
+          subject="đội tuyển"
+          query={query}
+          onClear={() => {
+            setQuery("");
+            searchInput.current?.focus();
+          }}
+          onReset={selectedRegion !== "All" || includeLegacy ? () => {
+            setSelectedRegion("All");
+            setIncludeLegacy(false);
+          } : undefined}
+        />
       ) : (
         <ul key={selectedRegion} className="team-card-grid">
           {filtered.map(({ team, roster, titlesCount, internationalTitles }, index) => {

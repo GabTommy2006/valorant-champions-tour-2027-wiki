@@ -3,6 +3,7 @@ import { CountryFlag } from "@/components/CountryFlag";
 import { PlayerAge } from "@/components/PlayerAge";
 import { AchievementCategory } from "@/components/AchievementCategory";
 import { getTeamProfilePalette, ProfileBanner } from "@/components/ProfileBanner";
+import { ProfileSocialLinks } from "@/components/ProfileSocialLinks";
 import { wikiAssets } from "@/data/wikiAssets";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -48,6 +49,7 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
   const roster = getTeamRoster(team.id);
   const coaches = getTeamCoaches(team.id);
   const participations = getTeamParticipations(team.id);
+  const debutYear = participations.at(-1)?.event.year;
   const bestPlacements = getBestPlacements(participations);
   const titles = participations.filter((p) => p.placementRank === 1);
   const teamLogo = wikiAssets.teamLogos[team.id];
@@ -74,12 +76,13 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
         image={teamLogo}
         monogram={team.tag}
         titles={titles.length}
+        events={new Set(participations.map(({ eventId }) => eventId)).size}
         status={team.isVct2027Partner ? "Đối tác VCT 2027" : team.isVct2027 ? "Mùa 2027" : "Đội lịch sử"}
       >
         <dl className="profile-banner-facts">
           <div>
             <dt>Quốc gia</dt>
-            <dd><CountryFlag code={team.country} /></dd>
+            <dd><CountryFlag code={team.country} className="[&_img]:h-4 [&_img]:w-6" /></dd>
           </div>
           <div>
             <dt>Thành lập đội VALORANT</dt>
@@ -91,6 +94,12 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
               <dd>{team.orgFoundedYear}</dd>
             </div>
           )}
+          {debutYear && (
+            <div>
+              <dt>Năm ra mắt VCT</dt>
+              <dd className="tabular-nums">{debutYear}</dd>
+            </div>
+          )}
         </dl>
         {team.aliases.length > 0 && (
           <p className="mt-3 text-sm leading-relaxed text-[#d8e0ec]">
@@ -99,7 +108,8 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
             {team.aliases.map((alias) => `${alias.name} (${alias.period})`).join(" · ")}
           </p>
         )}
-        {team.description && <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-[#d8e0ec]">{team.description}</p>}
+        {team.description && <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-[#d8e0ec] sm:text-base">{team.description}</p>}
+        <ProfileSocialLinks socials={team.socials} />
       </ProfileBanner>
 
       {/* Best Placements */}
@@ -221,11 +231,19 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
                         <h4 className="font-display text-xl leading-tight font-bold text-white [overflow-wrap:anywhere]">
                           {coach.ign}
                         </h4>
+                        {coach.realName && (
+                          <p className="mt-1 text-xs leading-relaxed text-[#d8e0ec] [overflow-wrap:anywhere]">
+                            {coach.realName}
+                          </p>
+                        )}
                         <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#d8e0ec]">
                           <span className="profile-banner-label rounded border px-1.5 py-0.5 font-semibold">
                             {coach.role}
                           </span>
                           <CountryFlag code={coach.country} showName={false} />
+                          {coach.birthDate && (
+                            <PlayerAge birthDate={coach.birthDate} mode="badge" />
+                          )}
                         </div>
                       </div>
                     </div>

@@ -1,0 +1,222 @@
+{
+  "sacy-coach-t1": {
+    "realName": "Gustavo Henrique Rossi da Silva",
+    "birthDate": "1997-12-02"
+  },
+  "sungmin-coach-t1": {
+    "realName": "So Seong-min",
+    "birthDate": "2004-11-01"
+  },
+  "alecks-coach-prx": {
+    "realName": "Alexandre Sallé",
+    "birthDate": "1989-08-08"
+  },
+  "solo-coach-geng": {
+    "realName": "Kang Keun-chul",
+    "birthDate": "1988-01-15"
+  },
+  "hsk-coach-geng": {
+    "realName": "Kim Hae-seong",
+    "birthDate": "1994-09-02"
+  },
+  "crws-coach-fs": {
+    "realName": "Thanamethk Mahatthananuyut",
+    "birthDate": "1996-11-15"
+  },
+  "astell-coach-zeta": {
+    "realName": "Moon Ji-won",
+    "birthDate": "1998-01-23"
+  },
+  "xqq-coach-zeta": {
+    "realName": "Hibiki Motoyama",
+    "birthDate": "1996-08-26"
+  },
+  "vorz-coach-cr": {
+    "realName": "Kakeru Ikarashi",
+    "birthDate": "1997-07-06"
+  },
+  "northernlights-coach-cr": {
+    "realName": "Tsubasa Ando",
+    "birthDate": "2002-06-05"
+  },
+  "tk9-coach-vl": {
+    "realName": "Goo Tae-kyun",
+    "birthDate": "1997-10-14"
+  },
+  "jovi-coach-vl": {
+    "realName": "Jovanni Vera",
+    "birthDate": "1994-04-22"
+  },
+  "slk-coach-vit": {
+    "realName": "Aleksey Lynksov",
+    "birthDate": "1994-03-11"
+  },
+  "ze1sh-coach-kc": {
+    "realName": "Ahmed El Sheikh",
+    "birthDate": "1999-06-26"
+  },
+  "simoz-coach-kc": {
+    "realName": "Simone Giovannini",
+    "birthDate": "1995-12-29"
+  },
+  "mavera-coach-fut": {
+    "realName": "Erim Sasal",
+    "birthDate": "1996-12-08"
+  },
+  "bambino-coach-fut": {
+    "realName": "Tyler Jay",
+    "birthDate": "1999-04-27"
+  },
+  "lohan-coach-tl": {
+    "realName": "Ivo Renato Da Silva Santos Albino",
+    "birthDate": "1990-04-27"
+  },
+  "yaotzin-coach-tl": {
+    "realName": "Daniel Roczniak",
+    "birthDate": "1998-05-12"
+  },
+  "key-coach-bbl": {
+    "realName": "Mert Çelebi",
+    "birthDate": "1993-04-05"
+  },
+  "ange1-coach-fnc": {
+    "realName": "Kyrylo Karasov",
+    "birthDate": "1989-09-10"
+  },
+  "shadow-coach-fnc": {
+    "realName": "Tobias Flodström",
+    "birthDate": "1995-06-11"
+  },
+  "neilzinho-coach-th": {
+    "realName": "Neil Finlay",
+    "birthDate": "1991-01-05"
+  },
+  "weber-coach-th": {
+    "realName": "Brandon William Weber",
+    "birthDate": "1993-12-08"
+  },
+  "kaplan-coach-m8": {
+    "realName": "Adam Kaplan",
+    "birthDate": "1994-07-12"
+  },
+  "desmo-coach-m8": {
+    "realName": "Casper Rasmussen",
+    "birthDate": "2000-04-19"
+  },
+  "larsson-coach-mdr": {
+    "realName": "Kévin Bernard",
+    "birthDate": ""
+  },
+  "skazz-coach-mdr": {
+    "realName": "Arnaud Trocars",
+    "birthDate": ""
+  },
+  "meison-coach-fcb": {
+    "realName": "Juan Carlos Chacón",
+    "birthDate": "1989-04-17"
+  },
+  "xikii-coach-fcb": {
+    "realName": "Víctor García",
+    "birthDate": "1991-09-09"
+  },
+  "fistie-coach-mmm": {
+    "realName": "Sergey Vasilev",
+    "birthDate": "2000-12-07"
+  },
+  "n-joy-coach-mmm": {
+    "realName": "Mads Poulsen",
+    "birthDate": "2004-07-27"
+  },
+  "viento-coach-gs": {
+    "realName": "Göktuğ Alp Çebi",
+    "birthDate": "1998-09-03"
+  },
+  "fleecs-coach-gs": {
+    "realName": "Furkan Ayhan",
+    "birthDate": ""
+  },
+  "hypnotizing-coach-tyl": {
+    "realName": "Xie Haozhi",
+    "birthDate": "1998-08-22"
+  },
+  "bail-coach-jdg": {
+    "realName": "Lee Sung-jae",
+    "birthDate": ""
+  },
+  "jexen-coach-jdg": {
+    "realName": "Wang Linxiao",
+    "birthDate": ""
+  },
+  "steady-coach-xlg": {
+    "realName": "Dmitry Prutkov",
+    "birthDate": "1997-02-18"
+  },
+  "septem7-coach-ag": {
+    "realName": "Liu Zhening",
+    "birthDate": ""
+  },
+  "romanilly-coach-loud": {
+    "realName": "Gonzalo Andres Manzano",
+    "birthDate": "1997-03-31"
+  },
+  "bati-coach-loud": {
+    "realName": "Miguel De Campos Batista",
+    "birthDate": "1998-07-16"
+  },
+  "nbs-coach-100t": {
+    "realName": "Laurynas Kisielius",
+    "birthDate": "1990-08-13"
+  },
+  "d00mbr0s-coach-100t": {
+    "realName": "Carl Erik Victor William Sandgren",
+    "birthDate": "1994-12-24"
+  },
+  "joshrt-coach-g2": {
+    "realName": "Josh Lee",
+    "birthDate": "1991-10-02"
+  },
+  "shhhack-coach-g2": {
+    "realName": "Peter Belej",
+    "birthDate": "1992-01-07"
+  },
+  "bonkar-coach-nrg": {
+    "realName": "Malkolm Rench",
+    "birthDate": "1995-09-20"
+  },
+  "onur-coach-lev": {
+    "realName": "Rodrigo Milton Dalmagro",
+    "birthDate": "1987-04-06"
+  },
+  "jhein-coach-lev": {
+    "realName": "Cristian Camaño",
+    "birthDate": "1994-03-03"
+  },
+  "frod-coach-mibr": {
+    "realName": "Daniel Montaner",
+    "birthDate": "1986-08-13"
+  },
+  "happy-coach-mibr": {
+    "realName": "Vincent Cervoni Schopenhauer",
+    "birthDate": "1991-11-23"
+  },
+  "ewok-coach-sen": {
+    "realName": "Marthinus Jacobus van der Walt",
+    "birthDate": "1998-06-11"
+  },
+  "gunter-coach-sen": {
+    "realName": "Luke Clives",
+    "birthDate": ""
+  },
+  "effys-coach-srb": {
+    "realName": "Loic Sauvageau",
+    "birthDate": "1992-09-19"
+  },
+  "oderus-coach-srb": {
+    "realName": "Chad Miller",
+    "birthDate": "1999-06-28"
+  },
+  "gaabxx-coach-2g": {
+    "realName": "Gabriel Carli",
+    "birthDate": ""
+  }
+}
