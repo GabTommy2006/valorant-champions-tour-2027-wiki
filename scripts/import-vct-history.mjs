@@ -86,6 +86,7 @@ const TEAM_NAME_MAP = new Map([
   ["100 thieves", "100t"],
   ["nrg", "nrg"],
   ["nrg esports", "nrg"],
+  ["mega minors", "nrg"],
   ["g2 esports", "g2"],
   ["krü esports", "kru"],
   ["kru esports", "kru"],
@@ -127,6 +128,7 @@ const TEAM_NAME_MAP = new Map([
   ["funplus phoenix", "fpx"],
   ["optic gaming", "optic"],
   ["team envy", "optic"],
+  ["envy", "optic"],
 ]);
 
 function normalizeTeamId(rawName) {
@@ -169,6 +171,12 @@ for (const year of [2021, 2022, 2023, 2024, 2025, 2026]) {
     const [tournament, stage, matchType, , teamA, teamB, scoreA, scoreB] = cols;
 
     if (!isOfficialTier1Event(year, tournament)) continue;
+    if (
+      stage.toLowerCase().includes("showmatch") ||
+      matchType.toLowerCase().includes("showmatch")
+    ) {
+      continue;
+    }
 
     const ev = classifyEvent(year, tournament);
     if (!eventsMap.has(ev.id)) {
@@ -188,8 +196,12 @@ for (const year of [2021, 2022, 2023, 2024, 2025, 2026]) {
       matchType: matchType.trim(),
       aId,
       bId,
+      aRaw: teamA.trim().toLowerCase(),
+      bRaw: teamB.trim().toLowerCase(),
       winnerId,
       loserId,
+      winnerRaw: sA > sB ? teamA.trim().toLowerCase() : sB > sA ? teamB.trim().toLowerCase() : null,
+      loserRaw: sA > sB ? teamB.trim().toLowerCase() : sB > sA ? teamA.trim().toLowerCase() : null,
     });
   }
 }
@@ -237,9 +249,22 @@ function getEliminationInfo(stage, matchType) {
   return { rank: 12, label: stage || "Vòng bảng" };
 }
 
+const allTeamPlacements = {};
+
 for (const [eventId, matches] of eventMatches.entries()) {
+  const ev = eventsMap.get(eventId);
+  const is2026Kickoff = ev && ev.year === 2026 && ev.name.toLowerCase().includes("kickoff");
   const teamsInEvent = new Set();
   const teamPlacement = new Map();
+  const rawPlacement = new Map();
+
+  const setPlacement = (map, key, val) => {
+    if (!key) return;
+    const prev = map.get(key);
+    if (!prev || val.rank < prev.rank) {
+      map.set(key, val);
+    }
+  };
 
   for (const m of matches) {
     if (m.aId) teamsInEvent.add(m.aId);
@@ -247,18 +272,38 @@ for (const [eventId, matches] of eventMatches.entries()) {
 
     const mt = m.matchType.toLowerCase();
     if (mt === "grand final" || mt === "grand finals") {
-      if (m.winnerId) teamPlacement.set(m.winnerId, { rank: 1, label: "Vô địch" });
-      if (m.loserId) teamPlacement.set(m.loserId, { rank: 2, label: "Á quân" });
+      setPlacement(teamPlacement, m.winnerId, { rank: 1, label: "Vô địch" });
+      setPlacement(teamPlacement, m.loserId, { rank: 2, label: "Á quân" });
+      setPlacement(rawPlacement, m.winnerRaw, { rank: 1, label: "Vô địch" });
+      setPlacement(rawPlacement, m.loserRaw, { rank: 2, label: "Á quân" });
       continue;
     }
 
-    if (m.loserId) {
-      const elim = getEliminationInfo(m.stage, m.matchType);
-      const prev = teamPlacement.get(m.loserId);
-      if (!prev || elim.rank < prev.rank) {
-        teamPlacement.set(m.loserId, elim);
+    if (is2026Kickoff) {
+      if (mt === "upper final") {
+        setPlacement(teamPlacement, m.winnerId, { rank: 1, label: "Vô địch" });
+        setPlacement(rawPlacement, m.winnerRaw, { rank: 1, label: "Vô địch" });
+      } else if (mt === "middle final") {
+        setPlacement(teamPlacement, m.winnerId, { rank: 2, label: "Á quân" });
+        setPlacement(rawPlacement, m.winnerRaw, { rank: 2, label: "Á quân" });
+      } else if (mt === "lower final") {
+        setPlacement(teamPlacement, m.winnerId, { rank: 3, label: "Hạng 3" });
+        setPlacement(rawPlacement, m.winnerRaw, { rank: 3, label: "Hạng 3" });
+        setPlacement(teamPlacement, m.loserId, { rank: 4, label: "Hạng 4" });
+        setPlacement(rawPlacement, m.loserRaw, { rank: 4, label: "Hạng 4" });
       }
+      continue;
     }
+
+    if (m.loserId || m.loserRaw) {
+      const elim = getEliminationInfo(m.stage, m.matchType);
+      setPlacement(teamPlacement, m.loserId, elim);
+      setPlacement(rawPlacement, m.loserRaw, elim);
+    }
+  }
+
+  for (const [rawName, p] of rawPlacement.entries()) {
+    allTeamPlacements[`${eventId}::${rawName}`] = p;
   }
 
   for (const teamId of teamsInEvent) {
@@ -280,7 +325,7 @@ const events = [...eventsMap.values()].sort(
 
 fs.writeFileSync(
   OUT_FILE,
-  JSON.stringify({ events, participations }, null, 2),
+  JSON.stringify({ events, participations, allTeamPlacements }, null, 2),
   "utf8"
 );
 

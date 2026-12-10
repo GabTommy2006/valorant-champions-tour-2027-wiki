@@ -2,7 +2,7 @@
   <title>VCT</title>
   <defs>
     <filter id="icon-color" color-interpolation-filters="sRGB">
-      <feFlood flood-color="#a855f7"/>
+      <feFlood flood-color="#6f4acb"/>
       <feComposite in2="SourceAlpha" operator="in"/>
     </filter>
   </defs>

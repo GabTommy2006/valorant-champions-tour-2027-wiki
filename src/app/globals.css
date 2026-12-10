@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0b1117;
+  --background: #070a0e;
   --surface: #121b24;
   --surface-elevated: #172330;
   --border: #1f2d3a;
@@ -23,6 +23,39 @@ body {
   font-family: var(--font-sans);
 }
 
+.site-header {
+  isolation: isolate;
+}
+
+.site-header::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 110%, #ff465535, transparent 64%),
+    linear-gradient(90deg, transparent, #ff65722c 50%, transparent) bottom / 100% 1px no-repeat;
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .site-header:hover::before {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-header::before {
+    transform: scaleX(0.92);
+    transition: opacity 240ms ease-out, transform 320ms ease-out;
+  }
+
+  .site-header:hover::before {
+    transform: scaleX(1);
+  }
+}
+
 .font-display {
   font-family: var(--font-display);
 }
@@ -32,19 +65,110 @@ body {
 }
  
 .wiki-intro {
-  background: linear-gradient(115deg, #121b25 50%, #291720 100%);
+  --intro-ink: #101014;
+
+  background:
+    linear-gradient(90deg, var(--intro-ink) 8%, #101014f5 32%, #101014a6 53%, #10101440 68%, transparent 85%),
+    radial-gradient(ellipse 77% 115% at 108% -28%, #171014 36%, #791324 49%, #f1394b 57%, #ff978b 63%, #ff4655 69%, #941d2e 80%, transparent 100%),
+    radial-gradient(ellipse 74% 96% at 84% 116%, #ffa091 8%, #ff4655 37%, #d72640 59%, #771926 77%, transparent 100%),
+    var(--intro-ink);
+}
+
+.wiki-intro::before {
+  position: absolute;
+  z-index: -2;
+  inset-block: -18%;
+  inset-inline: 48% -10%;
+  background: radial-gradient(ellipse at 67% 55%, #ffb09a 0%, #ff675cba 27%, #ff303c70 48%, transparent 72%);
+  content: "";
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wiki-intro::before {
+    animation: wiki-intro-light 10s ease-in-out -2s infinite alternate;
+  }
+}
+
+@keyframes wiki-intro-light {
+  from {
+    opacity: 0.65;
+    transform: translate(29%, 18%);
+  }
+
+  to {
+    opacity: 0.9;
+    transform: translate(-14%, -19%);
+  }
 }
  
+.wiki-intro-lineup {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 58rem);
+  margin-inline: auto;
+  /* Fade the combined artwork so the outline cannot show through the portraits. */
+  mask-image: linear-gradient(to bottom, #000 70%, #000b 83%, transparent 98%);
+}
+
 .wiki-intro-art {
   position: absolute;
   z-index: -1;
-  inset-inline-end: -0.03em;
-  inset-block-end: -0.26em;
-  color: #ff6572;
-  font: 700 clamp(11rem, 35vw, 30rem)/1 var(--font-display);
-  letter-spacing: -0.04em;
-  opacity: 0.13;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--foreground);
+  stroke-width: 1.8;
+  font: 700 416px/1 var(--font-display);
+  opacity: 0.29;
   pointer-events: none;
+}
+
+.wiki-intro-portraits {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.9;
+}
+
+.wiki-intro-portrait {
+  position: absolute;
+  bottom: 0;
+  left: var(--portrait-center);
+  width: var(--portrait-width);
+  transform: translateX(-50%);
+}
+
+.wiki-intro-portrait--sato {
+  --portrait-center: 19%;
+  --portrait-width: 34%;
+}
+
+.wiki-intro-portrait--f0rsaken {
+  --portrait-center: 39%;
+  --portrait-width: 44%;
+  z-index: 2;
+}
+
+.wiki-intro-portrait--tenz {
+  --portrait-center: 63%;
+  --portrait-width: 46%;
+  z-index: 1;
+}
+
+.wiki-intro-portrait--lukxo {
+  --portrait-center: 81%;
+  --portrait-width: 34%;
+}
+
+.wiki-intro-portraits img {
+  filter: saturate(0.76) drop-shadow(0.12rem 0.35rem 0.6rem #18070b99);
+}
+
+.wiki-intro-portrait--sato img,
+.wiki-intro-portrait--lukxo img {
+  filter: brightness(0.88) saturate(0.65) drop-shadow(0.12rem 0.35rem 0.6rem #18070b99);
 }
  
 :where(a, button, input):focus-visible {
@@ -53,8 +177,418 @@ body {
 }
  
 @media (max-width: 639px) {
+  .wiki-intro {
+    background:
+      linear-gradient(147deg, var(--intro-ink) 22%, #101014db 51%, #10101499 72%, #10101424 100%),
+      radial-gradient(ellipse 132% 88% at 108% 114%, #ffa091 12%, #ff4655 39%, #be243a 61%, #641622 81%, transparent 100%),
+      var(--intro-ink);
+  }
+
+  .wiki-intro::before {
+    inset-block: 55% -15%;
+    inset-inline-start: 28%;
+  }
+
   .wiki-intro-art {
-    inset-block-end: 0;
-    opacity: 0.07;
+    opacity: 0.23;
+  }
+}
+
+.team-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1.5rem;
+}
+
+.team-card {
+  --team-card-radius: 0.875rem;
+  --team-card-border: 1px;
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 29rem;
+  overflow: hidden;
+  border: var(--team-card-border) solid color-mix(in srgb, var(--region-main) 40%, #171d28);
+  border-radius: var(--team-card-radius);
+  background: linear-gradient(158deg, var(--region-main) -12%, var(--region-deep) 48%, #15111b 100%);
+  transition: border-color 160ms ease-out;
+}
+
+.team-card::before,
+.team-card::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.team-card-swirl {
+  position: absolute;
+  z-index: -2;
+  inset: -28%;
+  background: conic-gradient(
+    from 30deg at 52% 47%,
+    transparent 0deg,
+    color-mix(in srgb, var(--region-light) 40%, var(--region-main)) 58deg,
+    color-mix(in srgb, var(--region-main) 55%, transparent) 106deg,
+    transparent 168deg,
+    var(--region-main) 247deg,
+    transparent 360deg
+  );
+  mask-image: radial-gradient(ellipse at 52% 47%, transparent 5%, #000b 21%, #000 38%, #0006 55%, transparent 73%);
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: 52% 47%;
+}
+
+.team-card::before {
+  z-index: -2;
+  inset: -28%;
+  background:
+    radial-gradient(ellipse 67% 47% at 37% 27%, color-mix(in srgb, var(--region-light) 47%, var(--region-main)), transparent),
+    radial-gradient(ellipse 67% 43% at 70% 78%, var(--region-main), transparent);
+  opacity: 0.76;
+}
+
+.team-card::after {
+  z-index: -1;
+  inset: 0;
+  border-radius: calc(var(--team-card-radius) - var(--team-card-border));
+  background: linear-gradient(180deg, #090d187a 0%, #090d1826 19%, #090d18ad 45%, #090d18b8 100%);
+}
+
+.team-card-edge {
+  position: absolute;
+  inset: 0;
+  border-radius: calc(var(--team-card-radius) - var(--team-card-border));
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--region-light) 65%, #fff),
+    inset 0 0 14px color-mix(in srgb, var(--region-light) 25%, transparent);
+  opacity: 0;
+  pointer-events: none;
+}
+
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="Pacific"] {
+  --region-main: #00b7d9;
+  --region-deep: #215f76;
+  --region-light: #b2f540;
+}
+
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="Americas"] {
+  --region-main: #fc560a;
+  --region-deep: #341d15;
+  --region-light: #ffb10f;
+}
+
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="EMEA"] {
+  --region-main: #5b1dde;
+  --region-deep: #2f1c4f;
+  --region-light: #d5fe1e;
+}
+
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="CN"] {
+  --region-main: #fb2559;
+  --region-deep: #c5395b;
+  --region-light: #fb2559;
+}
+
+.team-card-accent {
+  color: color-mix(in srgb, var(--region-light) 55%, #fff);
+}
+
+.team-card-partner {
+  border-color: color-mix(in srgb, var(--region-light) 52%, #141824);
+  background: color-mix(in srgb, var(--region-light) 20%, #121621);
+  color: color-mix(in srgb, var(--region-light) 24%, #fff);
+}
+
+.team-card-emblem {
+  padding: 1rem 1rem 0;
+}
+
+.team-card-logo {
+  display: grid;
+  min-height: 10.25rem;
+  place-items: center;
+  padding: 0.75rem 0;
+}
+
+.team-card-logo img {
+  filter: drop-shadow(0 0.25rem 0.4rem #080a13a6);
+}
+
+.team-card-logo img.team-card-logo-white {
+  filter: brightness(0) invert(1) drop-shadow(0 0.25rem 0.4rem #080a13a6);
+}
+
+.team-card:focus-visible {
+  border-color: var(--region-light);
+}
+
+:is(.region-filter-button, .region-result-count) {
+  --region-main: #ff6572;
+  --region-deep: #41212d;
+  --region-light: #ff8993;
+}
+
+.region-result-count {
+  border-color: color-mix(in srgb, var(--region-main) 60%, #242a38);
+  background: linear-gradient(140deg, color-mix(in srgb, var(--region-main) 25%, #151824), #10131c);
+  color: color-mix(in srgb, var(--region-main) 20%, #fff);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .region-result-count {
+    transition: border-color 200ms ease-out, color 200ms ease-out;
+  }
+
+  .region-results,
+  .team-card-result {
+    animation: region-results-enter 280ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  }
+}
+
+@keyframes region-results-enter {
+  from {
+    opacity: 0.42;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.region-filter-button {
+  --filter-strength: 16%;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-color: color-mix(in srgb, var(--region-main) 56%, #252b38);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--region-main) var(--filter-strength), #121621),
+    color-mix(in srgb, var(--region-deep) 32%, #10131c)
+  );
+  color: #ece8e1;
+}
+
+.region-filter-button::before {
+  position: absolute;
+  z-index: -1;
+  inset: -65% -24%;
+  background:
+    radial-gradient(ellipse at 34% 40%, color-mix(in srgb, var(--region-light) 28%, transparent), transparent 58%),
+    radial-gradient(ellipse at 68% 60%, color-mix(in srgb, var(--region-main) 36%, transparent), transparent 60%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+}
+
+.region-filter-button[aria-pressed="true"] {
+  --filter-strength: 44%;
+
+  border-color: color-mix(in srgb, var(--region-main) 66%, #fff);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--region-main) 52%, transparent);
+  color: #fff;
+}
+
+.region-filter-check {
+  background: color-mix(in srgb, var(--region-main) 43%, #fff);
+  color: #10131c;
+}
+
+.region-filter-button:focus-visible {
+  outline-color: color-mix(in srgb, var(--region-light) 65%, #fff);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .region-filter-button:hover {
+    --filter-strength: 25%;
+    border-color: color-mix(in srgb, var(--region-main) 65%, #fff);
+  }
+
+  .region-filter-button[aria-pressed="true"]:hover {
+    --filter-strength: 44%;
+  }
+
+  .region-filter-button:hover::before,
+  .team-card:hover .team-card-swirl,
+  .team-card:hover .team-card-edge {
+    opacity: 0.8;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .region-filter-button::before {
+    transform: translateX(-20%) rotate(-12deg);
+    transition: opacity 240ms ease-out, transform 480ms cubic-bezier(0.17, 0.75, 0.26, 1);
+  }
+
+  .region-filter-button:hover::before {
+    transform: translateX(10%) rotate(8deg);
+  }
+
+  .team-card-swirl {
+    transform: rotate(-28deg) scale(0.92);
+    transition: opacity 480ms ease-out, transform 850ms cubic-bezier(0.16, 0.68, 0.24, 1);
+  }
+
+  .team-card:hover .team-card-swirl {
+    transform: rotate(94deg) scale(1.22);
+  }
+
+  .team-card-edge {
+    transition: opacity 480ms ease-out;
+  }
+}
+
+.profile-banner {
+  --profile-main: var(--region-main);
+  --profile-accent: var(--region-light);
+
+  grid-template-columns: minmax(4rem, 0.24fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.profile-banner,
+.profile-roster-card {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--profile-main) 43%, #202635);
+  border-radius: 1rem;
+  background:
+    radial-gradient(ellipse at 9% 6%, color-mix(in srgb, var(--profile-accent) 42%, transparent), transparent 49%),
+    linear-gradient(133deg, color-mix(in srgb, var(--profile-main) 52%, #0c101a), #121722 59%, #0c1018);
+}
+
+.profile-roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 0.875rem;
+}
+
+.profile-roster-card {
+  grid-template-columns: clamp(5.5rem, 8.5vw, 7rem) minmax(0, 1fr);
+  height: 100%;
+  min-height: 7.75rem;
+  border-radius: 0.75rem;
+  transition: border-color 180ms ease-out;
+}
+
+.profile-roster-card:hover,
+.profile-roster-card:focus-visible {
+  border-color: color-mix(in srgb, var(--profile-accent) 72%, #fff);
+}
+
+.profile-banner-art {
+  display: grid;
+  align-self: stretch;
+  min-width: 0;
+  place-items: center;
+  padding: clamp(0.5rem, 1.7vw, 1.5rem);
+}
+
+.profile-banner-logo,
+.profile-banner-portrait {
+  width: min(100%, 10rem);
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(0 0.4rem 0.7rem #08090dbb);
+}
+
+.profile-banner-portrait {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 0;
+}
+
+.profile-banner-art:has(.profile-banner-portrait) {
+  padding: 0;
+  overflow: hidden;
+}
+
+.profile-banner-content {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2.75rem) clamp(0.75rem, 2.5vw, 2rem);
+  background: linear-gradient(90deg, #0d111a65, #0d111a10);
+}
+
+.profile-roster-art {
+  padding: 0.45rem;
+}
+
+.profile-roster-content {
+  min-width: 0;
+  align-content: center;
+  padding: 0.75rem 0.85rem;
+  background: linear-gradient(90deg, #0d111a87, #0d111a30);
+}
+
+.profile-banner-label {
+  border-color: color-mix(in srgb, var(--profile-accent) 42%, #1a2030);
+  background: color-mix(in srgb, var(--profile-main) 20%, #101521);
+  color: #f0f3f8;
+}
+
+.profile-banner-highlight {
+  color: color-mix(in srgb, var(--profile-accent) 55%, #fff);
+}
+
+.profile-banner-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.profile-banner-facts dt {
+  color: #b5c0d1;
+  font-size: 0.75rem;
+}
+
+.profile-banner-facts dd {
+  margin-top: 0.15rem;
+  color: #f0f3f8;
+  font-size: 0.875rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.profile-banner-titles {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 0.65rem;
+  border-top: 1px solid #fff2;
+  padding: 0.85rem 1rem;
+  background: #090d1666;
+}
+
+@media (min-width: 48rem) {
+  .profile-banner {
+    grid-template-columns: minmax(8rem, 0.27fr) minmax(0, 1fr) max-content;
+  }
+
+  .profile-banner-content {
+    align-self: stretch;
+  }
+
+  .profile-banner-titles {
+    grid-column: auto;
+    align-self: stretch;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 8rem;
+    border-top: 0;
+    border-left: 1px solid #fff2;
+    padding: 1rem;
   }
 }

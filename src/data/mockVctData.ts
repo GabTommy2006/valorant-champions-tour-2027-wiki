@@ -717,8 +717,8 @@ export const TEAMS: Team[] = [
   // ================= LEGACY / CHƯA THÊM LOGO 2027 =================
   {
     id: "drx",
-    name: "DRX",
-    tag: "DRX",
+    name: "Kiwoom DRX",
+    tag: "KRX",
     region: "Pacific",
     country: "KR",
     foundedYear: 2020,
@@ -728,10 +728,11 @@ export const TEAMS: Team[] = [
     isVct2027: false,
     kickoffStatus: "Legacy",
     aliases: [
+      { name: "DRX", tag: "DRX", period: "2022 – 2025" },
       { name: "Vision Strikers", tag: "VS", period: "2020 – 2022" },
     ],
     description:
-      "Thế lực hàng đầu Hàn Quốc và Pacific, nổi tiếng với kỷ luật chiến thuật và chuỗi bất bại huyền thoại thời Vision Strikers.",
+      "Thế lực hàng đầu Hàn Quốc và Pacific (tên tài trợ Kiwoom DRX / KRX), nổi tiếng với kỷ luật chiến thuật và chuỗi bất bại huyền thoại thời Vision Strikers.",
   },
   {
     id: "fpx",
@@ -870,11 +871,12 @@ export const PLAYERS: Player[] = [
     country: "US",
     countryName: "United States",
     region: "Americas",
-    currentTeamId: "sen",
+    currentTeamId: "nrg",
     role: "Duelist",
     teamHistory: [
       { teamId: null, teamName: "XSET", startDate: "2021-07", endDate: "2022-10" },
-      { teamId: "sen", teamName: "Sentinels", startDate: "2022-10", endDate: null },
+      { teamId: "sen", teamName: "Sentinels", startDate: "2022-10", endDate: "2026" },
+      { teamId: "nrg", teamName: "NRG", startDate: "2027", endDate: null },
     ],
   },
   {

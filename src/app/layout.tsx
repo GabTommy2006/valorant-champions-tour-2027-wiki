@@ -29,68 +29,51 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="vi"
       className={`${inter.variable} ${chakraPetch.variable} dark h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#0b1117] text-[#ece8e1] selection:bg-[#ff4655]/30 selection:text-white">
+      <body className="min-h-full flex flex-col bg-background text-[#ece8e1] selection:bg-[#ff4655]/30 selection:text-white">
         <Navbar />
         <main className="w-full min-w-0 flex-1 px-4 py-8 sm:px-6 lg:px-8">
           {children}
         </main>
-        <footer className="mt-16 border-t border-[#1f2d3a] bg-[#080d12]">
+        <footer className="mt-16 border-t border-[#293545] bg-background">
           <div className="w-full px-4 py-10 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-12">
-              {/* Brand */}
-              <div className="md:col-span-4 space-y-2.5">
-                <p className="font-display text-2xl font-bold uppercase tracking-wide text-white">
+            <div className="grid gap-8 sm:grid-cols-[2fr_1fr] lg:grid-cols-[3fr_2fr_5fr] lg:gap-12">
+              <div className="space-y-3">
+                <Link href="/" className="inline-block font-display text-2xl font-bold uppercase tracking-wide text-white">
                   VCT <span className="text-[#ff6572]">2027</span> Wiki
-                </p>
-                <p className="max-w-sm text-sm leading-relaxed text-[#8b9bb4]">
-                  Cơ sở dữ liệu cộng đồng chuyên lưu trữ lịch sử VALORANT Champions Tour (2021–2027) và cập nhật đội hình chính thức của các đội tuyển tham dự mùa giải 2027.
+                </Link>
+                <p className="max-w-sm text-sm leading-relaxed text-[#aab9cc]">
+                  Wiki fan-made bằng tiếng Việt do cộng đồng người hâm mộ VALORANT xây dựng.
                 </p>
               </div>
 
-              {/* Navigation & Scope */}
-              <div className="md:col-span-3 space-y-2.5">
-                <p className="text-xs font-semibold uppercase tracking-wider text-white">
-                  Khám phá
-                </p>
-                <ul className="space-y-1.5 text-sm text-[#8b9bb4]">
-                  <li>
-                    <Link href="/" className="hover:text-white transition-colors">
-                      Trang chủ — VCT 2027 Hub
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/teams" className="hover:text-white transition-colors">
-                      Danh mục đội tuyển
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href="/players" className="hover:text-white transition-colors">
-                      Hồ sơ tuyển thủ
-                    </Link>
-                  </li>
+              <nav aria-labelledby="footer-nav-title" className="space-y-3">
+                <h2 id="footer-nav-title" className="text-sm font-semibold text-white">Tra cứu</h2>
+                <ul className="space-y-2 text-sm text-[#aab9cc]">
+                  <li><Link href="/#doi-tuyen" className="hover:text-white hover:underline">Đội hình VCT 2027</Link></li>
+                  <li><Link href="/teams" className="hover:text-white hover:underline">Danh mục đội tuyển</Link></li>
+                  <li><Link href="/players" className="hover:text-white hover:underline">Hồ sơ tuyển thủ</Link></li>
                 </ul>
-              </div>
+              </nav>
 
-              {/* Data Scope & Legal */}
-              <div className="md:col-span-5 space-y-2.5">
-                <p className="text-xs font-semibold uppercase tracking-wider text-white">
-                  Phạm vi dữ liệu &amp; Bản quyền
-                </p>
-                <div className="space-y-2 text-xs leading-relaxed text-[#8b9bb4]">
-                  <p>
-                    <strong className="text-[#cbd5e1]">Chuẩn thống kê:</strong> Tổng hợp thành tích từ các giải VCT Tier-1 chính thức giai đoạn 2021–2027 (Champions, Masters, LOCK//IN và International Leagues từ 2023). Không tính Challengers 2021–2022 và vòng loại LCQ.
-                  </p>
-                  <p>
-                    <strong className="text-[#cbd5e1]">Miễn trừ trách nhiệm:</strong> VCT 2027 Wiki là dự án cộng đồng phi lợi nhuận, không trực thuộc và không được bảo trợ bởi Riot Games. VALORANT, VALORANT Champions Tour cùng các nhãn hiệu liên quan thuộc quyền sở hữu của Riot Games, Inc. Logo các đội tuyển thuộc bản quyền của từng tổ chức tương ứng.
-                  </p>
-                </div>
-              </div>
+              <section aria-labelledby="footer-scope-title" className="max-w-[65ch] space-y-3 sm:col-span-2 lg:col-span-1">
+                <h2 id="footer-scope-title" className="text-sm font-semibold text-white">Phạm vi dữ liệu</h2>
+                <dl className="space-y-3 text-sm leading-relaxed text-[#aab9cc]">
+                  <div>
+                    <dt className="font-semibold text-[#ece8e1]">Lịch sử VCT 2021–2026</dt>
+                    <dd>Tổng hợp kết quả Champions, Masters, LOCK//IN và các giải khu vực thuộc hệ thống VCT từ 2023. Riêng năm 2021 và 2022, wiki lược bỏ toàn bộ Challengers và Last Chance Qualifier (LCQ).</dd>
+                  </div>
+                  <div>
+                    <dt className="font-semibold text-[#ece8e1]">Đội hình VCT 2027</dt>
+                    <dd>Tra cứu riêng danh sách đội tuyển, tuyển thủ và ban huấn luyện của mùa 2027.</dd>
+                  </div>
+                </dl>
+              </section>
             </div>
 
-            <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-t border-[#1f2d3a]/80 pt-5 text-xs text-[#64748b]">
-              <p>© 2026–2027 VCT 2027 Wiki · Dự án cộng đồng Tiếng Việt</p>
-              <p className="font-mono-hud uppercase tracking-wider">
-                Unofficial Fan Archive · Not Affiliated with Riot Games
+            <div className="mt-8 space-y-2 border-t border-[#293545] pt-5 text-xs leading-relaxed text-[#aab9cc]">
+              <h2 className="font-semibold text-[#ece8e1]">Bản quyền và thương hiệu</h2>
+              <p className="max-w-[95ch]">
+                VCT 2027 Wiki là dự án fan-made độc lập, không liên kết với Riot Games. VALORANT, VALORANT Champions Tour và các tài sản thương hiệu liên quan thuộc về Riot Games, Inc. Logo các đội tuyển thuộc về các chủ sở hữu tương ứng.
               </p>
             </div>
           </div>

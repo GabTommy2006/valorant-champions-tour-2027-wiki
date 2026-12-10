@@ -4,10 +4,11 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { wikiAssets } from "@/data/wikiAssets";
-import { Search, Trophy, Users, ArrowUpRight } from "lucide-react";
+import { Search, Trophy, ArrowUpRight } from "lucide-react";
 import { Player, Region, Team } from "@/types/vct";
 import { CountryFlag } from "@/components/CountryFlag";
-import { REGION_STYLES } from "@/lib/vctQueries";
+import { RegionFilter } from "@/components/RegionFilter";
+import { RegionResultCount } from "@/components/RegionResultCount";
 
 interface TeamCardItem {
   team: Team;
@@ -21,7 +22,8 @@ interface TeamRosterHubProps {
   showLegacyToggle?: boolean;
 }
 
-const REGIONS: Array<Region | "All"> = ["All", "Pacific", "Americas", "EMEA", "CN"];
+// Chỉ đổi màu logo đơn sắc có khoảng âm trong suốt.
+const WHITE_TEAM_LOGOS = new Set(["fnc", "loud"]);
 
 export function TeamRosterHub({
   items,
@@ -56,37 +58,12 @@ export function TeamRosterHub({
     });
   }, [items, selectedRegion, query, includeLegacy, showLegacyToggle]);
 
+  const cardDelay = Math.min(36, 420 / Math.max(1, filtered.length - 1));
+
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3 border-y border-[#293545] py-3">
-        <div role="group" aria-label="Khu vực" className="flex flex-wrap gap-1">
-          {REGIONS.map((region) => {
-            const active = selectedRegion === region;
-            return (
-              <button
-                key={region}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setSelectedRegion(region)}
-                className={`inline-flex min-h-10 cursor-pointer items-center gap-1.5 rounded-md px-3 text-sm font-semibold transition-colors ${
-                  active ? "bg-[#ff6572] text-[#161016]" : "text-[#aab9cc] hover:bg-[#172330] hover:text-white"
-                }`}
-              >
-                {region !== "All" && wikiAssets.regionIcons[region] && (
-                  <Image
-                    src={wikiAssets.regionIcons[region]}
-                    width={20}
-                    height={20}
-                    alt=""
-                    unoptimized
-                    className="size-5 shrink-0 object-contain"
-                  />
-                )}
-                {region === "All" ? "Tất cả" : region}
-              </button>
-            );
-          })}
-        </div>
+        <RegionFilter value={selectedRegion} onChange={setSelectedRegion} />
 
         <label className="relative w-full sm:w-72">
           <Search size={16} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#aab9cc]" />
@@ -102,22 +79,38 @@ export function TeamRosterHub({
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-[#aab9cc]">
-        <p role="status">{filtered.length} đội tuyển</p>
+        <RegionResultCount count={filtered.length} region={selectedRegion} label="đội tuyển" />
         {showLegacyToggle && (
-          <label className="flex min-h-10 cursor-pointer items-center gap-2">
-            <input
-              type="checkbox"
-              checked={includeLegacy}
-              onChange={(e) => setIncludeLegacy(e.target.checked)}
-              className="accent-[#ff6572]"
-            />
-            Hiện cả đội ngoài mùa 2027
-          </label>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={includeLegacy}
+            onClick={() => setIncludeLegacy((prev) => !prev)}
+            className={`group inline-flex min-h-10 cursor-pointer items-center gap-3 rounded-lg border px-3.5 text-sm font-semibold transition-colors ${
+              includeLegacy
+                ? "border-[#a74d5c] bg-[#ff6572]/15 text-white"
+                : "border-[#293545] bg-[#121b24] text-[#aab9cc] hover:border-[#3b4d63] hover:text-white"
+            }`}
+          >
+            <span
+              aria-hidden="true"
+              className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
+                includeLegacy ? "bg-[#ff6572]" : "bg-[#293545]"
+              }`}
+            >
+              <span
+                className={`inline-block size-3.5 rounded-full bg-white shadow transition-transform ${
+                  includeLegacy ? "translate-x-4.5" : "translate-x-1"
+                }`}
+              />
+            </span>
+            <span>Hiện đội chưa góp mặt giải chính 2027</span>
+          </button>
         )}
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-xl border border-[#293545] bg-[#121b24] px-6 py-10 text-center">
+        <div key={selectedRegion} className="region-results rounded-xl border border-[#293545] bg-[#121b24] px-6 py-10 text-center">
           <p className="text-sm text-[#d2dae5]">Không tìm thấy đội tuyển phù hợp.</p>
           <button
             type="button"
@@ -132,80 +125,92 @@ export function TeamRosterHub({
           </button>
         </div>
       ) : (
-        <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
-          {filtered.map(({ team, roster, titlesCount, internationalTitles }) => {
+        <ul key={selectedRegion} className="team-card-grid">
+          {filtered.map(({ team, roster, titlesCount, internationalTitles }, index) => {
             const logo = wikiAssets.teamLogos[team.id];
+            const regionIcon = wikiAssets.regionIcons[team.region];
+
             return (
-              <li key={team.id}>
+              <li key={team.id} className="team-card-result" style={{ animationDelay: `${Math.round(index * cardDelay)}ms` }}>
                 <Link
                   href={`/teams/${team.id}`}
-                  className="group flex h-full flex-col rounded-xl border border-[#293545] bg-[#121b24] p-5 transition-colors hover:border-[#ff8993] hover:bg-[#172330]"
+                  className="team-card"
+                  data-region={team.region}
                 >
-                  <div className="flex items-start gap-3">
-                    <div className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-[#202d3d] font-display text-lg font-bold text-white">
-                      {logo ? <Image src={logo} width={36} height={36} alt="" unoptimized className="size-9 object-contain" /> : team.tag}
+                  <span aria-hidden="true" className="team-card-swirl" />
+                  <span aria-hidden="true" className="team-card-edge" />
+                  <div className="team-card-emblem">
+                    <div className="relative z-10 flex items-center justify-between gap-2 text-xs font-semibold text-[#ece8e1]">
+                      <span className="flex items-center gap-1.5">
+                        {regionIcon && <Image src={regionIcon} width={18} height={18} alt="" unoptimized className="size-4.5 object-contain" />}
+                        {team.region}
+                      </span>
+                      <span className="rounded border border-white/25 bg-[#090b10]/55 px-2 py-1">{team.tag}</span>
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <h3 className="font-display text-2xl leading-none font-bold text-white">{team.name}</h3>
-                      <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#aab9cc]">
-                        {wikiAssets.regionIcons[team.region] ? (
-                          <Image
-                            src={wikiAssets.regionIcons[team.region]}
-                            width={18}
-                            height={18}
-                            alt={team.region}
-                            unoptimized
-                            className="size-4.5 shrink-0 object-contain"
-                          />
-                        ) : (
-                          <span className={`size-2 rounded-full ${REGION_STYLES[team.region].dot}`} aria-hidden="true" />
-                        )}
-                        <span>{team.region}</span>
-                        <span className="inline-flex items-center gap-1">
-                          · <CountryFlag code={team.country} />
-                        </span>
-                        <span>· {team.foundedYear}</span>
-                        {team.isVct2027Partner && (
-                          <span className="rounded border border-[#ff6572]/40 bg-[#ff6572]/15 px-1.5 py-0.5 text-[10px] font-semibold text-[#ff8993]">
-                            Đối tác VCT 2027
-                          </span>
-                        )}
-                        {!team.isVct2027 && <span>· Đội lịch sử</span>}
-                      </div>
+                    <div className="team-card-logo">
+                      {logo ? (
+                        <Image
+                          src={logo}
+                          width={136}
+                          height={136}
+                          alt=""
+                          unoptimized
+                          className={`size-34 object-contain ${WHITE_TEAM_LOGOS.has(team.id) ? "team-card-logo-white" : ""}`}
+                        />
+                      ) : (
+                        <span className="font-display text-5xl font-bold text-white" aria-hidden="true">{team.tag}</span>
+                      )}
                     </div>
-                    <ArrowUpRight size={18} aria-hidden="true" className="shrink-0 text-[#aab9cc] group-hover:text-[#ff8993]" />
                   </div>
 
-                  {team.aliases.length > 0 && (
-                    <p className="mt-3 text-xs text-[#aab9cc]">
-                      Tên cũ: {team.aliases.map((alias) => `${alias.name} (${alias.period})`).join(", ")}
-                    </p>
-                  )}
-
-                  <div className="mt-4 border-t border-[#334052] pt-3">
-                    <p className="flex items-center gap-2 text-xs font-semibold text-[#aab9cc]">
-                      <Users size={14} aria-hidden="true" /> {team.isVct2027 ? "Đội hình 2027" : "Đội hình"} · {roster.length} tuyển thủ
-                    </p>
-                    {roster.length > 0 ? (
-                      <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1.5 text-sm font-medium text-[#ece8e1]">
-                        {roster.map((player) => (
-                          <li key={player.id}>
-                            {player.ign}
-                            {player.isIgl && <span className="ml-1 text-[10px] text-[#ff8993]">IGL</span>}
-                          </li>
-                        ))}
-                      </ul>
-                    ) : (
-                      <p className="mt-2 text-sm text-[#aab9cc]">Chưa cập nhật đội hình</p>
+                  <div className="flex flex-1 flex-col px-4 pt-3">
+                    <h3 className="font-display text-2xl leading-tight font-bold text-white [overflow-wrap:anywhere]">{team.name}</h3>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-[#c7d0df]">
+                      <CountryFlag code={team.country} />
+                      <span>· Thành lập {team.foundedYear}</span>
+                      {!team.isVct2027 && <span>· Đội lịch sử</span>}
+                    </div>
+                    {team.isVct2027Partner && (
+                      <span className="team-card-partner mt-2.5 self-start rounded-md border px-2 py-1 text-xs font-semibold">
+                        Đối tác VCT 2027
+                      </span>
                     )}
+                    {team.aliases.length > 0 && (
+                      <p className="mt-2 text-xs leading-relaxed text-[#b9c3d1]">
+                        Tên cũ: {team.aliases.map((alias) => `${alias.name} (${alias.period})`).join(", ")}
+                      </p>
+                    )}
+
+                    <div className="mt-4 border-t border-white/20 pt-3">
+                      <div className="flex items-center justify-between gap-2 text-xs font-semibold">
+                        <p className="font-display text-base font-bold text-white">{team.isVct2027 ? "Đội hình 2027" : "Đội hình"}</p>
+                        <span className="text-right font-medium text-[#c7d0df] tabular-nums">{roster.length} tuyển thủ</span>
+                      </div>
+                      {roster.length > 0 ? (
+                        <ul className="mt-2 divide-y divide-white/12 text-sm font-medium text-[#ece8e1]">
+                          {roster.map((player) => (
+                            <li key={player.id} className="flex min-w-0 items-center gap-2.5 py-1.5">
+                              <CountryFlag code={player.country} showName={false} className="w-[18px] shrink-0" />
+                              <span className="min-w-0 flex-1 [overflow-wrap:anywhere]">{player.ign}</span>
+                              {player.isIgl && <span className="team-card-accent shrink-0 rounded border border-current px-1.5 py-0.5 text-[10px] leading-none">IGL</span>}
+                            </li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="mt-2 text-sm text-[#b9c3d1]">Chưa cập nhật đội hình</p>
+                      )}
+                    </div>
                   </div>
 
-                  <div className="mt-auto pt-4">
-                    <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#f7d58b]">
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-white/20 px-4 py-3">
+                    <p className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs font-medium text-[#f7d58b]">
                       <Trophy size={14} aria-hidden="true" />
                       <span>{titlesCount} danh hiệu VCT</span>
                       {internationalTitles > 0 && <span>· {internationalTitles} quốc tế</span>}
                     </p>
+                    <span className="team-card-accent inline-flex items-center gap-1.5 text-xs font-semibold">
+                      Hồ sơ đội <ArrowUpRight size={16} aria-hidden="true" />
+                    </span>
                   </div>
                 </Link>
               </li>

@@ -39,11 +39,9 @@ const ALL_PLAYERS: Player[] = (rosters2027.players as Player[]).map((p) => {
   const existing = MOCK_PLAYERS_BY_IGN.get(p.ign.toLowerCase());
   const career = PLAYER_CAREERS[p.id];
 
-  let teamHistory = existing?.teamHistory.length
-    ? existing.teamHistory
-    : p.teamHistory;
+  let teamHistory = p.teamHistory;
 
-  if (!existing && career && career.vctTeams.length > 0) {
+  if (career && career.vctTeams.length > 0) {
     const pastEntries = career.vctTeams
       .filter((t) => t.teamId !== p.currentTeamId)
       .map((t) => ({
@@ -65,6 +63,7 @@ const ALL_PLAYERS: Player[] = (rosters2027.players as Player[]).map((p) => {
               startDate: currentFromCareer
                 ? String(currentFromCareer.minYear)
                 : currentEntry.startDate,
+              endDate: null,
             },
           ]
         : []),
@@ -106,6 +105,7 @@ export interface BestPlacementSummary {
   bestLabel: string | null;
   years: number[];
   eventLabels: string[];
+  eventRegions: VctEvent["region"][];
   titlesCount: number;
 }
 
@@ -199,6 +199,7 @@ export function getBestPlacements(
         bestLabel: null,
         years: [],
         eventLabels: [],
+        eventRegions: [],
         titlesCount: 0,
       };
     }
@@ -215,6 +216,7 @@ export function getBestPlacements(
       bestLabel: bestItems[0].placementLabel,
       years: bestItems.map((i) => i.event.year),
       eventLabels: bestItems.map((i) => formatShortEventLabel(i.event)),
+      eventRegions: [...new Set(bestItems.map((i) => i.event.region))],
       titlesCount,
     };
   });
@@ -222,7 +224,7 @@ export function getBestPlacements(
 
 export function calculateAge(birthDate: string): number | null {
   if (!birthDate) return null;
-  const today = new Date("2026-12-09");
+  const today = new Date();
   const birth = new Date(birthDate);
   if (Number.isNaN(birth.getTime())) return null;
   let age = today.getFullYear() - birth.getFullYear();
@@ -234,6 +236,7 @@ export function calculateAge(birthDate: string): number | null {
 }
 
 export const COUNTRY_INFO: Record<string, { flagUrl: string; name: string }> = {
+  UN: { flagUrl: "/assets/flags/un.svg", name: "Liên Hiệp Quốc" },
   VN: { flagUrl: "/assets/flags/vn.svg", name: "Việt Nam" },
   SG: { flagUrl: "/assets/flags/sg.svg", name: "Singapore" },
   KR: { flagUrl: "/assets/flags/kr.svg", name: "Hàn Quốc" },

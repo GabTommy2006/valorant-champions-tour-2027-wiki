@@ -458,6 +458,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2021-valorant-champions-2021-optic",
+      "teamId": "optic",
+      "eventId": "2021-valorant-champions-2021",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-g2",
       "teamId": "g2",
       "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
@@ -495,6 +503,14 @@
       "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
       "placementRank": 11,
       "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2021-valorant-champions-tour-stage-3-masters-berlin-optic",
+      "teamId": "optic",
+      "eventId": "2021-valorant-champions-tour-stage-3-masters-berlin",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
@@ -842,6 +858,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2023-valorant-champions-2023-nrg",
+      "teamId": "nrg",
+      "eventId": "2023-valorant-champions-2023",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2023-valorant-champions-2023-blg",
       "teamId": "blg",
       "eventId": "2023-valorant-champions-2023",
@@ -922,6 +946,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2023-champions-tour-2023-masters-tokyo-nrg",
+      "teamId": "nrg",
+      "eventId": "2023-champions-tour-2023-masters-tokyo",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2023-champions-tour-2023-masters-tokyo-loud",
       "teamId": "loud",
       "eventId": "2023-champions-tour-2023-masters-tokyo",
@@ -999,6 +1031,14 @@
       "eventId": "2023-champions-tour-2023-americas-league",
       "placementRank": 7,
       "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-americas-league-nrg",
+      "teamId": "nrg",
+      "eventId": "2023-champions-tour-2023-americas-league",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
@@ -1103,6 +1143,14 @@
       "eventId": "2023-champions-tour-2023-pacific-league",
       "placementRank": 5,
       "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2023-champions-tour-2023-lock-in-sao-paulo-nrg",
+      "teamId": "nrg",
+      "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+      "placementRank": 8,
+      "placementLabel": "Playoffs",
       "rosterPlayerIds": []
     },
     {
@@ -1415,6 +1463,14 @@
       "eventId": "2024-champions-tour-2024-americas-stage-2",
       "placementRank": 8,
       "placementLabel": "Playoffs",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-stage-2-nrg",
+      "teamId": "nrg",
+      "eventId": "2024-champions-tour-2024-americas-stage-2",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
@@ -1810,6 +1866,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2024-champions-tour-2024-americas-stage-1-nrg",
+      "teamId": "nrg",
+      "eventId": "2024-champions-tour-2024-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2024-champions-tour-2024-americas-stage-1-loud",
       "teamId": "loud",
       "eventId": "2024-champions-tour-2024-americas-stage-1",
@@ -2031,6 +2095,14 @@
       "eventId": "2024-champions-tour-2024-masters-madrid",
       "placementRank": 9,
       "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2024-champions-tour-2024-americas-kickoff-nrg",
+      "teamId": "nrg",
+      "eventId": "2024-champions-tour-2024-americas-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3–4",
       "rosterPlayerIds": []
     },
     {
@@ -2298,6 +2370,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2025-valorant-champions-2025-nrg",
+      "teamId": "nrg",
+      "eventId": "2025-valorant-champions-2025",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2025-valorant-champions-2025-edg",
       "teamId": "edg",
       "eventId": "2025-valorant-champions-2025",
@@ -2431,6 +2511,14 @@
       "eventId": "2025-vct-2025-americas-stage-2",
       "placementRank": 5,
       "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2025-vct-2025-americas-stage-2-nrg",
+      "teamId": "nrg",
+      "eventId": "2025-vct-2025-americas-stage-2",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
@@ -2922,6 +3010,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2025-vct-2025-americas-stage-1-nrg",
+      "teamId": "nrg",
+      "eventId": "2025-vct-2025-americas-stage-1",
+      "placementRank": 7,
+      "placementLabel": "Top 7–8",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2025-vct-2025-americas-stage-1-kru",
       "teamId": "kru",
       "eventId": "2025-vct-2025-americas-stage-1",
@@ -3194,6 +3290,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2025-vct-2025-americas-kickoff-nrg",
+      "teamId": "nrg",
+      "eventId": "2025-vct-2025-americas-kickoff",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2025-vct-2025-americas-kickoff-kru",
       "teamId": "kru",
       "eventId": "2025-vct-2025-americas-kickoff",
@@ -3338,6 +3442,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-valorant-champions-2026-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-valorant-champions-2026",
+      "placementRank": 5,
+      "placementLabel": "Top 5–6",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-valorant-champions-2026-kc",
       "teamId": "kc",
       "eventId": "2026-valorant-champions-2026",
@@ -3426,6 +3538,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-vct-2026-americas-stage-2-optic",
+      "teamId": "optic",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-vct-2026-americas-stage-2-kru",
       "teamId": "kru",
       "eventId": "2026-vct-2026-americas-stage-2",
@@ -3455,6 +3575,14 @@
       "eventId": "2026-vct-2026-americas-stage-2",
       "placementRank": 1,
       "placementLabel": "Vô địch",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-2-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-vct-2026-americas-stage-2",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
@@ -3690,6 +3818,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-valorant-masters-london-2026-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-valorant-masters-london-2026",
+      "placementRank": 9,
+      "placementLabel": "Swiss Stage",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-valorant-masters-london-2026-vit",
       "teamId": "vit",
       "eventId": "2026-valorant-masters-london-2026",
@@ -3802,6 +3938,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-vct-2026-americas-stage-1-optic",
+      "teamId": "optic",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-vct-2026-americas-stage-1-loud",
       "teamId": "loud",
       "eventId": "2026-vct-2026-americas-stage-1",
@@ -3815,6 +3959,14 @@
       "eventId": "2026-vct-2026-americas-stage-1",
       "placementRank": 2,
       "placementLabel": "Á quân",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-stage-1-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-vct-2026-americas-stage-1",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
@@ -4050,6 +4202,14 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-valorant-masters-santiago-2026-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-valorant-masters-santiago-2026",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-valorant-masters-santiago-2026-g2",
       "teamId": "g2",
       "eventId": "2026-valorant-masters-santiago-2026",
@@ -4098,268 +4258,3026 @@
       "rosterPlayerIds": []
     },
     {
+      "id": "k-2026-vct-2026-americas-kickoff-optic",
+      "teamId": "optic",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
       "id": "k-2026-vct-2026-americas-kickoff-loud",
       "teamId": "loud",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-kru",
       "teamId": "kru",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-100t",
       "teamId": "100t",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-lev",
       "teamId": "lev",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 4,
-      "placementLabel": "Hạng 4",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
+      "rosterPlayerIds": []
+    },
+    {
+      "id": "k-2026-vct-2026-americas-kickoff-nrg",
+      "teamId": "nrg",
+      "eventId": "2026-vct-2026-americas-kickoff",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-mibr",
       "teamId": "mibr",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 3,
-      "placementLabel": "Hạng 3",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-sen",
       "teamId": "sen",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 5,
-      "placementLabel": "Top 5–6",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-americas-kickoff-g2",
       "teamId": "g2",
       "eventId": "2026-vct-2026-americas-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-kc",
       "teamId": "kc",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 5,
-      "placementLabel": "Top 5–6",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-fut",
       "teamId": "fut",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-m8",
       "teamId": "m8",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-bbl",
       "teamId": "bbl",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 11,
-      "placementLabel": "Vòng bảng",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-vit",
       "teamId": "vit",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-th",
       "teamId": "th",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-fnc",
       "teamId": "fnc",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 3,
-      "placementLabel": "Hạng 3",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-emea-kickoff-tl",
       "teamId": "tl",
       "eventId": "2026-vct-2026-emea-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-zeta",
       "teamId": "zeta",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 5,
-      "placementLabel": "Top 5–6",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-fs",
       "teamId": "fs",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 4,
-      "placementLabel": "Hạng 4",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-vl",
       "teamId": "vl",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-geng",
       "teamId": "geng",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 5,
-      "placementLabel": "Top 5–6",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-t1",
       "teamId": "t1",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-drx",
       "teamId": "drx",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-prx",
       "teamId": "prx",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-pacific-kickoff-rrq",
       "teamId": "rrq",
       "eventId": "2026-vct-2026-pacific-kickoff",
-      "placementRank": 3,
-      "placementLabel": "Hạng 3",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-te",
       "teamId": "te",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 4,
-      "placementLabel": "Hạng 4",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-fpx",
       "teamId": "fpx",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-tyl",
       "teamId": "tyl",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-ag",
       "teamId": "ag",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 11,
-      "placementLabel": "Vòng bảng",
+      "placementRank": 1,
+      "placementLabel": "Vô địch",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-nova",
       "teamId": "nova",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 7,
-      "placementLabel": "Top 7–8",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-jdg",
       "teamId": "jdg",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 4,
-      "placementLabel": "Hạng 4",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-xlg",
       "teamId": "xlg",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 2,
+      "placementLabel": "Á quân",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-edg",
       "teamId": "edg",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 3,
+      "placementLabel": "Hạng 3",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-blg",
       "teamId": "blg",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 3,
-      "placementLabel": "Hạng 3",
+      "placementRank": 4,
+      "placementLabel": "Hạng 4",
       "rosterPlayerIds": []
     },
     {
       "id": "k-2026-vct-2026-china-kickoff-drg",
       "teamId": "drg",
       "eventId": "2026-vct-2026-china-kickoff",
-      "placementRank": 12,
-      "placementLabel": "Main Event",
+      "placementRank": 11,
+      "placementLabel": "Vòng bảng",
       "rosterPlayerIds": []
     }
-  ]
+  ],
+  "allTeamPlacements": {
+    "2021-valorant-champions-2021::full sense": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::crazy raccoon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::cloud9": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-2021::team secret": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-2021::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::krü esports": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2021-valorant-champions-2021::vision strikers": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::x10 esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-2021::team vikings": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::sentinels": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::keyd stars": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::envy": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-2021::fnatic": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-2021::team liquid": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2021-valorant-champions-2021::acend": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2021-valorant-champions-2021::gambit esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::papara supermassive": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::f4q": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::liberty": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::paper rex": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::crazy raccoon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::keyd stars": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::g2 esports": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::gambit esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::krü esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::acend": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::sentinels": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::vision strikers": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::100 thieves": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2021-valorant-champions-tour-stage-3-masters-berlin::envy": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::krü esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::crazy raccoon": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::sharks esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::x10 esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::team liquid": {
+      "rank": 12,
+      "label": "Main Event"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::fnatic": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::team vikings": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::version1": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::nuturn": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2021-valorant-champions-tour-stage-2-masters-reykjavik::sentinels": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2022-valorant-champions-2022::edward gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::team liquid": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-2022::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::boom esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::paper rex": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::fnatic": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-2022::loud": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2022-valorant-champions-2022::xerxia esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::100 thieves": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-2022::funplus phoenix": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2022-valorant-champions-2022::leviatán": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-2022::drx": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2022-valorant-champions-2022::xset": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-2022::optic gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::northeption": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::loud": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::optic gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::xerxia esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::funplus phoenix": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::guild esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::leviatán": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::xset": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::fnatic": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-tour-stage-2-masters-copenhagen::paper rex": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::zeta division": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::optic gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::fnatic": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::xerxia esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::ninjas in pyjamas": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::team liquid": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::paper rex": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::the guard": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::g2 esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2022-valorant-champions-tour-stage-1-masters-reykjavik::loud": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-valorant-champions-2023::team liquid": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::loud": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2023-valorant-champions-2023::t1": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::funplus phoenix": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::natus vincere": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::mega minors": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::fut esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-valorant-champions-2023::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::giants gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-valorant-champions-2023::bilibili gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-valorant-champions-2023::edward gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-valorant-champions-2023::fnatic": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2023-valorant-champions-2023::kiwoom drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-valorant-champions-2023::evil geniuses": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-valorant-champions-2023::paper rex": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-champions-tour-2023-masters-tokyo::fut esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-masters-tokyo::attacking soul esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-masters-tokyo::edward gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-champions-tour-2023-masters-tokyo::natus vincere": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-masters-tokyo::kiwoom drx": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-masters-tokyo::t1": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-masters-tokyo::loud": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-masters-tokyo::mega minors": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2023-champions-tour-2023-masters-tokyo::team liquid": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-champions-tour-2023-masters-tokyo::paper rex": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2023-champions-tour-2023-masters-tokyo::evil geniuses": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-champions-tour-2023-masters-tokyo::fnatic": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-champions-tour-2023-americas-league::100 thieves": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-americas-league::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-americas-league::mibr": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-americas-league::evil geniuses": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2023-champions-tour-2023-americas-league::mega minors": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-champions-tour-2023-americas-league::cloud9": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-champions-tour-2023-americas-league::leviatán": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-americas-league::sentinels": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-americas-league::furia": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-americas-league::loud": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-champions-tour-2023-emea-league::natus vincere": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-champions-tour-2023-emea-league::giants gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-emea-league::team heretics": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-emea-league::team liquid": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-champions-tour-2023-emea-league::bbl esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-emea-league::fut esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2023-champions-tour-2023-emea-league::koi": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-emea-league::karmine corp": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2023-champions-tour-2023-emea-league::team vitality": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-emea-league::fnatic": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-champions-tour-2023-pacific-league::zeta division": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-pacific-league::global esports": {
+      "rank": 12,
+      "label": "League Play"
+    },
+    "2023-champions-tour-2023-pacific-league::detonation focusme": {
+      "rank": 12,
+      "label": "League Play"
+    },
+    "2023-champions-tour-2023-pacific-league::talon": {
+      "rank": 12,
+      "label": "League Play"
+    },
+    "2023-champions-tour-2023-pacific-league::rex regum qeon": {
+      "rank": 12,
+      "label": "League Play"
+    },
+    "2023-champions-tour-2023-pacific-league::paper rex": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-champions-tour-2023-pacific-league::t1": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2023-champions-tour-2023-pacific-league::team secret": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2023-champions-tour-2023-pacific-league::gen.g": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2023-champions-tour-2023-pacific-league::kiwoom drx": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::koi": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::detonation focusme": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::funplus phoenix": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::bbl esports": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::paper rex": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::team heretics": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::mibr": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::gen.g": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::giants gaming": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::karmine corp": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::cloud9": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::evil geniuses": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::mega minors": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::talon": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::team liquid": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::krü esports": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::zeta division": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::global esports": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::rex regum qeon": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::edward gaming": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::sentinels": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::t1": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::team secret": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::team vitality": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::fut esports": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::furia": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::leviatán": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::100 thieves": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::kiwoom drx": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::natus vincere": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::fnatic": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2023-champions-tour-2023-lock-in-sao-paulo::loud": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-valorant-champions-2024::sentinels": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2024-valorant-champions-2024::funplus phoenix": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::bilibili gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::talon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::team vitality": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::paper rex": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::fut esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::gen.g": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-valorant-champions-2024::fnatic": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2024-valorant-champions-2024::leviatán": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-valorant-champions-2024::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-valorant-champions-2024::kiwoom drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2024-valorant-champions-2024::trace esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-valorant-champions-2024::g2 esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-valorant-champions-2024::team heretics": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-americas-stage-2::mibr": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-2::mega minors": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-2::100 thieves": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-americas-stage-2::loud": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-2::cloud9": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-americas-stage-2::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-2::krü esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-americas-stage-2::evil geniuses": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-2::sentinels": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-americas-stage-2::leviatán": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-americas-stage-2::g2 esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-china-stage-2::titan esports club": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-2::tyloo": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-2::wolves esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-2::dragon ranger gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-2::funplus phoenix": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-china-stage-2::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-china-stage-2::nova esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-2::jd gaming": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-china-stage-2::trace esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-china-stage-2::all gamers": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-china-stage-2::bilibili gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::bleed": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::t1": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::talon": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::detonation focusme": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::rex regum qeon": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::kiwoom drx": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::gen.g": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::team secret": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-pacific-stage-2::paper rex": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-emea-stage-2::koi": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-2::bbl esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-2::natus vincere": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-emea-stage-2::gentle mates": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-2::team liquid": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-2::giantx": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-2::fut esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-emea-stage-2::team vitality": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-emea-stage-2::karmine corp": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-emea-stage-2::team heretics": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-emea-stage-2::fnatic": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-masters-shanghai::t1": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-shanghai::fut esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2024-champions-tour-2024-masters-shanghai::leviatán": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-shanghai::dragon ranger gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-shanghai::funplus phoenix": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-shanghai::team heretics": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-masters-shanghai::fnatic": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-masters-shanghai::paper rex": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2024-champions-tour-2024-masters-shanghai::edward gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-masters-shanghai::100 thieves": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2024-champions-tour-2024-masters-shanghai::g2 esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-masters-shanghai::gen.g": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-china-stage-1::tyloo": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-1::wolves esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-1::dragon ranger gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-china-stage-1::jd gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-1::nova esports": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-china-stage-1::all gamers": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-china-stage-1::bilibili gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-1::titan esports club": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-stage-1::trace esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-china-stage-1::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-china-stage-1::funplus phoenix": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-americas-stage-1::leviatán": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-americas-stage-1::loud": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-americas-stage-1::evil geniuses": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-1::100 thieves": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-americas-stage-1::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-1::g2 esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-americas-stage-1::sentinels": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-1::mibr": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-1::mega minors": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-stage-1::cloud9": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-americas-stage-1::krü esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-emea-stage-1::giantx": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-1::koi": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-1::team vitality": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-1::fnatic": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-emea-stage-1::team liquid": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-emea-stage-1::bbl esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-1::karmine corp": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-emea-stage-1::team heretics": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-emea-stage-1::gentle mates": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-stage-1::fut esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-emea-stage-1::natus vincere": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::team secret": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::bleed": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::t1": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::talon": {
+      "rank": 8,
+      "label": "Playoffs"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::gen.g": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::detonation focusme": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::rex regum qeon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::paper rex": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-pacific-stage-1::kiwoom drx": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-masters-madrid::funplus phoenix": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-madrid::loud": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2024-champions-tour-2024-masters-madrid::paper rex": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2024-champions-tour-2024-masters-madrid::team heretics": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-madrid::karmine corp": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-madrid::edward gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2024-champions-tour-2024-masters-madrid::sentinels": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-masters-madrid::gen.g": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-americas-kickoff::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-kickoff::mibr": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-americas-kickoff::sentinels": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-americas-kickoff::100 thieves": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-kickoff::krü esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-kickoff::cloud9": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-kickoff::leviatán": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-americas-kickoff::g2 esports": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-americas-kickoff::evil geniuses": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-americas-kickoff::mega minors": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-americas-kickoff::loud": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-china-kickoff::tyloo": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-kickoff::nova esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-kickoff::jd gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-kickoff::all gamers": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-kickoff::bilibili gaming": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-china-kickoff::trace esports": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-china-kickoff::titan esports club": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-china-kickoff::wolves esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-china-kickoff::dragon ranger gaming": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-china-kickoff::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-china-kickoff::funplus phoenix": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-emea-kickoff::fut esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-kickoff::giantx": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-kickoff::bbl esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-kickoff::koi": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-emea-kickoff::gentle mates": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-kickoff::karmine corp": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-emea-kickoff::team liquid": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-emea-kickoff::team vitality": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-emea-kickoff::natus vincere": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-emea-kickoff::fnatic": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-emea-kickoff::team heretics": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::bleed": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::rex regum qeon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::team secret": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::detonation focusme": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::gen.g": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::zeta division": {
+      "rank": 10,
+      "label": "Play-In"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::talon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::t1": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::kiwoom drx": {
+      "rank": 3,
+      "label": "Hạng 3–4"
+    },
+    "2024-champions-tour-2024-pacific-kickoff::paper rex": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-valorant-champions-2025::xi lai gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::sentinels": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::edward gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::team liquid": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::dragon ranger gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::g2 esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-valorant-champions-2025::bilibili gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::rex regum qeon": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::giantx": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-valorant-champions-2025::kiwoom drx": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-valorant-champions-2025::t1": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-valorant-champions-2025::mibr": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-valorant-champions-2025::team heretics": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-valorant-champions-2025::paper rex": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-valorant-champions-2025::fnatic": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-valorant-champions-2025::mega minors": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-americas-stage-2::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-2::leviatán": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-stage-2::2game esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-2::mibr": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-2::mega minors": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-americas-stage-2::g2 esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-americas-stage-2::krü esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-stage-2::loud": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-2::evil geniuses": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-stage-2::cloud9": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-americas-stage-2::100 thieves": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-stage-2::sentinels": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-emea-stage-2::apeks": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-2::team vitality": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-stage-2::gentle mates": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-2::koi": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-2::bbl esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-emea-stage-2::karmine corp": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-stage-2::natus vincere": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-emea-stage-2::fut esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-2::giantx": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-emea-stage-2::fnatic": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-stage-2::team liquid": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-emea-stage-2::team heretics": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-stage-2::boom esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-2::team secret": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-2::t1": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-pacific-stage-2::kiwoom drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-stage-2::rex regum qeon": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-pacific-stage-2::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-2::nongshim redforce": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-stage-2::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-2::detonation focusme": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-stage-2::gen.g": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-stage-2::talon": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-pacific-stage-2::paper rex": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-china-stage-2::titan esports club": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-2::tyloo": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-stage-2::all gamers": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-stage-2::wolves esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-2::nova esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-2::jd gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-2::trace esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-stage-2::edward gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-china-stage-2::dragon ranger gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-china-stage-2::bilibili gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-china-stage-2::funplus phoenix": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-stage-2::xi lai gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-valorant-masters-toronto-2025::team heretics": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-toronto-2025::team liquid": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-toronto-2025::wolves esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-valorant-masters-toronto-2025::mibr": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-toronto-2025::bilibili gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-toronto-2025::paper rex": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-valorant-masters-toronto-2025::g2 esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-valorant-masters-toronto-2025::xi lai gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-valorant-masters-toronto-2025::rex regum qeon": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-valorant-masters-toronto-2025::fnatic": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-valorant-masters-toronto-2025::gen.g": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-valorant-masters-toronto-2025::sentinels": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-stage-1::giantx": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-1::karmine corp": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-stage-1::apeks": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-1::koi": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-1::natus vincere": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-stage-1::team liquid": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-emea-stage-1::bbl esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-emea-stage-1::gentle mates": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-emea-stage-1::team vitality": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-stage-1::fut esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-stage-1::fnatic": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-emea-stage-1::team heretics": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-pacific-stage-1::detonation focusme": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-1::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-1::paper rex": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-pacific-stage-1::team secret": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-1::gen.g": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-pacific-stage-1::rex regum qeon": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-pacific-stage-1::nongshim redforce": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-stage-1::talon": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-stage-1::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-pacific-stage-1::kiwoom drx": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-pacific-stage-1::t1": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-stage-1::boom esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-stage-1::xi lai gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-china-stage-1::all gamers": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-1::nova esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-stage-1::tyloo": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-1::jd gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-1::titan esports club": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-stage-1::edward gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-china-stage-1::trace esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-stage-1::dragon ranger gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-stage-1::wolves esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-china-stage-1::funplus phoenix": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-china-stage-1::bilibili gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-americas-stage-1::mega minors": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-stage-1::loud": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-1::furia": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-1::leviatán": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-1::2game esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2025-vct-2025-americas-stage-1::100 thieves": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-stage-1::sentinels": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-americas-stage-1::evil geniuses": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-americas-stage-1::mibr": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-americas-stage-1::cloud9": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-stage-1::krü esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-stage-1::g2 esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-valorant-masters-bangkok-2025::team liquid": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-bangkok-2025::sentinels": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-bangkok-2025::t1": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-valorant-masters-bangkok-2025::trace esports": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-bangkok-2025::kiwoom drx": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2025-valorant-masters-bangkok-2025::g2 esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-valorant-masters-bangkok-2025::team vitality": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-valorant-masters-bangkok-2025::edward gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-emea-kickoff::giantx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-kickoff::natus vincere": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-kickoff::koi": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-kickoff::apeks": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-kickoff::fnatic": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-emea-kickoff::karmine corp": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-emea-kickoff::team liquid": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-emea-kickoff::gentle mates": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-emea-kickoff::bbl esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-emea-kickoff::fut esports": {
+      "rank": 12,
+      "label": "Main Event"
+    },
+    "2025-vct-2025-emea-kickoff::team heretics": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-emea-kickoff::team vitality": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-pacific-kickoff::boom esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-kickoff::zeta division": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-kickoff::team secret": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-kickoff::detonation focusme": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-pacific-kickoff::nongshim redforce": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-pacific-kickoff::paper rex": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-kickoff::global esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-pacific-kickoff::rex regum qeon": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-pacific-kickoff::talon": {
+      "rank": 12,
+      "label": "Main Event"
+    },
+    "2025-vct-2025-pacific-kickoff::gen.g": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-pacific-kickoff::t1": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-pacific-kickoff::kiwoom drx": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-americas-kickoff::evil geniuses": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-kickoff::mibr": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-americas-kickoff::2game esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-kickoff::mega minors": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-americas-kickoff::krü esports": {
+      "rank": 12,
+      "label": "Main Event"
+    },
+    "2025-vct-2025-americas-kickoff::100 thieves": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-kickoff::furia": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-kickoff::cloud9": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-americas-kickoff::loud": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-americas-kickoff::leviatán": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-americas-kickoff::sentinels": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2025-vct-2025-americas-kickoff::g2 esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-china-kickoff::tyloo": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-kickoff::wolves esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-kickoff::jd gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-kickoff::all gamers": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-kickoff::titan esports club": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2025-vct-2025-china-kickoff::xi lai gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-china-kickoff::dragon ranger gaming": {
+      "rank": 12,
+      "label": "Main Event"
+    },
+    "2025-vct-2025-china-kickoff::nova esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2025-vct-2025-china-kickoff::funplus phoenix": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2025-vct-2025-china-kickoff::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2025-vct-2025-china-kickoff::bilibili gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2025-vct-2025-china-kickoff::trace esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-valorant-champions-2026::team liquid": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::tyloo": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::nongshim redforce": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-champions-2026::xi lai gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::global esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::edward gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::t1": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-champions-2026::jd gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::g2 esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-valorant-champions-2026::karmine corp": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::loud": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-valorant-champions-2026::fut esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-valorant-champions-2026::paper rex": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-champions-2026::100 thieves": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-valorant-champions-2026::mega minors": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-champions-2026::team vitality": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-americas-stage-2::furia": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::cloud9": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::envy": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-americas-stage-2::krü esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-americas-stage-2::g2 esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-americas-stage-2::mibr": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-americas-stage-2::evil geniuses": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::loud": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-americas-stage-2::sentinels": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-americas-stage-2::leviatán": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-americas-stage-2::100 thieves": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-americas-stage-2::bestia": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-americas-stage-2::m80": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::2game esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::fluxo w7m": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-2::mega minors": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-pacific-stage-2::zeta division": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-2::team secret": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::nongshim redforce": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-pacific-stage-2::detonation focusme": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-pacific-stage-2::rex regum qeon": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::paper rex": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-2::kiwoom drx": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::full sense": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-2::t1": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-pacific-stage-2::global esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-pacific-stage-2::varrel": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-pacific-stage-2::onside gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::qt dig∞": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::xipto esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-2::sharper esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-pacific-stage-2::gen.g": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-2::fut esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-emea-stage-2::team liquid": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-emea-stage-2::giantx": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::pcific esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::eternal fire": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-emea-stage-2::natus vincere": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::gentle mates": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::team heretics": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-2::team vitality": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::karmine corp": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-emea-stage-2::bbl esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-2::fnatic": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-2::eintracht frankfurt": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-2::joblife": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-emea-stage-2::fire flux esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-emea-stage-2::enterprise esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-2::titan esports club": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-2::bilibili gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-china-stage-2::trace esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-2::jd gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-china-stage-2::wolves esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-2::funplus phoenix": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-2::xi lai gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-2::edward gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-china-stage-2::all gamers": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-2::dragon ranger gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-china-stage-2::tyloo": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-china-stage-2::a team": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-2::keepbest gaming": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-2::nova esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-valorant-masters-london-2026::xi lai gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-masters-london-2026::dragon ranger gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-london-2026::full sense": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-london-2026::global esports": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-london-2026::fut esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-masters-london-2026::mega minors": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-london-2026::leviatán": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-valorant-masters-london-2026::team heretics": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-masters-london-2026::g2 esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-masters-london-2026::team vitality": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-valorant-masters-london-2026::edward gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-valorant-masters-london-2026::paper rex": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-americas-stage-1::sentinels": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-americas-stage-1::g2 esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-americas-stage-1::evil geniuses": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-americas-stage-1::envy": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-americas-stage-1::cloud9": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-americas-stage-1::mega minors": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-americas-stage-1::loud": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-1::100 thieves": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-americas-stage-1::furia": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-americas-stage-1::mibr": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-americas-stage-1::leviatán": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-americas-stage-1::krü esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-1::eternal fire": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-emea-stage-1::karmine corp": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-emea-stage-1::giantx": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-emea-stage-1::gentle mates": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-emea-stage-1::team heretics": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-emea-stage-1::pcific esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-emea-stage-1::bbl esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-1::team vitality": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-emea-stage-1::natus vincere": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-emea-stage-1::team liquid": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-emea-stage-1::fut esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-emea-stage-1::fnatic": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-1::gen.g": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-pacific-stage-1::varrel": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-pacific-stage-1::nongshim redforce": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-1::detonation focusme": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-pacific-stage-1::team secret": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-pacific-stage-1::zeta division": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-pacific-stage-1::paper rex": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-pacific-stage-1::global esports": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-pacific-stage-1::rex regum qeon": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-1::full sense": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-pacific-stage-1::kiwoom drx": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-pacific-stage-1::t1": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-china-stage-1::titan esports club": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-1::nova esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-china-stage-1::funplus phoenix": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-china-stage-1::dragon ranger gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-china-stage-1::wolves esports": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-china-stage-1::bilibili gaming": {
+      "rank": 11,
+      "label": "Vòng bảng"
+    },
+    "2026-vct-2026-china-stage-1::all gamers": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-china-stage-1::trace esports": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-vct-2026-china-stage-1::jd gaming": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-1::tyloo": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-vct-2026-china-stage-1::edward gaming": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-china-stage-1::xi lai gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-valorant-masters-santiago-2026::edward gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-santiago-2026::xi lai gaming": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-santiago-2026::g2 esports": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-valorant-masters-santiago-2026::t1": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-santiago-2026::mega minors": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-valorant-masters-santiago-2026::team liquid": {
+      "rank": 9,
+      "label": "Swiss Stage"
+    },
+    "2026-valorant-masters-santiago-2026::furia": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-masters-santiago-2026::gentle mates": {
+      "rank": 7,
+      "label": "Top 7–8"
+    },
+    "2026-valorant-masters-santiago-2026::bbl esports": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-masters-santiago-2026::all gamers": {
+      "rank": 5,
+      "label": "Top 5–6"
+    },
+    "2026-valorant-masters-santiago-2026::paper rex": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-valorant-masters-santiago-2026::nongshim redforce": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-americas-kickoff::furia": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-americas-kickoff::g2 esports": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-americas-kickoff::mega minors": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-americas-kickoff::mibr": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-emea-kickoff::bbl esports": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-emea-kickoff::gentle mates": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-emea-kickoff::team liquid": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-emea-kickoff::fnatic": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-pacific-kickoff::nongshim redforce": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-pacific-kickoff::t1": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-pacific-kickoff::paper rex": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-pacific-kickoff::rex regum qeon": {
+      "rank": 4,
+      "label": "Hạng 4"
+    },
+    "2026-vct-2026-china-kickoff::all gamers": {
+      "rank": 1,
+      "label": "Vô địch"
+    },
+    "2026-vct-2026-china-kickoff::xi lai gaming": {
+      "rank": 2,
+      "label": "Á quân"
+    },
+    "2026-vct-2026-china-kickoff::edward gaming": {
+      "rank": 3,
+      "label": "Hạng 3"
+    },
+    "2026-vct-2026-china-kickoff::bilibili gaming": {
+      "rank": 4,
+      "label": "Hạng 4"
+    }
+  }
 }

@@ -1,35 +1,43 @@
 import Image from "next/image";
 import { CountryFlag } from "@/components/CountryFlag";
+import { PlayerAge } from "@/components/PlayerAge";
+import { AchievementCategory } from "@/components/AchievementCategory";
+import { getTeamProfilePalette, ProfileBanner } from "@/components/ProfileBanner";
 import { wikiAssets } from "@/data/wikiAssets";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import {
   ArrowLeft,
-  Calendar,
-  Globe,
-  History,
+  ArrowUpRight,
   Trophy,
   Users,
   Award,
 } from "lucide-react";
 import {
-  calculateAge,
   getAllTeams,
   getBestPlacements,
   getTeamById,
   getTeamCoaches,
   getTeamParticipations,
   getTeamRoster,
-  REGION_STYLES,
 } from "@/lib/vctQueries";
 
 export function generateStaticParams() {
   return getAllTeams().map((team) => ({ id: team.id }));
 }
 
-export default async function TeamDetailPage({
+export default function TeamDetailPage({
   params,
 }: PageProps<"/teams/[id]">) {
+  return (
+    <Suspense fallback={<p role="status">Đang tải hồ sơ đội tuyển…</p>}>
+      <TeamDetails params={params} />
+    </Suspense>
+  );
+}
+
+async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">) {
   const { id } = await params;
   const team = getTeamById(id);
 
@@ -42,7 +50,6 @@ export default async function TeamDetailPage({
   const participations = getTeamParticipations(team.id);
   const bestPlacements = getBestPlacements(participations);
   const titles = participations.filter((p) => p.placementRank === 1);
-  const regionStyle = REGION_STYLES[team.region];
   const teamLogo = wikiAssets.teamLogos[team.id];
 
   return (
@@ -50,117 +57,50 @@ export default async function TeamDetailPage({
       {/* Back link */}
       <Link
         href="/teams"
-        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#8b9bb4] hover:text-white transition-colors"
+        className="group inline-flex min-h-11 items-center gap-3 rounded-lg border border-[#a74d5c] bg-[#ff6572]/12 px-4 text-sm font-semibold text-[#ffb2ba] transition-colors hover:border-[#ff8993] hover:bg-[#ff6572]/22 hover:text-white"
       >
-        <ArrowLeft className="w-3.5 h-3.5" />
+        <ArrowLeft
+          size={16}
+          aria-hidden="true"
+          className="shrink-0 motion-safe:transition-transform motion-safe:group-hover:-translate-x-0.5"
+        />
         Quay lại danh sách đội tuyển
       </Link>
 
-      {/* Team Header */}
-      <section className="bg-[#121b24] border border-[#1f2d3a] rounded-2xl p-6 sm:p-8">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div className="flex items-start sm:items-center gap-5">
-            <div
-              className="w-20 h-20 rounded-2xl flex items-center justify-center font-display font-bold text-3xl tracking-wider shrink-0 border border-white/10"
-              style={{
-                backgroundColor: `${team.logoColor}22`,
-                color: team.logoColor,
-              }}
-            >
-              {teamLogo ? <Image src={teamLogo} width={60} height={60} alt="" unoptimized className="size-15 object-contain" /> : team.tag}
-            </div>
-            <div className="space-y-2">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <h1 className="font-display font-bold text-3xl sm:text-4xl uppercase tracking-wide text-white leading-none">
-                  {team.name}
-                </h1>
-                <span
-                  className={`inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-0.5 rounded border ${regionStyle.badge}`}
-                >
-                  {wikiAssets.regionIcons[team.region] && (
-                    <Image
-                      src={wikiAssets.regionIcons[team.region]}
-                      width={20}
-                      height={20}
-                      alt=""
-                      unoptimized
-                      className="size-5 object-contain"
-                    />
-                  )}
-                  {regionStyle.label}
-                </span>
-                {team.isVct2027 ? (
-                  <>
-                    <span className="text-[11px] font-mono-hud px-2 py-0.5 rounded bg-[#ff4655]/15 text-[#ff4655] border border-[#ff4655]/30">
-                      VCT 2027
-                    </span>
-                    {team.isVct2027Partner && (
-                      <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                        Đối tác VCT 2027
-                      </span>
-                    )}
-                  </>
-                ) : (
-                  <span className="text-[11px] font-mono-hud px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 border border-zinc-700">
-                    LEGACY
-                  </span>
-                )}
-              </div>
-
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-[#8b9bb4]">
-                <span className="inline-flex items-center gap-1.5">
-                  <Calendar className="w-3.5 h-3.5" />
-                  Đội VALORANT: <strong className="text-[#ece8e1] font-mono-hud">{team.foundedYear}</strong>
-                  {team.orgFoundedYear && team.orgFoundedYear !== team.foundedYear && (
-                    <span className="text-[#5c6f87]">
-                      (Tổ chức: {team.orgFoundedYear})
-                    </span>
-                  )}
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <Globe className="w-3.5 h-3.5" />
-                  Quốc tịch:{" "}
-                  <strong className="text-[#ece8e1]">
-                    <CountryFlag code={team.country} />
-                  </strong>
-                </span>
-              </div>
-
-              {team.aliases.length > 0 && (
-                <div className="flex items-center gap-1.5 text-xs text-[#8b9bb4]">
-                  <History className="w-3.5 h-3.5 text-[#ff4655]" />
-                  <span>Tên cũ:</span>
-                  <span className="text-[#ece8e1] font-medium">
-                    {team.aliases
-                      .map((a) => `${a.name} (${a.period})`)
-                      .join(" · ")}
-                  </span>
-                </div>
-              )}
-
-              {team.description && (
-                <p className="text-sm text-[#8b9bb4] max-w-2xl pt-1">
-                  {team.description}
-                </p>
-              )}
-            </div>
+      <ProfileBanner
+        name={team.name}
+        region={team.region}
+        team={team}
+        image={teamLogo}
+        monogram={team.tag}
+        titles={titles.length}
+        status={team.isVct2027Partner ? "Đối tác VCT 2027" : team.isVct2027 ? "Mùa 2027" : "Đội lịch sử"}
+      >
+        <dl className="profile-banner-facts">
+          <div>
+            <dt>Quốc gia</dt>
+            <dd><CountryFlag code={team.country} /></dd>
           </div>
-
-          {/* Trophy Count Box */}
-          <div className="bg-[#0b1117] border border-[#1f2d3a] rounded-xl p-4 min-w-[180px] text-center">
-            <div className="flex items-center justify-center gap-1.5 text-amber-400 text-xs font-mono-hud uppercase tracking-wider">
-              <Trophy className="w-4 h-4" />
-              Tủ cúp VCT
-            </div>
-            <div className="font-mono-hud text-3xl font-bold text-white mt-1">
-              {titles.length}
-            </div>
-            <div className="text-[11px] text-[#8b9bb4] mt-0.5">
-              Danh hiệu chính thức
-            </div>
+          <div>
+            <dt>Thành lập đội VALORANT</dt>
+            <dd>{team.foundedYear}</dd>
           </div>
-        </div>
-      </section>
+          {team.orgFoundedYear && team.orgFoundedYear !== team.foundedYear && (
+            <div>
+              <dt>Thành lập tổ chức</dt>
+              <dd>{team.orgFoundedYear}</dd>
+            </div>
+          )}
+        </dl>
+        {team.aliases.length > 0 && (
+          <p className="mt-3 text-sm leading-relaxed text-[#d8e0ec]">
+            <span className="profile-banner-highlight font-medium">Tên cũ</span>
+            {" · "}
+            {team.aliases.map((alias) => `${alias.name} (${alias.period})`).join(" · ")}
+          </p>
+        )}
+        {team.description && <p className="mt-3 max-w-[62ch] text-sm leading-relaxed text-[#d8e0ec]">{team.description}</p>}
+      </ProfileBanner>
 
       {/* Best Placements */}
       <section className="space-y-3">
@@ -169,30 +109,13 @@ export default async function TeamDetailPage({
           Thành tích tốt nhất từng cấp giải
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          {bestPlacements.map((bp) => {
-            const categoryIcon =
-              bp.category === "Regional"
-                ? wikiAssets.regionIcons[team.region]
-                : wikiAssets.categoryIcons[bp.category];
-            return (
-              <div
-                key={bp.category}
-                className="bg-[#121b24] border border-[#1f2d3a] rounded-xl p-5 flex items-center justify-between gap-3"
-              >
-                <div>
-                  <div className="flex items-center gap-2 text-xs font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
-                    {categoryIcon && (
-                      <Image
-                        src={categoryIcon}
-                        width={24}
-                        height={24}
-                        alt=""
-                        unoptimized
-                        className="size-6 shrink-0 object-contain"
-                      />
-                    )}
-                    {bp.category === "Regional" ? "Khu vực (League)" : bp.category}
-                  </div>
+          {bestPlacements.map((bp) => (
+            <div
+              key={bp.category}
+              className="bg-[#121b24] border border-[#1f2d3a] rounded-xl p-5 flex items-center justify-between gap-3"
+            >
+              <div>
+                <AchievementCategory placement={bp} region={team.region} />
                 <div className="font-display font-bold text-2xl text-white mt-1">
                   {bp.bestLabel ? (
                     <span
@@ -217,9 +140,8 @@ export default async function TeamDetailPage({
                   {bp.titlesCount}× Vô địch
                 </div>
               )}
-              </div>
-            );
-          })}
+            </div>
+          ))}
         </div>
       </section>
 
@@ -234,66 +156,83 @@ export default async function TeamDetailPage({
             Chưa có dữ liệu đội hình cho mùa giải 2027.
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {roster.map((player) => (
-              <Link
-                key={player.id}
-                href={`/players/${player.id}`}
-                className="group bg-[#121b24] border border-[#1f2d3a] hover:border-[#ff4655]/60 rounded-xl p-4 flex items-center gap-3.5 transition-all"
-              >
-                <div className="w-12 h-12 rounded-lg bg-[#172330] border border-[#1f2d3a] flex items-center justify-center font-display font-bold text-lg text-[#8b9bb4] group-hover:text-white shrink-0">
-                  {player.ign.slice(0, 2).toUpperCase()}
-                </div>
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5">
-                    <span className="font-semibold text-white group-hover:text-[#ff4655] transition-colors truncate">
-                      {player.ign}
-                    </span>
-                    {player.isIgl && (
-                      <span className="text-[10px] font-mono-hud px-1.5 py-0.5 rounded bg-[#ff4655]/15 text-[#ff4655]">
-                        IGL
-                      </span>
-                    )}
-                  </div>
-                  <div className="text-xs text-[#8b9bb4] truncate">
-                    {player.realName}
-                  </div>
-                  <div className="flex items-center gap-2 mt-1 text-[11px] font-mono-hud text-[#5c6f87]">
-                    <span>{player.role}</span>
-                    <span>·</span>
-                    <CountryFlag code={player.country} showName={false} />
-                    {calculateAge(player.birthDate) !== null && (
-                      <>
-                        <span>·</span>
-                        <span>{calculateAge(player.birthDate)}t</span>
-                      </>
-                    )}
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
+          <ul className="profile-roster-grid" style={getTeamProfilePalette(team)}>
+            {roster.map((player) => {
+              const portrait = wikiAssets.playerPortraits[player.id];
+
+              return (
+                <li key={player.id} className="min-w-0">
+                  <Link href={`/players/${player.id}`} className="profile-roster-card group">
+                    <div aria-hidden="true" className="profile-banner-art profile-roster-art">
+                      {portrait ? (
+                        <Image src={portrait} width={112} height={112} alt="" unoptimized className="profile-banner-portrait" />
+                      ) : (
+                        <span className="font-display text-2xl font-bold text-white">{player.ign.slice(0, 2).toUpperCase()}</span>
+                      )}
+                    </div>
+                    <div className="profile-roster-content">
+                      <div className="flex items-start justify-between gap-2">
+                        <h3 className="font-display text-xl leading-tight font-bold text-white [overflow-wrap:anywhere]">{player.ign}</h3>
+                        <ArrowUpRight size={16} aria-hidden="true" className="profile-banner-highlight mt-1 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5" />
+                      </div>
+                      {player.realName && <p className="mt-1 text-xs leading-relaxed text-[#d8e0ec] [overflow-wrap:anywhere]">{player.realName}</p>}
+                      <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#d8e0ec]">
+                        <span className="profile-banner-label rounded border px-1.5 py-0.5 font-semibold">{player.isIgl ? "IGL" : player.role}</span>
+                        <CountryFlag code={player.country} showName={false} />
+                        <PlayerAge birthDate={player.birthDate} mode="badge" />
+                      </div>
+                    </div>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
         )}
 
         {coaches.length > 0 && (
-          <div className="pt-2 space-y-2">
-            <h3 className="text-xs font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
+          <div className="pt-3 space-y-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-wide text-[#d8e0ec]">
               Ban huấn luyện (2027)
             </h3>
-            <div className="flex flex-wrap gap-3">
-              {coaches.map((coach) => (
-                <div
-                  key={coach.id}
-                  className="bg-[#121b24] border border-[#1f2d3a] rounded-lg px-3.5 py-2 flex items-center gap-2.5 text-sm"
-                >
-                  <CountryFlag code={coach.country} showName={false} />
-                  <span className="font-semibold text-white">{coach.ign}</span>
-                  <span className="text-[11px] font-mono-hud px-1.5 py-0.5 rounded bg-[#172330] text-[#8b9bb4]">
-                    {coach.role}
-                  </span>
-                </div>
-              ))}
-            </div>
+            <ul className="profile-roster-grid" style={getTeamProfilePalette(team)}>
+              {coaches.map((coach) => {
+                const portrait = wikiAssets.coachPortraits[coach.id];
+
+                return (
+                  <li key={coach.id} className="min-w-0">
+                    <div className="profile-roster-card">
+                      <div aria-hidden="true" className="profile-banner-art profile-roster-art">
+                        {portrait ? (
+                          <Image
+                            src={portrait}
+                            width={112}
+                            height={112}
+                            alt=""
+                            unoptimized
+                            className="profile-banner-portrait"
+                          />
+                        ) : (
+                          <span className="font-display text-2xl font-bold text-white">
+                            {coach.ign.slice(0, 2).toUpperCase()}
+                          </span>
+                        )}
+                      </div>
+                      <div className="profile-roster-content">
+                        <h4 className="font-display text-xl leading-tight font-bold text-white [overflow-wrap:anywhere]">
+                          {coach.ign}
+                        </h4>
+                        <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#d8e0ec]">
+                          <span className="profile-banner-label rounded border px-1.5 py-0.5 font-semibold">
+                            {coach.role}
+                          </span>
+                          <CountryFlag code={coach.country} showName={false} />
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         )}
       </section>

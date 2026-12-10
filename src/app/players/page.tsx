@@ -1,211 +1,195 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Search, Trophy } from "lucide-react";
+import { Search, SearchX, Trophy, X } from "lucide-react";
 import { CountryFlag } from "@/components/CountryFlag";
+import { PlayerAge } from "@/components/PlayerAge";
+import { RegionFilter } from "@/components/RegionFilter";
+import { RegionResultCount } from "@/components/RegionResultCount";
 import { wikiAssets } from "@/data/wikiAssets";
 import {
-  calculateAge,
   getAllPlayers,
+  getCountryDisplay,
   getPlayerParticipations,
   getTeamById,
   REGION_STYLES,
 } from "@/lib/vctQueries";
-import { Region } from "@/types/vct";
+import type { Region } from "@/types/vct";
 
-const REGIONS: Array<Region | "All"> = ["All", "Pacific", "Americas", "EMEA", "CN"];
+function normalizeSearch(value: string) {
+  return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d");
+}
 
 export default function PlayersPage() {
   const [selectedRegion, setSelectedRegion] = useState<Region | "All">("All");
   const [query, setQuery] = useState("");
-
+  const searchInput = useRef<HTMLInputElement>(null);
   const players = getAllPlayers();
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return players.filter((p) => {
-      if (selectedRegion !== "All" && p.region !== selectedRegion) return false;
+    const q = normalizeSearch(query.trim());
+
+    return players.filter((player) => {
+      if (selectedRegion !== "All" && player.region !== selectedRegion) return false;
       if (!q) return true;
-      const team = p.currentTeamId ? getTeamById(p.currentTeamId) : null;
-      return (
-        p.ign.toLowerCase().includes(q) ||
-        p.realName.toLowerCase().includes(q) ||
-        p.countryName.toLowerCase().includes(q) ||
-        (team && team.name.toLowerCase().includes(q))
-      );
+
+      const team = player.currentTeamId ? getTeamById(player.currentTeamId) : undefined;
+      return [
+        player.ign,
+        player.realName,
+        player.countryName,
+        getCountryDisplay(player.country).name,
+        team?.name ?? "",
+        team?.tag ?? "",
+      ].some((value) => normalizeSearch(value).includes(q));
     });
   }, [players, selectedRegion, query]);
 
+  function clearSearch() {
+    setQuery("");
+    searchInput.current?.focus();
+  }
+
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h1 className="font-display font-bold text-3xl uppercase tracking-wide text-white">
-          Danh sách Tuyển thủ VCT
+        <h1 className="font-display text-3xl font-bold tracking-wide text-white uppercase sm:text-4xl">
+          Danh sách tuyển thủ VCT
         </h1>
-        <p className="text-sm text-[#8b9bb4] mt-1">
-          Thông tin cá nhân, đội tuyển hiện tại và thành tích chính thức của các tuyển thủ VALORANT.
+        <p className="mt-2 text-sm leading-relaxed text-[#aab9cc]">
+          Tra cứu tuyển thủ theo tên, đội tuyển hoặc khu vực VCT.
         </p>
       </div>
 
-      {/* Filter Bar */}
-      <div className="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between bg-[#121b24] border border-[#1f2d3a] p-3 rounded-xl">
-        <div className="flex flex-wrap items-center gap-1.5">
-          {REGIONS.map((region) => {
-            const active = selectedRegion === region;
-            return (
-              <button
-                key={region}
-                type="button"
-                onClick={() => setSelectedRegion(region)}
-                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold tracking-wide uppercase transition-colors cursor-pointer ${
-                  active
-                    ? "bg-[#ff4655] text-white"
-                    : "bg-[#172330] text-[#8b9bb4] hover:text-white hover:bg-[#1e2e3f]"
-                }`}
-              >
-                {region !== "All" && wikiAssets.regionIcons[region] && (
-                  <Image
-                    src={wikiAssets.regionIcons[region]}
-                    width={20}
-                    height={20}
-                    alt=""
-                    unoptimized
-                    className="size-5 shrink-0 object-contain"
-                  />
-                )}
-                {region === "All" ? "Tất cả khu vực" : region}
-              </button>
-            );
-          })}
-        </div>
+      <div className="flex flex-wrap items-center justify-between gap-3 border-y border-[#293545] py-3">
+        <RegionFilter value={selectedRegion} onChange={setSelectedRegion} />
 
-        <div className="relative md:w-72">
-          <Search className="w-4 h-4 text-[#8b9bb4] absolute left-3 top-1/2 -translate-y-1/2" />
+        <div className="relative w-full lg:w-80">
+          <Search size={16} aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#aab9cc]" />
+          <label htmlFor="player-search" className="sr-only">Tìm tuyển thủ, quốc tịch hoặc đội tuyển</label>
           <input
-            type="text"
+            id="player-search"
+            ref={searchInput}
+            type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm tuyển thủ, quốc tịch, đội..."
-            className="w-full bg-[#0b1117] border border-[#1f2d3a] rounded-lg pl-9 pr-3 py-2 text-sm text-white placeholder:text-[#5c6f87] focus:outline-none focus:border-[#ff4655]"
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="Tìm tuyển thủ, quốc tịch hoặc đội"
+            className="min-h-11 w-full rounded-md border border-[#334052] bg-[#121b24] pr-11 pl-9 text-sm text-white placeholder:text-[#aab9cc] [&::-webkit-search-cancel-button]:hidden"
           />
+          {query && (
+            <button
+              type="button"
+              aria-label="Xóa tìm kiếm"
+              onClick={clearSearch}
+              className="absolute inset-y-0 right-0 grid w-11 cursor-pointer place-items-center rounded-md text-[#aab9cc] hover:text-white"
+            >
+              <X size={16} aria-hidden="true" />
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Players Table */}
-      <div className="bg-[#121b24] border border-[#1f2d3a] rounded-xl overflow-hidden">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse">
-            <thead>
-              <tr className="border-b border-[#1f2d3a] bg-[#0e161e] text-xs font-mono-hud uppercase tracking-wider text-[#8b9bb4]">
-                <th className="py-4 px-5">Tuyển thủ</th>
-                <th className="py-4 px-5">Đội hiện tại</th>
-                <th className="py-4 px-5">Khu vực</th>
-                <th className="py-4 px-5">Vai trò</th>
-                <th className="py-4 px-5">Quốc tịch</th>
-                <th className="py-4 px-5 text-right">Tuổi</th>
-                <th className="py-4 px-5 text-right">Danh hiệu</th>
+      <RegionResultCount count={filtered.length} region={selectedRegion} label="tuyển thủ" />
+
+      {filtered.length === 0 ? (
+        <div key={selectedRegion} className="region-results grid min-h-64 place-items-center rounded-xl border border-[#293545] bg-[#101720] px-5 py-9 text-center">
+          <div className="mx-auto max-w-sm">
+            <SearchX size={27} strokeWidth={1.6} aria-hidden="true" className="mx-auto mb-3 text-[#ff8993]" />
+            <h2 className="font-display text-xl font-bold text-white">Không tìm thấy tuyển thủ</h2>
+            <p className="mt-2 text-sm leading-relaxed text-[#aab9cc]">
+              Thử tên trong game, tên đội hoặc chọn khu vực khác.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedRegion("All");
+                clearSearch();
+              }}
+              className="mt-5 inline-flex min-h-11 cursor-pointer items-center rounded-md border border-[#a74d5c] bg-[#ff6572]/12 px-4 text-sm font-semibold text-[#ffb2ba] hover:bg-[#ff6572]/22 hover:text-white"
+            >
+              Xóa bộ lọc
+            </button>
+          </div>
+        </div>
+      ) : (
+        <div key={selectedRegion} className="region-results overflow-hidden rounded-xl border border-[#293545] bg-[#121b24]">
+          <table className="w-full table-fixed border-collapse text-left lg:table-auto">
+            <thead className="border-b border-[#293545] bg-[#0e161e] text-xs tracking-wide text-[#aab9cc] uppercase">
+              <tr>
+                <th scope="col" className="w-[57%] px-3 py-3 sm:px-4 lg:w-auto lg:px-5">Tuyển thủ</th>
+                <th scope="col" className="px-3 py-3 sm:px-4 lg:px-5">Đội hiện tại</th>
+                <th scope="col" className="hidden px-5 py-3 lg:table-cell">Khu vực</th>
+                <th scope="col" className="hidden px-5 py-3 lg:table-cell">Vai trò</th>
+                <th scope="col" className="hidden px-5 py-3 lg:table-cell">Quốc tịch</th>
+                <th scope="col" className="hidden px-5 py-3 text-right lg:table-cell">Tuổi</th>
+                <th scope="col" className="hidden px-5 py-3 text-right lg:table-cell">Danh hiệu</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#1f2d3a]/70 text-base">
+            <tbody className="divide-y divide-[#293545]/70">
               {filtered.map((player) => {
-                const team = player.currentTeamId
-                  ? getTeamById(player.currentTeamId)
-                  : null;
-                const titles = getPlayerParticipations(player.id).filter(
-                  (p) => p.placementRank === 1
-                ).length;
-                const regionStyle = REGION_STYLES[player.region];
+                const team = player.currentTeamId ? getTeamById(player.currentTeamId) : undefined;
+                const logo = team ? wikiAssets.teamLogos[team.id] : undefined;
+                const titles = getPlayerParticipations(player.id).filter((p) => p.placementRank === 1).length;
+                const role = player.isIgl ? "IGL" : player.role;
+                const regionIcon = wikiAssets.regionIcons[player.region];
 
                 return (
-                  <tr
-                    key={player.id}
-                    className="hover:bg-[#172330]/60 transition-colors"
-                  >
-                    <td className="py-4 px-5">
-                      <Link
-                        href={`/players/${player.id}`}
-                        className="group flex flex-col"
-                      >
-                        <span className="text-base font-bold text-white group-hover:text-[#ff4655] transition-colors">
+                  <tr key={player.id} className="transition-colors hover:bg-[#172330]/65 focus-within:bg-[#172330]/65">
+                    <td className="px-3 py-3 sm:px-4 lg:px-5">
+                      <Link href={`/players/${player.id}`} className="group block rounded-sm">
+                        <span className="block text-base leading-tight font-bold text-white transition-colors group-hover:text-[#ff8993] [overflow-wrap:anywhere]">
                           {player.ign}
-                          {player.isIgl && (
-                            <span className="ml-2 text-xs font-mono-hud px-2 py-0.5 rounded bg-[#ff4655]/15 text-[#ff4655]">
-                              IGL
-                            </span>
-                          )}
                         </span>
-                        <span className="text-sm text-[#8b9bb4]">
-                          {player.realName}
+                        {player.realName && (
+                          <span className="mt-1 block text-xs leading-snug text-[#aab9cc] [overflow-wrap:anywhere] lg:text-sm">
+                            {player.realName}
+                          </span>
+                        )}
+                        <span className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#c7d0df] lg:hidden">
+                          <CountryFlag code={player.country} showName={false} />
+                          <span className={role === "IGL" ? "font-semibold text-[#ff8993]" : undefined}>{role}</span>
                         </span>
                       </Link>
                     </td>
-                    <td className="py-4 px-5">
+                    <td className="px-3 py-3 sm:px-4 lg:px-5">
                       {team ? (
-                        <Link
-                          href={`/teams/${team.id}`}
-                          className="inline-flex items-center gap-2.5 text-sm font-medium text-[#ece8e1] hover:text-[#ff4655]"
-                        >
-                          {wikiAssets.teamLogos[team.id] ? (
-                            <Image
-                              src={wikiAssets.teamLogos[team.id]!}
-                              width={32}
-                              height={32}
-                              alt=""
-                              unoptimized
-                              className="size-8 shrink-0 object-contain"
-                            />
+                        <Link href={`/teams/${team.id}`} className="inline-flex max-w-full items-center gap-2 rounded-sm text-sm font-medium text-[#ece8e1] hover:text-[#ff8993]">
+                          {logo ? (
+                            <Image src={logo} width={32} height={32} alt="" unoptimized className="size-6 shrink-0 object-contain lg:size-8" />
                           ) : (
-                            <span
-                              className="w-2.5 h-2.5 rounded-full"
-                              style={{ backgroundColor: team.logoColor }}
-                            />
+                            <span aria-hidden="true" className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: team.logoColor }} />
                           )}
-                          {team.name}
+                          <span className="min-w-0 [overflow-wrap:anywhere]">{team.name}</span>
                         </Link>
                       ) : (
-                        <span className="text-sm text-[#5c6f87] italic">
-                          Free Agent
-                        </span>
+                        <span className="text-sm text-[#aab9cc]">Chưa có đội</span>
                       )}
                     </td>
-                    <td className="py-4 px-5">
-                      <span
-                        className={`inline-flex items-center gap-2 text-xs font-semibold px-2.5 py-1 rounded-md border ${regionStyle.badge}`}
-                      >
-                        {wikiAssets.regionIcons[player.region] && (
-                          <Image
-                            src={wikiAssets.regionIcons[player.region]}
-                            width={20}
-                            height={20}
-                            alt=""
-                            unoptimized
-                            className="size-5 shrink-0 object-contain"
-                          />
-                        )}
+                    <td className="hidden px-5 py-3 lg:table-cell">
+                      <span className={`inline-flex items-center gap-2 rounded-md border px-2.5 py-1 text-xs font-semibold ${REGION_STYLES[player.region].badge}`}>
+                        {regionIcon && <Image src={regionIcon} width={18} height={18} alt="" unoptimized className="size-4.5 shrink-0 object-contain" />}
                         {player.region}
                       </span>
                     </td>
-                    <td className="py-4 px-5 text-sm text-[#cbd5e1]">
-                      {player.role}
+                    <td className={`hidden px-5 py-3 text-sm lg:table-cell ${role === "IGL" ? "font-semibold text-[#ff8993]" : "text-[#cbd5e1]"}`}>
+                      {role}
                     </td>
-                    <td className="py-4 px-5 text-sm text-[#cbd5e1]">
+                    <td className="hidden px-5 py-3 text-sm text-[#cbd5e1] lg:table-cell">
                       <CountryFlag code={player.country} />
                     </td>
-                    <td className="py-4 px-5 text-right font-mono-hud text-sm text-[#cbd5e1]">
-                      {calculateAge(player.birthDate) ?? "—"}
+                    <td className="hidden px-5 py-3 text-right text-sm text-[#cbd5e1] tabular-nums lg:table-cell">
+                      <PlayerAge birthDate={player.birthDate} mode="number" />
                     </td>
-                    <td className="py-4 px-5 text-right">
+                    <td className="hidden px-5 py-3 text-right text-sm tabular-nums lg:table-cell">
                       {titles > 0 ? (
-                        <span className="inline-flex items-center gap-1.5 font-mono-hud text-sm font-semibold text-amber-400">
-                          <Trophy className="w-4 h-4" />
+                        <span className="inline-flex items-center gap-1.5 font-semibold text-amber-400">
+                          <Trophy size={15} aria-hidden="true" />
                           {titles}
                         </span>
                       ) : (
-                        <span className="font-mono-hud text-sm text-[#5c6f87]">
-                          —
-                        </span>
+                        <span className="text-[#aab9cc]">—</span>
                       )}
                     </td>
                   </tr>
@@ -214,7 +198,7 @@ export default function PlayersPage() {
             </tbody>
           </table>
         </div>
-      </div>
+      )}
     </div>
   );
 }

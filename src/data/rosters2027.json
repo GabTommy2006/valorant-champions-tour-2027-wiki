@@ -2881,6 +2881,26 @@
       ]
     },
     {
+      "id": "zekken",
+      "ign": "zekken",
+      "realName": "Zachary Patrone",
+      "birthDate": "2005-03-19",
+      "country": "US",
+      "countryName": "US",
+      "region": "Americas",
+      "currentTeamId": "nrg",
+      "role": "Duelist",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "nrg",
+          "teamName": "NRG",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
       "id": "erde",
       "ign": "erde",
       "realName": "",
