@@ -23,6 +23,24 @@ body {
   font-family: var(--font-sans);
 }
 
+.site-nav-indicator {
+  visibility: hidden;
+}
+
+.site-nav[data-indicator] .site-nav-indicator {
+  visibility: visible;
+}
+
+.site-nav:not([data-indicator]) .site-nav-link[data-active="true"] {
+  border-bottom-color: #ff6572;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-nav[data-indicator] .site-nav-indicator {
+    transition: transform 220ms cubic-bezier(.22, 1, .36, 1), width 220ms cubic-bezier(.22, 1, .36, 1);
+  }
+}
+
 .site-header {
   isolation: isolate;
 }
@@ -270,25 +288,25 @@ body {
   pointer-events: none;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="Pacific"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="Pacific"] {
   --region-main: #00b7d9;
   --region-deep: #215f76;
   --region-light: #b2f540;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="Americas"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="Americas"] {
   --region-main: #fc560a;
   --region-deep: #341d15;
   --region-light: #ffb10f;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="EMEA"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="EMEA"] {
   --region-main: #5b1dde;
   --region-deep: #2f1c4f;
   --region-light: #d5fe1e;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner)[data-region="CN"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="CN"] {
   --region-main: #fb2559;
   --region-deep: #c5395b;
   --region-light: #fb2559;
@@ -660,4 +678,57 @@ body {
   .profile-banner-stats dd {
     font-size: 3.25rem;
   }
+}
+
+.h2h-picker-card {
+  border-color: color-mix(in srgb, var(--region-main) 46%, #596b81);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--region-main) 34%, #121621), #121621 84%);
+}
+
+.h2h-picker-card[aria-pressed="true"],
+.h2h-picker-card:enabled:hover {
+  border-color: color-mix(in srgb, var(--region-main) 62%, white);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--region-main) 55%, #121621), #121621 84%);
+}
+
+.schedule-region-card {
+  border-color: color-mix(in srgb, var(--region-main) 45%, #293545);
+  background: linear-gradient(90deg, #101620 29%, color-mix(in srgb, var(--region-main) 23%, #101620) 65%, color-mix(in srgb, var(--region-main) 63%, #101620));
+}
+
+.schedule-region-card:hover,
+.schedule-region-card[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--region-main) 60%, white);
+}
+
+.schedule-region-card[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--region-main) 60%, white);
+}
+
+.schedule-view-button {
+  min-height: 2.75rem;
+  border: 1px solid #596b81;
+  border-radius: .5rem;
+  padding: .35rem .85rem;
+  background: #121b24;
+  color: #d8e0ec;
+  cursor: pointer;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.schedule-view-button:hover {
+  border-color: #ff8993;
+  color: white;
+}
+
+.schedule-view-button[aria-pressed="true"] {
+  border-color: #ff8993;
+  background: #ff6572;
+  color: #161016;
+}
+
+.schedule-view-button:focus-visible {
+  outline: 2px solid #ff8993;
+  outline-offset: 2px;
 }

@@ -145,7 +145,7 @@ export const TEAMS: Team[] = [
     name: "VARREL",
     tag: "VL",
     region: "Pacific",
-    country: "JP",
+    country: "KR",
     foundedYear: 2020,
     orgFoundedYear: 2015,
     logoColor: "#38BDF8",

@@ -10,6 +10,7 @@ import { CatalogEmptyState, CatalogSearch } from "@/components/CatalogSearch";
 import { normalizeSearch } from "@/lib/normalizeSearch";
 import { CountryFlag } from "@/components/CountryFlag";
 import { RegionFilter } from "@/components/RegionFilter";
+import { TeamHistorySwitch } from "@/components/TeamHistorySwitch";
 import { RegionResultCount } from "@/components/RegionResultCount";
 
 interface TeamCardItem {
@@ -80,31 +81,7 @@ export function TeamRosterHub({
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-[#aab9cc]">
         <RegionResultCount count={filtered.length} region={selectedRegion} label="đội tuyển" />
         {showLegacyToggle && (
-          <button
-            type="button"
-            role="switch"
-            aria-checked={includeLegacy}
-            onClick={() => setIncludeLegacy((prev) => !prev)}
-            className={`group inline-flex min-h-10 cursor-pointer items-center gap-3 rounded-lg border px-3.5 text-sm font-semibold transition-colors ${
-              includeLegacy
-                ? "border-[#a74d5c] bg-[#ff6572]/15 text-white"
-                : "border-[#293545] bg-[#121b24] text-[#aab9cc] hover:border-[#3b4d63] hover:text-white"
-            }`}
-          >
-            <span
-              aria-hidden="true"
-              className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
-                includeLegacy ? "bg-[#ff6572]" : "bg-[#293545]"
-              }`}
-            >
-              <span
-                className={`inline-block size-3.5 rounded-full bg-white shadow transition-transform ${
-                  includeLegacy ? "translate-x-4.5" : "translate-x-1"
-                }`}
-              />
-            </span>
-            <span>Hiện đội chưa góp mặt giải chính 2027</span>
-          </button>
+          <TeamHistorySwitch checked={includeLegacy} onChange={setIncludeLegacy} label="Hiện đội chưa góp mặt giải chính 2027" />
         )}
       </div>
 

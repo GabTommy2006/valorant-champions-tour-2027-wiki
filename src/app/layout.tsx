@@ -56,6 +56,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   <li><Link href="/#doi-tuyen" className="hover:text-white hover:underline">Đội hình VCT 2027</Link></li>
                   <li><Link href="/teams" className="hover:text-white hover:underline">Danh mục đội tuyển</Link></li>
                   <li><Link href="/players" className="hover:text-white hover:underline">Hồ sơ tuyển thủ</Link></li>
+                  <li><Link href="/schedule" className="hover:text-white hover:underline">Lịch thi đấu VCT 2027</Link></li>
+                  <li><Link href="/h2h" className="hover:text-white hover:underline">So sánh đối đầu (H2H)</Link></li>
                 </ul>
               </nav>
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { calculateAge } from "@/lib/vctQueries";
 
 interface PlayerAgeProps {
@@ -8,19 +8,22 @@ interface PlayerAgeProps {
   mode?: "badge" | "full" | "number";
 }
 
-export function PlayerAge({ birthDate, mode = "badge" }: PlayerAgeProps) {
-  const [age, setAge] = useState<number | null>(null);
+const emptySubscribe = () => () => {};
 
-  useEffect(() => {
-    if (!birthDate) return;
-    setAge(calculateAge(birthDate));
-  }, [birthDate]);
+export function PlayerAge({ birthDate, mode = "badge" }: PlayerAgeProps) {
+  const isClient = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
 
   if (!birthDate) {
     if (mode === "full") return <>Đang cập nhật</>;
     if (mode === "number") return <>—</>;
     return null;
   }
+
+  const age = isClient ? calculateAge(birthDate) : null;
 
   if (mode === "full") {
     return (
