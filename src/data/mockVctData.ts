@@ -159,6 +159,42 @@ export const TEAMS: Team[] = [
     description:
       "Đại diện Nhật Bản vươn lên góp mặt tại VCT Pacific 2027.",
   },
+  {
+    id: "qtdig",
+    name: "QT DIG∞",
+    tag: "QTD",
+    region: "Pacific",
+    country: "JP",
+    foundedYear: 2020,
+    orgFoundedYear: 2018,
+    logoColor: "#38BDF8",
+    accentColor: "#0EA5E9",
+    isVct2027: true,
+    isVct2027Partner: false,
+    kickoffStatus: "Kickoff 2027",
+    aliases: [
+      { name: "Sengoku Gaming", tag: "SG", period: "2020 – 2025" },
+    ],
+    description:
+      "Tổ chức Esports Nhật Bản (tiền thân là Sengoku Gaming) vượt qua vòng loại góp mặt tại VCT Pacific 2027.",
+  },
+  {
+    id: "xipto",
+    name: "Xipto Esports",
+    tag: "XPT",
+    region: "Pacific",
+    country: "TH",
+    foundedYear: 2024,
+    orgFoundedYear: 2024,
+    logoColor: "#F97316",
+    accentColor: "#FB923C",
+    isVct2027: true,
+    isVct2027Partner: false,
+    kickoffStatus: "Kickoff 2027",
+    aliases: [],
+    description:
+      "Đại diện Đông Nam Á / Philippines góp mặt tại VCT Pacific 2027.",
+  },
 
   // ================= AMERICAS (11 VCT 2027) =================
   {

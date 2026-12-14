@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { CountryFlag } from "@/components/CountryFlag";
 import { PlayerAge } from "@/components/PlayerAge";
-import { AchievementCategory } from "@/components/AchievementCategory";
+import { AchievementCard } from "@/components/AchievementCard";
 import { getTeamProfilePalette, ProfileBanner } from "@/components/ProfileBanner";
 import { ProfileSocialLinks } from "@/components/ProfileSocialLinks";
 import { wikiAssets } from "@/data/wikiAssets";
@@ -120,37 +120,7 @@ async function TeamDetails({ params }: Pick<PageProps<"/teams/[id]">, "params">)
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {bestPlacements.map((bp) => (
-            <div
-              key={bp.category}
-              className="bg-[#121b24] border border-[#1f2d3a] rounded-xl p-5 flex items-center justify-between gap-3"
-            >
-              <div>
-                <AchievementCategory placement={bp} region={team.region} />
-                <div className="font-display font-bold text-2xl text-white mt-1">
-                  {bp.bestLabel ? (
-                    <span
-                      className={
-                        bp.bestRank === 1 ? "text-amber-400" : "text-white"
-                      }
-                    >
-                      {bp.bestLabel}
-                    </span>
-                  ) : (
-                    <span className="text-[#5c6f87] text-lg">Chưa tham dự</span>
-                  )}
-                </div>
-                {bp.eventLabels.length > 0 && (
-                  <div className="font-mono-hud text-xs text-[#8b9bb4] mt-1 leading-relaxed">
-                    {bp.eventLabels.join(" · ")}
-                  </div>
-                )}
-              </div>
-              {bp.titlesCount > 0 && (
-                <div className="px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 font-mono-hud text-xs font-semibold">
-                  {bp.titlesCount}× Vô địch
-                </div>
-              )}
-            </div>
+            <AchievementCard key={bp.category} placement={bp} region={team.region} />
           ))}
         </div>
       </section>

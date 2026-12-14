@@ -17,7 +17,7 @@ export const wikiAssets = {
   regionIcons: {
     Pacific: "/assets/icons/1757677849568_VCT23_INT_PACIFIC_Logo_MARK_RGB_Blue.png",
     Americas: "/assets/icons/1757677856494_VCT23_INT_AMERICAS_Logo_MARK_RGB_Orange.png",
-    EMEA: "/assets/icons/1757677841319_VCT23_INT_EMEA_Logo_MARK_RGB_GREEN.png",
+    EMEA: "/assets/icons/VCT_2027_EMEA_League_icon_darkmode.png",
     CN: "/assets/icons/1757677833011_VCT24_CN_Logo_Mark_RGB_Red.png",
   } as Record<string, string>,
   categoryIcons: {
@@ -35,6 +35,8 @@ export const wikiAssets = {
     gam: "/assets/teams/GAM_Esports_2021_full_allmode.png",
     cr: "/assets/teams/Crazy_Raccoon_2021_allmode.png",
     vl: "/assets/teams/VARREL_2026_full_allmode.png",
+    qtdig: "/assets/teams/QT_DIG_2025_allmode.png",
+    xipto: "/assets/teams/Xipto_Esports_2025_allmode.png",
 
     // Americas (11)
     sen: "/assets/teams/Sentinels_2020_allmode.png",

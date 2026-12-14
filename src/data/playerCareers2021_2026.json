@@ -3628,6 +3628,239 @@
       }
     ]
   },
+  "surf": {
+    "topAgents": [
+      "Killjoy",
+      "Cypher",
+      "Viper"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "XERXIA Esports",
+        "minYear": 2022,
+        "maxYear": 2022
+      },
+      {
+        "teamId": null,
+        "teamName": "TALON",
+        "minYear": 2024,
+        "maxYear": 2024
+      },
+      {
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+        "teamId": null,
+        "teamName": "XERXIA Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2022-valorant-champions-2022",
+        "teamId": null,
+        "teamName": "XERXIA Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+        "teamId": null,
+        "teamName": "XERXIA Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-2",
+        "teamId": null,
+        "teamName": "TALON",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-1",
+        "teamId": null,
+        "teamName": "TALON",
+        "placementRank": 8,
+        "placementLabel": "Playoffs"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      }
+    ]
+  },
+  "meteor": {
+    "topAgents": [
+      "Killjoy",
+      "Cypher",
+      "Jett"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "NORTHEPTION",
+        "minYear": 2022,
+        "maxYear": 2022
+      },
+      {
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "minYear": 2023,
+        "maxYear": 2024
+      },
+      {
+        "teamId": "t1",
+        "teamName": "T1",
+        "minYear": 2025,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2022-valorant-champions-tour-stage-2-masters-copenhagen",
+        "teamId": null,
+        "teamName": "NORTHEPTION",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2023-champions-tour-2023-pacific-league",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 5,
+        "placementLabel": "Top 5–6"
+      },
+      {
+        "eventId": "2023-champions-tour-2023-lock-in-sao-paulo",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 8,
+        "placementLabel": "Playoffs"
+      },
+      {
+        "eventId": "2024-valorant-champions-2024",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-2",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-masters-shanghai",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-masters-madrid",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-1",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-kickoff",
+        "teamId": "geng",
+        "teamName": "Gen.G",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2025-valorant-champions-2025",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2025-vct-2025-pacific-stage-2",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2025-vct-2025-pacific-stage-1",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2025-valorant-masters-bangkok-2025",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2025-vct-2025-pacific-kickoff",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2026-valorant-champions-2026",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 5,
+        "placementLabel": "Top 5–6"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 3,
+        "placementLabel": "Hạng 3"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-1",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2026-valorant-masters-santiago-2026",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 9,
+        "placementLabel": "Swiss Stage"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-kickoff",
+        "teamId": "t1",
+        "teamName": "T1",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      }
+    ]
+  },
   "nobody": {
     "topAgents": [
       "Sova",
@@ -4667,6 +4900,155 @@
       "Sova",
       "Fade",
       "Tejo"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "The Guard",
+        "minYear": 2022,
+        "maxYear": 2022
+      },
+      {
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "minYear": 2024,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2022-valorant-champions-tour-stage-1-masters-reykjavik",
+        "teamId": null,
+        "teamName": "The Guard",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2024-valorant-champions-2024",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-masters-shanghai",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 3,
+        "placementLabel": "Hạng 3"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-americas-stage-2",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-americas-stage-1",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-americas-kickoff",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 10,
+        "placementLabel": "Play-In"
+      },
+      {
+        "eventId": "2025-valorant-champions-2025",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2025-valorant-masters-toronto-2025",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2025-vct-2025-americas-stage-2",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2025-vct-2025-americas-stage-1",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2025-valorant-masters-bangkok-2025",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2025-vct-2025-americas-kickoff",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2026-valorant-champions-2026",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2026-valorant-masters-london-2026",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2026-vct-2026-americas-stage-2",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2026-vct-2026-americas-stage-1",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2026-valorant-masters-santiago-2026",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2026-vct-2026-americas-kickoff",
+        "teamId": "g2",
+        "teamName": "G2 Esports",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      }
+    ]
+  },
+  "valyn": {
+    "topAgents": [
+      "Omen",
+      "Astra",
+      "Harbor"
     ],
     "vctTeams": [
       {
@@ -7431,6 +7813,127 @@
       }
     ]
   },
+  "autumn": {
+    "topAgents": [
+      "Yoru",
+      "Viper",
+      "Cypher"
+    ],
+    "vctTeams": [
+      {
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "minYear": 2024,
+        "maxYear": 2025
+      },
+      {
+        "teamId": null,
+        "teamName": "Global Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2024-valorant-champions-2024",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-china-stage-2",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-masters-shanghai",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 9,
+        "placementLabel": "Swiss Stage"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-china-stage-1",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-masters-madrid",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 9,
+        "placementLabel": "Swiss Stage"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-china-kickoff",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
+      },
+      {
+        "eventId": "2025-vct-2025-china-stage-2",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2025-vct-2025-china-stage-1",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2025-vct-2025-china-kickoff",
+        "teamId": "fpx",
+        "teamName": "FunPlus Phoenix",
+        "placementRank": 4,
+        "placementLabel": "Hạng 4"
+      },
+      {
+        "eventId": "2026-valorant-champions-2026",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2026-valorant-masters-london-2026",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 9,
+        "placementLabel": "Swiss Stage"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-1",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 3,
+        "placementLabel": "Hạng 3"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-kickoff",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      }
+    ]
+  },
   "runner": {
     "topAgents": [
       "Raze",
@@ -8009,6 +8512,57 @@
         "teamName": "T1",
         "placementRank": 2,
         "placementLabel": "Á quân"
+      }
+    ]
+  },
+  "yuran": {
+    "topAgents": [
+      "Viper",
+      "Breach",
+      "Kayo"
+    ],
+    "vctTeams": [
+      {
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "minYear": 2024,
+        "maxYear": 2024
+      },
+      {
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-2",
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-stage-1",
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2024-champions-tour-2024-pacific-kickoff",
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "placementRank": 10,
+        "placementLabel": "Play-In"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
       }
     ]
   },
@@ -10897,6 +11451,50 @@
       }
     ]
   },
+  "tenten": {
+    "topAgents": [
+      "Neon",
+      "Raze",
+      "Yoru"
+    ],
+    "vctTeams": [
+      {
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "minYear": 2025,
+        "maxYear": 2025
+      },
+      {
+        "teamId": null,
+        "teamName": "Team Secret",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2025-vct-2025-pacific-stage-2",
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2025-vct-2025-pacific-stage-1",
+        "teamId": "zeta",
+        "teamName": "ZETA DIVISION",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-kickoff",
+        "teamId": null,
+        "teamName": "Team Secret",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      }
+    ]
+  },
   "clz": {
     "topAgents": [
       "Tejo",
@@ -11388,6 +11986,72 @@
         "teamName": "Karmine Corp",
         "placementRank": 11,
         "placementLabel": "Vòng bảng"
+      }
+    ]
+  },
+  "minny": {
+    "topAgents": [
+      "Cypher",
+      "Viper",
+      "Killjoy"
+    ],
+    "vctTeams": [
+      {
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "minYear": 2025,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2025-vct-2025-emea-stage-1",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2025-vct-2025-emea-stage-2",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2025-vct-2025-emea-kickoff",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 5,
+        "placementLabel": "Top 5–6"
+      },
+      {
+        "eventId": "2026-vct-2026-emea-stage-2",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2026-vct-2026-emea-stage-1",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 5,
+        "placementLabel": "Top 5–6"
+      },
+      {
+        "eventId": "2026-valorant-masters-santiago-2026",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      },
+      {
+        "eventId": "2026-vct-2026-emea-kickoff",
+        "teamId": "m8",
+        "teamName": "Gentle Mates",
+        "placementRank": 2,
+        "placementLabel": "Á quân"
       }
     ]
   },
@@ -11934,6 +12598,58 @@
       }
     ]
   },
+  "xavi8k": {
+    "topAgents": [
+      "Astra",
+      "Omen",
+      "Sage"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "Global Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-valorant-champions-2026",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      },
+      {
+        "eventId": "2026-valorant-masters-london-2026",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 9,
+        "placementLabel": "Swiss Stage"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 1,
+        "placementLabel": "Vô địch"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-stage-1",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 3,
+        "placementLabel": "Hạng 3"
+      },
+      {
+        "eventId": "2026-vct-2026-pacific-kickoff",
+        "teamId": null,
+        "teamName": "Global Esports",
+        "placementRank": 11,
+        "placementLabel": "Vòng bảng"
+      }
+    ]
+  },
   "gsr": {
     "topAgents": [
       "Yoru",
@@ -12047,11 +12763,11 @@
       }
     ]
   },
-  "iamgrq": {
+  "f4ngeer": {
     "topAgents": [
-      "Omen",
-      "Brimstone",
-      "Waylay"
+      "Waylay",
+      "Neon",
+      "Yoru"
     ],
     "vctTeams": [
       {
@@ -12717,6 +13433,124 @@
         "teamName": "FULL SENSE",
         "placementRank": 5,
         "placementLabel": "Top 5–6"
+      }
+    ]
+  },
+  "misaya": {
+    "topAgents": [
+      "Fade",
+      "Skye",
+      "Sova"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      }
+    ]
+  },
+  "kippei": {
+    "topAgents": [
+      "Omen",
+      "Astra",
+      "Harbor"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "QT DIG∞",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      }
+    ]
+  },
+  "canady": {
+    "topAgents": [
+      "Fade",
+      "Sova",
+      "Skye"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      }
+    ]
+  },
+  "doffy": {
+    "topAgents": [
+      "Neon",
+      "Yoru",
+      "Jett"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
+      }
+    ]
+  },
+  "alert": {
+    "topAgents": [
+      "Omen"
+    ],
+    "vctTeams": [
+      {
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "minYear": 2026,
+        "maxYear": 2026
+      }
+    ],
+    "participations": [
+      {
+        "eventId": "2026-vct-2026-pacific-stage-2",
+        "teamId": null,
+        "teamName": "Xipto Esports",
+        "placementRank": 7,
+        "placementLabel": "Top 7–8"
       }
     ]
   },

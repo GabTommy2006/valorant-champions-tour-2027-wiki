@@ -501,6 +501,26 @@
       ]
     },
     {
+      "id": "xavi8k",
+      "ign": "xavi8k",
+      "realName": "",
+      "birthDate": "",
+      "country": "PH",
+      "countryName": "PH",
+      "region": "Pacific",
+      "currentTeamId": "rrq",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "rrq",
+          "teamName": "Rex Regum Qeon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
       "id": "xffero",
       "ign": "xffero",
       "realName": "",
@@ -547,6 +567,26 @@
       "birthDate": "",
       "country": "ID",
       "countryName": "ID",
+      "region": "Pacific",
+      "currentTeamId": "rrq",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "rrq",
+          "teamName": "Rex Regum Qeon",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "autumn",
+      "ign": "autumn",
+      "realName": "",
+      "birthDate": "",
+      "country": "AU",
+      "countryName": "AU",
       "region": "Pacific",
       "currentTeamId": "rrq",
       "role": "Flex",
@@ -775,6 +815,206 @@
         {
           "teamId": "vl",
           "teamName": "VARREL",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "misaya",
+      "ign": "Misaya",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "qtdig",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "qtdig",
+          "teamName": "QT DIG∞",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "kippei",
+      "ign": "Kippei",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "qtdig",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "qtdig",
+          "teamName": "QT DIG∞",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "yuran",
+      "ign": "Yuran",
+      "realName": "",
+      "birthDate": "",
+      "country": "JP",
+      "countryName": "JP",
+      "region": "Pacific",
+      "currentTeamId": "qtdig",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "qtdig",
+          "teamName": "QT DIG∞",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "meteor",
+      "ign": "Meteor",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "qtdig",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "qtdig",
+          "teamName": "QT DIG∞",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "tenten",
+      "ign": "TenTen",
+      "realName": "",
+      "birthDate": "",
+      "country": "KR",
+      "countryName": "KR",
+      "region": "Pacific",
+      "currentTeamId": "qtdig",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "qtdig",
+          "teamName": "QT DIG∞",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "canady",
+      "ign": "Canady",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "xipto",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "xipto",
+          "teamName": "Xipto Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "alert",
+      "ign": "aLerT",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "xipto",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xipto",
+          "teamName": "Xipto Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "doffy",
+      "ign": "doffy",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "xipto",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xipto",
+          "teamName": "Xipto Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "endoistzin",
+      "ign": "endoistzin",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "xipto",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xipto",
+          "teamName": "Xipto Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "surf",
+      "ign": "Surf",
+      "realName": "",
+      "birthDate": "",
+      "country": "TH",
+      "countryName": "TH",
+      "region": "Pacific",
+      "currentTeamId": "xipto",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "xipto",
+          "teamName": "Xipto Esports",
           "startDate": "2027",
           "endDate": null
         }
@@ -1235,6 +1475,46 @@
         {
           "teamId": "bbl",
           "teamName": "BBL Esports",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "valyn",
+      "ign": "valyn",
+      "realName": "",
+      "birthDate": "",
+      "country": "US",
+      "countryName": "US",
+      "region": "EMEA",
+      "currentTeamId": "fnc",
+      "role": "IGL",
+      "isIgl": true,
+      "teamHistory": [
+        {
+          "teamId": "fnc",
+          "teamName": "FNATIC",
+          "startDate": "2027",
+          "endDate": null
+        }
+      ]
+    },
+    {
+      "id": "minny",
+      "ign": "Minny",
+      "realName": "",
+      "birthDate": "",
+      "country": "CZ",
+      "countryName": "CZ",
+      "region": "EMEA",
+      "currentTeamId": "fnc",
+      "role": "Flex",
+      "isIgl": false,
+      "teamHistory": [
+        {
+          "teamId": "fnc",
+          "teamName": "FNATIC",
           "startDate": "2027",
           "endDate": null
         }
@@ -2301,12 +2581,12 @@
       ]
     },
     {
-      "id": "iamgrq",
-      "ign": "iamgrq",
+      "id": "f4ngeer",
+      "ign": "f4ngeer",
       "realName": "",
       "birthDate": "",
-      "country": "CN",
-      "countryName": "CN",
+      "country": "RU",
+      "countryName": "RU",
       "region": "CN",
       "currentTeamId": "ag",
       "role": "Flex",
@@ -2883,13 +3163,13 @@
     {
       "id": "zekken",
       "ign": "zekken",
-      "realName": "Zachary Patrone",
-      "birthDate": "2005-03-19",
+      "realName": "",
+      "birthDate": "",
       "country": "US",
       "countryName": "US",
       "region": "Americas",
       "currentTeamId": "nrg",
-      "role": "Duelist",
+      "role": "Flex",
       "isIgl": false,
       "teamHistory": [
         {
@@ -3366,6 +3646,20 @@
       "teamId": "zeta"
     },
     {
+      "id": "faded-coach-rrq",
+      "ign": "Faded",
+      "country": "US",
+      "role": "Head Coach",
+      "teamId": "rrq"
+    },
+    {
+      "id": "pho-coach-rrq",
+      "ign": "pho",
+      "country": "US",
+      "role": "Assistant Coach",
+      "teamId": "rrq"
+    },
+    {
       "id": "vorz-coach-cr",
       "ign": "Vorz",
       "country": "JP",
@@ -3392,6 +3686,27 @@
       "country": "CU",
       "role": "Assistant Coach",
       "teamId": "vl"
+    },
+    {
+      "id": "relife-coach-qtdig",
+      "ign": "Relife",
+      "country": "JP",
+      "role": "Head Coach",
+      "teamId": "qtdig"
+    },
+    {
+      "id": "asi-coach-xipto",
+      "ign": "ASI",
+      "country": "TH",
+      "role": "Head Coach",
+      "teamId": "xipto"
+    },
+    {
+      "id": "poomonelove-coach-xipto",
+      "ign": "PoomOneLove",
+      "country": "TH",
+      "role": "Assistant Coach",
+      "teamId": "xipto"
     },
     {
       "id": "scutt-coach-vit",
@@ -3583,6 +3898,20 @@
       "teamId": "xlg"
     },
     {
+      "id": "itopata-coach-blg",
+      "ign": "itopata",
+      "country": "BG",
+      "role": "Head Coach",
+      "teamId": "blg"
+    },
+    {
+      "id": "fayde-coach-ag",
+      "ign": "Fayde",
+      "country": "MY",
+      "role": "Head Coach",
+      "teamId": "ag"
+    },
+    {
       "id": "septem7-coach-ag",
       "ign": "Septem7",
       "country": "CN",
@@ -3636,6 +3965,13 @@
       "ign": "bonkar",
       "country": "SE",
       "role": "Head Coach",
+      "teamId": "nrg"
+    },
+    {
+      "id": "mitch-coach-nrg",
+      "ign": "mitch",
+      "country": "US",
+      "role": "Assistant Coach",
       "teamId": "nrg"
     },
     {

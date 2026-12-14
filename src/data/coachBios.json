@@ -218,5 +218,37 @@
   "gaabxx-coach-2g": {
     "realName": "Gabriel Carli",
     "birthDate": ""
+  },
+  "faded-coach-rrq": {
+    "realName": "Daniel Hwang",
+    "birthDate": ""
+  },
+  "pho-coach-rrq": {
+    "realName": "Mike Panza",
+    "birthDate": "1993-08-22"
+  },
+  "mitch-coach-nrg": {
+    "realName": "Mitchell Semago",
+    "birthDate": "1996-07-31"
+  },
+  "itopata-coach-blg": {
+    "realName": "Dimitar Staev",
+    "birthDate": "1994-06-12"
+  },
+  "fayde-coach-ag": {
+    "realName": "Chong Hoc Wah",
+    "birthDate": "1997-01-31"
+  },
+  "relife-coach-qtdig": {
+    "realName": "",
+    "birthDate": "1998-02-03"
+  },
+  "poomonelove-coach-xipto": {
+    "realName": "Rujipoom Changkrut",
+    "birthDate": "2001-10-29"
+  },
+  "asi-coach-xipto": {
+    "realName": "Pharuch Phureeroj",
+    "birthDate": ""
   }
 }

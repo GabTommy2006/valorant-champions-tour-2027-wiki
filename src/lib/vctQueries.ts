@@ -158,7 +158,9 @@ export function getTeamById(id: string): Team | undefined {
 }
 
 export function getTeamRoster(teamId: string): Player[] {
-  return ALL_PLAYERS.filter((p) => p.currentTeamId === teamId);
+  return ALL_PLAYERS.filter((p) => p.currentTeamId === teamId).sort(
+    (a, b) => Number(Boolean(b.isIgl)) - Number(Boolean(a.isIgl))
+  );
 }
 
 export function getAllPlayers(): Player[] {
@@ -266,6 +268,7 @@ export const COUNTRY_INFO: Record<string, { flagUrl: string; name: string }> = {
   TH: { flagUrl: "/assets/flags/th.svg", name: "Thái Lan" },
   MY: { flagUrl: "/assets/flags/my.svg", name: "Malaysia" },
   PH: { flagUrl: "/assets/flags/ph.svg", name: "Philippines" },
+  AU: { flagUrl: "/assets/flags/au.svg", name: "Úc" },
   US: { flagUrl: "/assets/flags/us.svg", name: "Hoa Kỳ" },
   CA: { flagUrl: "/assets/flags/ca.svg", name: "Canada" },
   CU: { flagUrl: "/assets/flags/cu.svg", name: "Cuba" },
@@ -289,6 +292,7 @@ export const COUNTRY_INFO: Record<string, { flagUrl: string; name: string }> = {
   EE: { flagUrl: "/assets/flags/ee.svg", name: "Estonia" },
   LT: { flagUrl: "/assets/flags/lt.svg", name: "Litva" },
   RO: { flagUrl: "/assets/flags/ro.svg", name: "Romania" },
+  BG: { flagUrl: "/assets/flags/bg.svg", name: "Bulgaria" },
   RS: { flagUrl: "/assets/flags/rs.svg", name: "Serbia" },
   MD: { flagUrl: "/assets/flags/md.svg", name: "Moldova" },
   MK: { flagUrl: "/assets/flags/mk.svg", name: "Bắc Macedonia" },
@@ -322,13 +326,13 @@ export const REGION_STYLES: Record<
     label: "VCT Pacific",
   },
   Americas: {
-    badge: "bg-amber-500/15 text-amber-300 border-amber-500/30",
-    dot: "bg-amber-400",
+    badge: "bg-orange-500/15 text-orange-300 border-orange-500/30",
+    dot: "bg-orange-400",
     label: "VCT Americas",
   },
   EMEA: {
-    badge: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
-    dot: "bg-emerald-400",
+    badge: "bg-purple-500/15 text-purple-300 border-purple-500/30",
+    dot: "bg-purple-400",
     label: "VCT EMEA",
   },
   CN: {
