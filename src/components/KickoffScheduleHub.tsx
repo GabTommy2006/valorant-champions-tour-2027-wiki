@@ -2,7 +2,8 @@
 
 import { useLayoutEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { Calendar, Check, MapPin, Trophy } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Calendar, Check, MapPin, Trophy } from "lucide-react";
 import {
   getKickoffMatches,
   KICKOFF_REGIONS,
@@ -15,6 +16,7 @@ import type { Region, Team } from "@/types/vct";
 
 interface KickoffScheduleHubProps {
   teamsById: Record<string, Team>;
+  matchesByRegion?: Record<Region, KickoffMatch[]>;
 }
 
 const TRACK_META: Record<
@@ -35,10 +37,50 @@ const TRACK_META: Record<
   },
 };
 
+const REGION_TO_EVENT_ID: Record<Region, string> = {
+  Pacific: "kickoff-2027-pacific",
+  Americas: "kickoff-2027-americas",
+  EMEA: "kickoff-2027-emea",
+  CN: "kickoff-2027-cn",
+};
+
+const scheduleDateLabel = new Intl.DateTimeFormat("vi-VN", {
+  weekday: "long",
+  day: "numeric",
+  month: "long",
+  timeZone: "UTC",
+});
+
+function ScheduleDayHeader({ date, count, region }: { date: string; count: number; region: Region }) {
+  const [, month, day] = date.split("-");
+
+  return (
+    <div data-region={region} className="schedule-day-header flex min-h-16 items-center gap-2.5 rounded-xl border border-[#293545] bg-[#121b24] px-2.5 py-2 sm:gap-4 sm:px-4">
+      <span aria-hidden="true" className="grid min-h-10 min-w-12 shrink-0 place-items-center rounded-lg border border-[var(--region-main)]/40 bg-[var(--region-main)]/15 px-2 font-display text-base font-bold tabular-nums text-white sm:min-h-12 sm:text-xl">
+        {date ? `${day}/${month}` : <Calendar size={19} />}
+      </span>
+      <h3 className="min-w-0 flex-1 font-display text-base leading-tight font-bold text-white first-letter:uppercase sm:text-xl">
+        {date ? (
+          <time dateTime={date} className="block first-letter:uppercase">
+            {scheduleDateLabel.format(new Date(`${date}T00:00:00Z`))}
+          </time>
+        ) : "Chưa công bố lịch"}
+      </h3>
+      <span className="shrink-0 rounded-md border border-[#344356] bg-[#0e151d] px-2 py-1 text-xs font-semibold tabular-nums text-[#d8e0ec] sm:text-sm">
+        {count} trận
+      </span>
+    </div>
+  );
+}
+
 function MatchNode({
+  eventId,
+  region,
   match,
   teamsById,
 }: {
+  eventId: string;
+  region?: Region;
   match: KickoffMatch;
   teamsById: Record<string, Team>;
 }) {
@@ -48,27 +90,38 @@ function MatchNode({
   ];
 
   return (
-    <div
+    <Link
+      href={`/schedule/${eventId}/${match.id}`}
       data-match-id={match.id}
-      className={`min-w-0 overflow-hidden rounded-xl border bg-[#121b24] ${match.qualificationTag ? "border-amber-400/55" : "border-[#2d3b4d]"}`}
+      data-region={region}
+      className={`group block min-w-0 overflow-hidden rounded-xl border bg-[#121b24] ${region ? "schedule-region-card" : ""} transition-colors hover:border-[#ff6572] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff8993] ${match.qualificationTag ? "border-amber-400/55" : "border-[#2d3b4d]"}`}
     >
       <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-b border-[#293545] bg-[#0e151d] px-3 py-1.5">
         <span className="font-mono-hud text-xs font-semibold text-[#d8e0ec]">{match.id}</span>
-        <span className="font-mono-hud text-xs text-[#aab9cc]">{match.bo}</span>
+        <span className="font-mono-hud text-sm text-[#d8e0ec]">{match.bo}</span>
       </div>
+      {region && (
+        <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-3 text-sm">
+          <span className="font-semibold text-white">{match.time ?? "Chưa công bố giờ"}</span>
+          <span className={match.status === "live" ? "font-bold text-[#ffb2ba]" : "text-[#d8e0ec]"}>
+            {match.status === "live" ? "Đang đấu" : match.status === "completed" ? "Đã kết thúc" : "Sắp diễn ra"}
+          </span>
+          <span className="basis-full text-[#d8e0ec]">{match.roundLabel}</span>
+        </div>
+      )}
       <div className="divide-y divide-[#293545]">
         {slots.map(({ teamId, label, score }, index) => {
           const team = teamId ? teamsById[teamId] : undefined;
           const logo = team ? wikiAssets.teamLogos[team.id] : undefined;
 
           return (
-            <div key={index} className="grid min-h-11 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-3 py-2">
-              <span className="flex min-w-0 items-center gap-2 text-sm leading-snug font-semibold text-[#d8e0ec]">
-                {logo && <Image src={logo} width={22} height={22} alt="" unoptimized className="size-[22px] shrink-0 object-contain" />}
+            <div key={index} className={`grid min-h-11 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 ${region ? "px-4 py-3" : "px-3 py-2"}`}>
+              <span className={`flex min-w-0 items-center gap-2 leading-snug font-semibold text-[#d8e0ec] ${region ? "text-base" : "text-sm"}`}>
+                {logo && <Image src={logo} width={region ? 28 : 22} height={region ? 28 : 22} alt="" unoptimized className={`shrink-0 object-contain ${region ? "size-7" : "size-[22px]"}`} />}
                 <span className={`min-w-0 [overflow-wrap:anywhere] ${team ? "text-white" : ""}`}>{team?.name ?? label}</span>
                 {team && <CountryFlag code={team.country} showName={false} className="shrink-0 [&_img]:h-3.5 [&_img]:w-5" />}
               </span>
-              <span className={`min-w-5 text-right font-display text-lg leading-none font-bold tabular-nums ${score == null ? "text-[#aab9cc]" : "text-white"}`}>
+              <span className={`min-w-5 text-right font-display leading-none font-bold tabular-nums ${region ? "text-2xl" : "text-lg"} ${score == null ? "text-[#aab9cc]" : "text-white"}`}>
                 {score ?? "—"}
               </span>
             </div>
@@ -81,17 +134,24 @@ function MatchNode({
           {match.qualificationTag}
         </div>
       )}
-    </div>
+      {region && (
+        <span className="flex items-center justify-end gap-1.5 border-t border-white/10 px-4 py-2 text-sm font-semibold text-white group-hover:text-[#ffb2ba]">
+          Chi tiết trận <ArrowUpRight size={16} aria-hidden="true" />
+        </span>
+      )}
+    </Link>
   );
 }
 
 const tracks = ["upper", "middle", "lower"] as const;
 
 function BracketRounds({
+  eventId,
   track,
   matches,
   teamsById,
 }: {
+  eventId: string;
   track: BracketTrack;
   matches: KickoffMatch[];
   teamsById: Record<string, Team>;
@@ -156,7 +216,7 @@ function BracketRounds({
                 {roundMatches[0].roundLabel}
               </h3>
               <div className="grid flex-1 content-around gap-3 sm:grid-cols-2 md:grid-cols-1">
-                {roundMatches.map((match) => <MatchNode key={match.id} match={match} teamsById={teamsById} />)}
+                {roundMatches.map((match) => <MatchNode key={match.id} eventId={eventId} match={match} teamsById={teamsById} />)}
               </div>
             </section>
           );
@@ -180,15 +240,24 @@ function groupDatedMatches(matches: KickoffMatch[]) {
   return byDate;
 }
 
-export function KickoffScheduleHub({ teamsById }: KickoffScheduleHubProps) {
+export function KickoffScheduleHub({
+  teamsById,
+  matchesByRegion,
+}: KickoffScheduleHubProps) {
   const [selectedRegion, setSelectedRegion] = useState<Region>("Pacific");
   const [view, setView] = useState<"schedule" | "bracket">("schedule");
   const [track, setTrack] = useState<BracketTrack>("upper");
   const contentRef = useRef<HTMLElement>(null);
   const previousRegion = useRef(selectedRegion);
   const activeRegion = KICKOFF_REGIONS.find((item) => item.region === selectedRegion) ?? KICKOFF_REGIONS[0];
-  const regionMatches = getKickoffMatches(selectedRegion);
-  const datedMatches = groupDatedMatches(regionMatches);
+  const regionMatches = matchesByRegion?.[selectedRegion] ?? getKickoffMatches(selectedRegion);
+  const [statusFilter, setStatusFilter] = useState<"all" | "upcoming" | "live" | "completed">("all");
+  const listedMatches = regionMatches.filter((match) => match.date || (match.teamAId && match.teamBId) || match.status === "live" || match.status === "completed");
+  const visibleMatches = listedMatches.filter((match) => statusFilter === "all" || (match.status ?? "upcoming") === statusFilter);
+  const scheduleGroups = [
+    ...groupDatedMatches(visibleMatches),
+    ["", visibleMatches.filter((match) => !match.date)] as const,
+  ];
 
   useLayoutEffect(() => {
     if (previousRegion.current === selectedRegion) return;
@@ -256,18 +325,23 @@ export function KickoffScheduleHub({ teamsById }: KickoffScheduleHubProps) {
         </div>
 
         {view === "schedule" ? (
-          datedMatches.size ? (
+          listedMatches.length ? (
             <div className="space-y-5">
-              <p className="text-sm text-[#aab9cc]">Giờ Việt Nam (UTC+7)</p>
-              {[...datedMatches].map(([date, dayMatches]) => (
-                <section key={date} className="space-y-2">
-                  <h3 className="font-display text-lg font-bold text-white"><time dateTime={date}>{date?.split("-").reverse().join("/")}</time></h3>
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div role="group" aria-label="Lọc trạng thái trận" className="flex flex-wrap gap-2">
+                  {([["all", "Tất cả"], ["upcoming", "Sắp diễn ra"], ["live", "Đang đấu"], ["completed", "Đã kết thúc"]] as const).map(([id, label]) => (
+                    <button key={id} type="button" aria-pressed={statusFilter === id} onClick={() => setStatusFilter(id)} className="schedule-view-button">{label}</button>
+                  ))}
+                </div>
+                <p className="text-sm text-[#aab9cc]">Giờ Việt Nam (UTC+7)</p>
+              </div>
+              {!visibleMatches.length && <p role="status" className="rounded-xl border border-[#293545] p-4 text-base text-[#d8e0ec]">Chưa có trận ở trạng thái này.</p>}
+              {scheduleGroups.filter(([, dayMatches]) => dayMatches.length > 0).map(([date, dayMatches]) => (
+                <section key={date} className="space-y-3">
+                  <ScheduleDayHeader date={date} count={dayMatches.length} region={selectedRegion} />
+                  <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
                     {dayMatches.map((match) => (
-                      <div key={match.id} className="space-y-2 rounded-xl border border-[#293545] bg-[#121b24] p-3">
-                        <p className="text-sm text-[#d8e0ec]">{match.time ?? "Chưa có giờ"} · {match.roundLabel}</p>
-                        <MatchNode match={match} teamsById={teamsById} />
-                      </div>
+                      <MatchNode key={match.id} eventId={REGION_TO_EVENT_ID[selectedRegion]} region={selectedRegion} match={match} teamsById={teamsById} />
                     ))}
                   </div>
                 </section>
@@ -293,6 +367,7 @@ export function KickoffScheduleHub({ teamsById }: KickoffScheduleHubProps) {
             </div>
             <BracketRounds
               key={track}
+              eventId={REGION_TO_EVENT_ID[selectedRegion]}
               track={track}
               matches={regionMatches}
               teamsById={teamsById}

@@ -13,6 +13,7 @@ export interface KickoffMatch {
   teamBId?: string | null;
   scoreA?: number | null;
   scoreB?: number | null;
+  status?: "upcoming" | "live" | "completed";
   bo: "BO3" | "BO5";
   date?: string; // e.g. "2027-01-16"
   time?: string; // e.g. "17:00 GMT+7"

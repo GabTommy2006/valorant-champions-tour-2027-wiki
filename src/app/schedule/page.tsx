@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { KickoffScheduleHub } from "@/components/KickoffScheduleHub";
+import { getAllKickoffMatchesByRegion } from "@/lib/kickoffDb";
 import { getAllTeams } from "@/lib/vctQueries";
 import type { Team } from "@/types/vct";
 
@@ -9,11 +10,13 @@ export const metadata: Metadata = {
     "Lịch thi đấu và nhánh đấu Triple Elimination của 4 giải VCT Kickoff 2027 (Pacific, Americas, EMEA, CN) tranh 3 vé dự VCT Masters Seoul 2027.",
 };
 
-export default function SchedulePage() {
+export default async function SchedulePage() {
   const teamsById: Record<string, Team> = {};
   for (const team of getAllTeams()) {
     teamsById[team.id] = team;
   }
+
+  const matchesByRegion = await getAllKickoffMatchesByRegion();
 
   return (
     <div className="space-y-6">
@@ -26,7 +29,7 @@ export default function SchedulePage() {
         </p>
       </div>
 
-      <KickoffScheduleHub teamsById={teamsById} />
+      <KickoffScheduleHub teamsById={teamsById} matchesByRegion={matchesByRegion} />
     </div>
   );
 }

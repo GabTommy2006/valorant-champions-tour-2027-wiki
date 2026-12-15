@@ -1,0 +1,38 @@
+name: Sync VCT 2027 Matches
+
+on:
+  schedule:
+    # Chạy tự động mỗi 10 phút (miễn phí trên GitHub Actions, không bị giới hạn 1 lần/ngày của Vercel Hobby)
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      event_id:
+        description: "Tùy chọn: chỉ đồng bộ 1 giải (VD: kickoff-2027-pacific)"
+        required: false
+        default: ""
+
+jobs:
+  sync-matches:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger VCT 2027 Wiki Cron Sync API
+        env:
+          SITE_URL: ${{ secrets.SITE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          EVENT_ID: ${{ github.event.inputs.event_id }}
+        run: |
+          if [ -z "$SITE_URL" ]; then
+            echo "SITE_URL secret is not set yet. Skipping."
+            exit 0
+          fi
+
+          URL="${SITE_URL%/}/api/cron/sync-matches"
+          if [ -n "$EVENT_ID" ]; then
+            URL="${URL}?eventId=${EVENT_ID}"
+          fi
+
+          echo "Calling $URL ..."
+          curl --fail-with-body -sS -X POST "$URL" \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            -H "Content-Type: application/json"
+          echo ""

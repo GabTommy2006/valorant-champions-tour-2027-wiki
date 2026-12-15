@@ -288,25 +288,25 @@ body {
   pointer-events: none;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="Pacific"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card, .schedule-day-header)[data-region="Pacific"] {
   --region-main: #00b7d9;
   --region-deep: #215f76;
   --region-light: #b2f540;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="Americas"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card, .schedule-day-header)[data-region="Americas"] {
   --region-main: #fc560a;
   --region-deep: #341d15;
   --region-light: #ffb10f;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="EMEA"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card, .schedule-day-header)[data-region="EMEA"] {
   --region-main: #5b1dde;
   --region-deep: #2f1c4f;
   --region-light: #d5fe1e;
 }
 
-:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card)[data-region="CN"] {
+:is(.team-card, .region-filter-button, .region-result-count, .profile-banner, .h2h-picker-region, .schedule-region-card, .schedule-day-header)[data-region="CN"] {
   --region-main: #fb2559;
   --region-deep: #c5395b;
   --region-light: #fb2559;
@@ -693,7 +693,11 @@ body {
 
 .schedule-region-card {
   border-color: color-mix(in srgb, var(--region-main) 45%, #293545);
-  background: linear-gradient(90deg, #101620 29%, color-mix(in srgb, var(--region-main) 23%, #101620) 65%, color-mix(in srgb, var(--region-main) 63%, #101620));
+  background: linear-gradient(90deg, #101620 29%, color-mix(in srgb, var(--region-main) 23%, #101620) 65%, color-mix(in srgb, var(--region-main) var(--schedule-edge-tint, 63%), #101620));
+}
+
+.schedule-region-card[data-match-id] {
+  --schedule-edge-tint: 53%;
 }
 
 .schedule-region-card:hover,
